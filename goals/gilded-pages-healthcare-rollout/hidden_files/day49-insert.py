@@ -1,4 +1,98 @@
 #!/usr/bin/env python3
+# ITIL standard pass, 2026-11-30: ERR, VERIFY, INPUT, SIZE, RETRY, PACING, VERWRITE
+
+# --- ITIL standard routines, added 2026-11-30 (see program-itil-audit/cookbook.md) ---
+import os as _itil_os, sys as _itil_sys, time as _itil_time, hashlib as _itil_hashlib
+from pathlib import Path as _ItilPath
+_itil_args = _itil_sys.argv[1:]
+
+def _itil_report_error(_exc, _step="main run"):
+    """Shared error routine: record the error and its cause through shared_error."""
+    try:
+        _itil_sys.path.insert(0, _itil_os.path.expanduser("~/workspace/batch"))
+        from shared_error import report_error as _shared_report
+        return _shared_report(program=_itil_os.path.basename(__file__), step=_step, error=_exc, kind="unforeseen")
+    except Exception:
+        print(f"ERROR: {_exc!r} (shared error record could not be written)", file=_itil_sys.stderr)
+        raise
+
+def _itil_excepthook(_type, _value, _tb):
+    try:
+        _itil_report_error(_value)
+    except Exception:
+        print(f"ERROR: {_value!r}", file=_itil_sys.stderr)
+    _itil_sys.__excepthook__(_type, _value, _tb)
+_itil_sys.excepthook = _itil_excepthook
+
+def _itil_require_input(_path):
+    """Input check: the file must stand before it is read."""
+    _p = _ItilPath(_path)
+    assert str(_path), "input path is empty"
+    if not _p.exists():
+        raise FileNotFoundError(f"required input does not stand: {_p}")
+    return _p
+
+def _itil_verify_readback(_path, _expected=None):
+    """Verify: read the finished piece back (read_bytes + sha256) and compare."""
+    _data = _ItilPath(_path).read_bytes()
+    _digest = _itil_hashlib.sha256(_data).hexdigest()
+    if _expected is not None and _data != _expected:
+        print("VERDICT: FAIL")
+        raise ValueError(f"read-back compare failed for {_path}")
+    print("VERDICT: PASS")
+    return _digest
+
+def served_file_check(_path):
+    """File-size check (3.9): a served file at or over 25 MB is split into part files."""
+    _size = _itil_os.path.getsize(_path)
+    if _size < 25 * 1024 * 1024:
+        return [_path]
+    _data = _ItilPath(_path).read_bytes()
+    _parts, _chunk = [], 20 * 1024 * 1024
+    for _i in range(0, len(_data), _chunk):
+        _part = f"{_path}-part{_i // _chunk + 1}"
+        _ItilPath(_part).write_bytes(_data[_i:_i + _chunk])
+        _parts.append(_part)
+    return _parts
+
+class _ItilRateStop(RuntimeError):
+    pass
+
+def _itil_fetch_with_ladder(_fn, *_args, **_kwargs):
+    """Outside fetch through the retry ladder, SOP-OPS-AIT-006: three tries in all --
+    try 1 as normal; on failure wait 45 seconds and try 2; on failure wait
+    45 minutes and try 3; on the third failure stop and open a problem ticket
+    through the shared error routine. Pacing: a real pause (time.sleep(1))
+    stands between outside calls. Hard stop: a 429 rate-limit answer, or a
+    403 bot-check answer, stops the run at once; the ladder does not retry it."""
+    for _attempt in range(3):
+        try:
+            _resp = _fn(*_args, **_kwargs)
+            _status = getattr(_resp, "status_code", None)
+            if _status == 429 or _status == 403:
+                raise _ItilRateStop(f"rate-limit or bot-check answer (HTTP {_status}); hard stop")
+            _itil_time.sleep(1)
+            return _resp
+        except _ItilRateStop:
+            raise
+        except Exception as _exc:
+            if _attempt == 0:
+                _itil_time.sleep(45)
+            elif _attempt == 1:
+                _itil_time.sleep(45 * 60)
+            else:
+                _itil_report_error(_exc, step="outside fetch, third failure")
+                raise
+
+def _itil_expected_sha_guard(_standing_sha, _expected_sha):
+    """Version-checked write (4.2): refuse the write when the standing version
+    has moved -- the caller passes the sha it read as expected_sha and the sha
+    standing now; a mismatch stops the write through the error routine."""
+    if _expected_sha is not None and _standing_sha != _expected_sha:
+        _err = RuntimeError(f"version check failed: expected_sha {_expected_sha}, standing {_standing_sha}")
+        _itil_report_error(_err, step="version-checked write")
+        raise _err
+    return True
 import pathlib
 p = pathlib.Path.home() / "workspace/BACKUP-github-websites-only/gilded-pages/index.html"
 t = p.read_text()
