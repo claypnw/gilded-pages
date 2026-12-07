@@ -200,6 +200,19 @@
         cursor: pointer;
       }
       .gp-search-clear:hover { background: var(--quote-bg); color: var(--accent-deep); }
+      .gp-search-allrow { margin-top: 12px; }
+      .gp-search-all {
+        font-family: "Alegreya SC", Georgia, serif;
+        font-size: 15px;
+        color: var(--ink);
+        background: var(--paper);
+        border: 1px solid var(--card-line);
+        border-bottom: 3px solid var(--accent);
+        padding: 6px 12px 5px;
+        cursor: pointer;
+        margin-right: 8px;
+      }
+      .gp-search-all:hover { background: var(--quote-bg); color: var(--accent-deep); }
 
       /* ---------- category sections ---------- */
       .cat-section { margin-top: 42px; scroll-margin-top: 18px; }
@@ -7195,7 +7208,9 @@ var BIG_VENDORS = [
       var panel = document.getElementById("gp-search-panel");
       var input = document.getElementById("gp-search-input");
       var clear = document.getElementById("gp-search-clear");
-      if (!toggle || !panel || !input || !clear) return;
+      var checkAll = document.getElementById("gp-check-all");
+      var clearAll = document.getElementById("gp-clear-all");
+      if (!toggle || !panel || !input || !clear || !checkAll || !clearAll) return;
       panel.hidden = !gpState.open;
       toggle.setAttribute("aria-expanded", gpState.open ? "true" : "false");
       input.value = gpState.q;
@@ -7221,6 +7236,17 @@ var BIG_VENDORS = [
         for (var i = 0; i < bs.length; i++) bs[i].checked = true;
         gpApplySearch(); input.focus();
       });
+      checkAll.addEventListener("click", function () {
+        gpState.off = {};
+        var bs = panel.querySelectorAll(".gp-cat-check");
+        for (var i = 0; i < bs.length; i++) bs[i].checked = true;
+        gpApplySearch();
+      });
+      clearAll.addEventListener("click", function () {
+        var bs = panel.querySelectorAll(".gp-cat-check");
+        for (var i = 0; i < bs.length; i++) { bs[i].checked = false; gpState.off[bs[i].value] = true; }
+        gpApplySearch();
+      });
       gpApplySearch();
     }
 
@@ -7245,6 +7271,7 @@ var BIG_VENDORS = [
       h += '<div class="gp-search-panel" id="gp-search-panel" hidden>';
       h += '<div class="gp-search-box"><span class="mag" aria-hidden="true">\u2315</span><input type="search" id="gp-search-input" placeholder="Try a shop, a town, or a thing" aria-label="Search the Gilded Pages" /></div>';
       h += '<p class="gp-search-note">Enter one or more words to find them in the Pages. Only the checked sections are searched.</p>';
+      h += '<div class="gp-search-allrow"><button type="button" class="gp-search-all" id="gp-check-all">Check all</button><button type="button" class="gp-search-all" id="gp-clear-all">Clear all</button></div>';
       h += '<div class="gp-search-cats" role="group" aria-label="Sections to search">';
       CATEGORIES.forEach(function (c) {
         h += '<label><input type="checkbox" class="gp-cat-check" value="' + c.id + '" checked /> ' + esc(c.name) + '</label>';
