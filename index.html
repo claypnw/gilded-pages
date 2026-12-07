@@ -231,6 +231,7 @@
         margin: 0;
       }
       .cat-gloss { font-style: italic; color: var(--ink-soft); font-size: 15.5px; }
+      .cat-intro { max-width: 68ch; margin: 12px 0 2px; font-size: 16px; line-height: 1.55; }
       .subcat { margin-top: 34px; scroll-margin-top: 18px; }
       .subcat-head {
         display: flex;
@@ -726,7 +727,9 @@ var BIG_CATEGORIES = [
   { id: "equipment", name: "Medical Equipment", gloss: "Durable gear, oxygen & home medical supply" },
   { id: "imaging", name: "Imaging", gloss: "Ultrasound & diagnostic imaging halls" },
   { id: "hearing", name: "Hearing", gloss: "Ear-healers & hearing aids" },
-  { id: "nursing", name: "Nursing & Rehabilitation", gloss: "Skilled nursing & rehabilitation halls" }
+  { id: "nursing", name: "Nursing & Rehabilitation", gloss: "Skilled nursing & rehabilitation halls" },
+  { id: "empire", name: "The East Empire Company", gloss: "Great chains of the holds",
+    intro: "At the very back of this ledger stand the outposts of the great companies \u2014 the East Empire Company and its kin, whose signs rise over every road in the realm. They are not the hold\u2019s own merchants, and these Pages keep them apart on purpose: the book\u2019s heart is with the small stores, the family counters, and the keepers who know thy name. Yet a need sometimes runs past what the small stores hold \u2014 a tire at dusk, a cup on a long road, a part no village smith keeps \u2014 and for those times the Company\u2019s halls stand written here, town by town, so a traveler can find them and be on their way." }
 ];
 
 var BIG_VENDORS = [
@@ -6348,6 +6351,956 @@ var BIG_VENDORS = [
     { hold: "Lakeside", address: "727 N Woodland Rd, Building C, Lakeside", phone: "(928) 369-6077", hours: "Monday\u2013Sunday 9:00 AM \u2013 4:00 PM", note: "Call ahead \u2014 one antique directory marks this shop unverified, though its own Facebook page posted in November 2026. Craft-fair and sale events run Friday\u2013Saturday 10 AM\u20134 PM." }
   ]
 }
+,
+/* ---------------- THE EAST EMPIRE COMPANY ---------------- */
+{
+  slug: "big-starbucks-payson", name: "Starbucks", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-starbucks.webp",
+  alt: "Engraving of a coffee house with a carved mermaid sign over the door, travelers at small tables drinking coffee, sacks of coffee beans by the counter",
+  intro: "The mermaid\u2019s coffee house \u2014 a cup known on every road in the realm, brewed swift and priced by the Company.",
+  locations: [
+    { hold: "Payson", address: "230 E State Hwy 260, Payson", phone: "No phone listed", hours: "Call for hours", note: "A standalone store." },
+    { hold: "Payson", address: "401 E Hwy 260, Payson", phone: "No phone listed", hours: "Call for hours", note: "The counter inside Safeway." }
+  ]
+},
+{
+  slug: "big-mcdonalds-payson", name: "McDonald's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-mcdonalds.webp",
+  alt: "Engraving of a roadside feast hall with two great golden arches over its door, long tables of travelers eating burgers and fries",
+  intro: "The golden arches \u2014 a feast hall known in every hold, where the fries are salted and the line moves swift.",
+  locations: [
+    { hold: "Payson", address: "101 S Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-burger-king-payson", name: "Burger King", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-burger-king.webp",
+  alt: "Engraving of a crowned king at a feast table holding a great stacked burger like a royal scepter, courtiers grilling over open flame",
+  intro: "The Burger King\u2019s hall \u2014 flame-grilled patties served with royal ceremony, made thy way.",
+  locations: [
+    { hold: "Payson", address: "301 S Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-wendys-payson", name: "Wendy's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-wendys.webp",
+  alt: "Engraving of a smiling red-haired girl with braids behind a tavern counter, square patties sizzling on a grill, frosty cups in a row",
+  intro: "The red-haired keeper\u2019s counter \u2014 square patties off the grill and a frosty cup to finish.",
+  locations: [
+    { hold: "Payson", address: "911 S Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-taco-bell-payson", name: "Taco Bell", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-taco-bell.webp",
+  alt: "Engraving of a mission bell tower above a courtyard where cooks fold tortillas on a great griddle, strings of chiles overhead",
+  intro: "The bell tower kitchen \u2014 folded tortillas and spiced fillings, rung out swift at almost any hour.",
+  locations: [
+    { hold: "Payson", address: "110 E State Hwy 260, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-subway-payson", name: "Subway", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-subway.webp",
+  alt: "Engraving of a sandwich-wright at a long counter building a layered sandwich as long as a shield, loaves and greens in baskets",
+  intro: "The sandwich-wright\u2019s bench \u2014 a long layered sandwich built to thy measure, slice by slice.",
+  locations: [
+    { hold: "Payson", address: "300 N Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours", note: "Inside Walmart." },
+    { hold: "Payson", address: "128 E State Hwy 260, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-dairy-queen-payson", name: "Dairy Queen", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dairy-queen.webp",
+  alt: "Engraving of a dairy queen in a crown serving soft-serve swirls in cones to happy children at a country stand",
+  intro: "The Dairy Queen\u2019s stand \u2014 soft swirls in a cone, and a grill besides; a crown of cream for the road.",
+  locations: [
+    { hold: "Payson", address: "601 S Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-jack-in-the-box-payson", name: "Jack in the Box", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-jack-in-the-box.webp",
+  alt: "Engraving of a jester leaping out of a great wooden box on a feast counter, startled travelers laughing, burgers beside him",
+  intro: "The jester\u2019s box \u2014 spring out for burgers, tacos, and whatever the fool is frying tonight.",
+  locations: [
+    { hold: "Payson", address: "301 E State Hwy 260, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-arbys-payson", name: "Arby's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-arbys.webp",
+  alt: "Engraving of a tall wide-brimmed hat on a stand above a counter of sliced roast-beef sandwiches, a carving knife at work",
+  intro: "The tall hat\u2019s carving counter \u2014 roast beef sliced thin and stacked high.",
+  locations: [
+    { hold: "Payson", address: "167 N Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-jimmy-johns-payson", name: "Jimmy John's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-jimmy-johns.webp",
+  alt: "Engraving of a courier on a galloping horse delivering a wrapped sandwich to a farmhouse door, dust flying",
+  intro: "The swift courier\u2019s sandwich \u2014 galloped to thy door before the ink on the order dries.",
+  locations: [
+    { hold: "Payson", address: "303 E State Hwy 260, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-chipotle-mexican-grill-payson", name: "Chipotle Mexican Grill", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-chipotle.webp",
+  alt: "Engraving of smoked red peppers hanging in strings over a grill, great burritos wrapped like scrolls on a board",
+  intro: "The smoked-pepper grill \u2014 burritos wrapped like scrolls, and a heat that earns its keep.",
+  locations: [
+    { hold: "Payson", address: "108 S Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-culvers-payson", name: "Culver's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-culvers.webp",
+  alt: "Engraving of a farm kitchen with a buttered burger on a platter and a custard churn, cows grazing in a meadow beyond the window",
+  intro: "The butter-burger farm kitchen \u2014 a fresh patty in a buttered bun, and custard churned the same day.",
+  locations: [
+    { hold: "Payson", address: "805 E State Hwy 260, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-dominos-pizza-payson", name: "Domino's Pizza", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dominos.webp",
+  alt: "Engraving of a row of domino tiles toppling toward a pizza oven, a courier hurrying with a flat round box",
+  intro: "The falling tiles \u2014 a hot round pie raced to thy door in its flat box.",
+  locations: [
+    { hold: "Payson", address: "807 S Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-pizza-hut-payson", name: "Pizza Hut", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-pizza-hut.webp",
+  alt: "Engraving of a red-roofed hut where a baker lifts a great round pizza on a wooden peel from a stone oven",
+  intro: "The red-roofed hut \u2014 pan pies and breadsticks under the realm\u2019s best-known roof.",
+  locations: [
+    { hold: "Payson", address: "113 S Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-dennys-payson", name: "Denny's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dennys.webp",
+  alt: "Engraving of a roadside diner at dawn with lamps still lit, travelers eating breakfast at a long counter, eggs and coffee steaming",
+  intro: "The dawn diner \u2014 lamps lit at any hour, and breakfast for travelers of the night road.",
+  locations: [
+    { hold: "Payson", address: "312 S Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-chilis-grill-bar-payson", name: "Chili's Grill & Bar", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-chilis.webp",
+  alt: "Engraving of a great red chili pepper carved over a southwestern tavern door, sizzling skillets carried to tables",
+  intro: "The red pepper tavern \u2014 sizzling skillets and southwestern spice, under the carved chili.",
+  locations: [
+    { hold: "Payson", address: "900 S Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-bashas-payson", name: "Bashas'", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-bashas.webp",
+  alt: "Engraving of a desert grocery hall with woven baskets of bread, chiles and melons, red mountains seen through the door",
+  intro: "The desert larder \u2014 bread, chiles, and melons in woven baskets, under the red mountains.",
+  locations: [
+    { hold: "Payson", address: "142 E State Hwy 260, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-walgreens-payson", name: "Walgreens", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-walgreens.webp",
+  alt: "Engraving of a corner apothecary shop at a crossroads, shelves of bottles and tonics, a mortar and pestle on the counter",
+  intro: "The corner apothecary of the Company \u2014 tonics, remedies, and a counter for every small need, at the crossroads.",
+  locations: [
+    { hold: "Payson", address: "100 S Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-dollar-general-payson", name: "Dollar General", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dollar-general.webp",
+  alt: "Engraving of a small general store on a country road, barrels, bolts of cloth and dry goods, plain folk with baskets",
+  intro: "The country general store \u2014 barrels, cloth, and dry goods for the small-town road.",
+  locations: [
+    { hold: "Payson", address: "143 Tonto Creek Trail, Payson", phone: "No phone listed", hours: "Call for hours", note: "Star Valley side; its own listing says Payson." }
+  ]
+},
+{
+  slug: "big-dollar-tree-payson", name: "Dollar Tree", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dollar-tree.webp",
+  alt: "Engraving of a great tree hung with coins, ribbons and small useful goods, travelers picking treasures from its branches",
+  intro: "The coin tree \u2014 small useful treasures hung for the picking, each for a song.",
+  locations: [
+    { hold: "Payson", address: "200 E State Hwy 260, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-harbor-freight-tools-payson", name: "Harbor Freight Tools", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-harbor-freight.webp",
+  alt: "Engraving of a harbor warehouse where dockworkers unload crates of tools, anvils, ropes and lanterns",
+  intro: "The harbor tool warehouse \u2014 anvils, ropes, and lanterns by the crate, at dockside prices.",
+  locations: [
+    { hold: "Payson", address: "400 E State Hwy 260, Ste B, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-petsmart-payson", name: "PetSmart", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-petsmart.webp",
+  alt: "Engraving of a cheerful pet market hall, dogs on leads, cats in baskets, birds in cages, a keeper handing out treats",
+  intro: "The great pet market \u2014 dogs, cats, and singing birds, with a keeper for every creature.",
+  locations: [
+    { hold: "Payson", address: "400 E State Hwy 260, Ste C, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-bealls-outlet-payson", name: "Bealls Outlet", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-bealls-outlet.webp",
+  alt: "Engraving of a clothing hall with racks of garments and open bargain chests, shoppers holding up cloaks",
+  intro: "The bargain garment hall \u2014 racks of cloaks and open chests of cloth, priced for the finding.",
+  locations: [
+    { hold: "Payson", address: "305 S Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-circle-k-payson", name: "Circle K", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-circle-k.webp",
+  alt: "Engraving of a roadside store at midnight with a lantern that never goes out, a night traveler warming his hands",
+  intro: "The never-dark store \u2014 a lantern lit at midnight on the traveler\u2019s road.",
+  locations: [
+    { hold: "Payson", address: "606 N Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-speedway-payson", name: "Speedway", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-speedway.webp",
+  alt: "Engraving of a swift fuel stop on a fast road, racing horses in stalls and wagons taking on supplies",
+  intro: "The swift fuel stop \u2014 tanks filled, horses rested, and back to the fast road.",
+  locations: [
+    { hold: "Payson", address: "910 S Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Payson", address: "701 E State Hwy 260, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-maverik-payson", name: "Maverik", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-maverik.webp",
+  alt: "Engraving of a frontier adventure stop under desert cliffs, a cowboy loading supplies onto a wagon",
+  intro: "The frontier adventure stop \u2014 supplies for the desert road, under the red cliffs.",
+  locations: [
+    { hold: "Payson", address: "715 N Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-chevron-payson", name: "Chevron", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-chevron.webp",
+  alt: "Engraving of roadside fuel pumps under a banner of chevron stripes, an attendant filling a traveler\u2019s tank",
+  intro: "The striped-shield fuel post \u2014 an attendant to fill thy tank on the road.",
+  locations: [
+    { hold: "Payson", address: "706 E State Hwy 260, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-verizon-payson", name: "Verizon", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-verizon.webp",
+  alt: "Engraving of a tall signal tower on a hill sending light signals across a valley, messengers below holding glowing slates",
+  intro: "The signal tower \u2014 light-signals across the valley, and slates that speak afar.",
+  locations: [
+    { hold: "Payson", address: "300 E State Hwy 260, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-t-mobile-payson", name: "T-Mobile", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-t-mobile.webp",
+  alt: "Engraving of a signal tower flying a magenta banner, messengers holding glowing slates at its base",
+  intro: "The magenta banner tower \u2014 signals for thy slate, flown in bright colors.",
+  locations: [
+    { hold: "Payson", address: "113 E State Hwy 260, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-cricket-wireless-payson", name: "Cricket Wireless", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-cricket-wireless.webp",
+  alt: "Engraving of a small signal shop with a cricket carved on its signpost, travelers holding glowing slates",
+  intro: "The cricket\u2019s signal shop \u2014 a small post with a cheerful sign, and slates within.",
+  locations: [
+    { hold: "Payson", address: "512 S Beeline Hwy, #1-2, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-big-o-tires-payson", name: "Big O Tires", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-big-o-tires.webp",
+  alt: "Engraving of a wheelwright\u2019s yard with great round black tires stacked like millstones, a smith fitting one to a wagon",
+  intro: "The wheelwright\u2019s yard \u2014 great round tires stacked like millstones, fitted while thou waitest.",
+  locations: [
+    { hold: "Payson", address: "901 S Beeline Hwy, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-napa-auto-parts-payson", name: "NAPA Auto Parts", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-napa.webp",
+  alt: "Engraving of a parts counter with tall shelves of wagon parts, a clerk on a ladder fetching a part",
+  intro: "The parts counter of long shelves \u2014 a clerk on a ladder fetching the very part thou needest.",
+  locations: [
+    { hold: "Payson", address: "513 E Granite Dells Rd, Payson", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Payson", address: "556 W Main St, Payson", phone: "No phone listed", hours: "Call for hours", note: "A NAPA AutoCare Center stands here." }
+  ]
+},
+{
+  slug: "big-firestone-complete-auto-care-payson", name: "Firestone Complete Auto Care", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-firestone.webp",
+  alt: "Engraving of a forge with a glowing stone hearth where a wheelwright fits iron tires to wooden wheels",
+  intro: "The forge of the fire stone \u2014 iron tires fitted hot to wooden wheels.",
+  locations: [
+    { hold: "Payson", address: "104 W Airport Rd, Payson", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-lapperts-icecream-pine", name: "Lappert's Icecream", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-lapperts-icecream.webp",
+  alt: "Engraving of an ice-cream cart with a striped awning in a pine village, children holding tall cones",
+  intro: "The ice-cream cart \u2014 tall cones under a striped awning, in the pine village.",
+  locations: [
+    { hold: "Pine", address: "3936 AZ-87, Pine", phone: "No phone listed", hours: "Call for hours", note: "The ice cream counter inside the Gingerbread House." }
+  ]
+},
+{
+  slug: "big-hot-stuff-pizza-pine", name: "Hot Stuff Pizza", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-hot-stuff-pizza.webp",
+  alt: "Engraving of a small pizza oven with flames leaping as a baker slides in a pie, travelers waiting at a counter",
+  intro: "The little oven of leaping flames \u2014 a hot pie from the Kwik Stop\u2019s own hearth.",
+  locations: [
+    { hold: "Pine", address: "4102 AZ-87, Pine", phone: "No phone listed", hours: "Call for hours", note: "Inside Uncle Tom's Kwik Stop." }
+  ]
+},
+{
+  slug: "big-texaco-pine", name: "Texaco", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-texaco.webp",
+  alt: "Engraving of vintage fuel pumps under a red star banner on a pine-country road, an old wagon taking on fuel",
+  intro: "The red star fuel post \u2014 vintage pumps on the pine-country road.",
+  locations: [
+    { hold: "Pine", address: "4102 AZ-87, Pine", phone: "No phone listed", hours: "Call for hours", note: "At Uncle Tom's Kwik Stop." }
+  ]
+},
+{
+  slug: "big-chevron-pine", name: "Chevron", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-chevron.webp",
+  alt: "Engraving of roadside fuel pumps under a banner of chevron stripes, an attendant filling a traveler\u2019s tank",
+  intro: "The striped-shield fuel post \u2014 an attendant to fill thy tank on the road.",
+  locations: [
+    { hold: "Pine", address: "4102 N Hwy 87, Pine", phone: "No phone listed", hours: "Call for hours", note: "At Uncle Tom's Kwik Stop." }
+  ]
+},
+{
+  slug: "big-starbucks-camp-verde", name: "Starbucks", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-starbucks.webp",
+  alt: "Engraving of a coffee house with a carved mermaid sign over the door, travelers at small tables drinking coffee, sacks of coffee beans by the counter",
+  intro: "The mermaid\u2019s coffee house \u2014 a cup known on every road in the realm, brewed swift and priced by the Company.",
+  locations: [
+    { hold: "Camp Verde", address: "1620 W Highway 260, Camp Verde", phone: "No phone listed", hours: "Call for hours", note: "Kokopelli Plaza." }
+  ]
+},
+{
+  slug: "big-dutch-bros-coffee-camp-verde", name: "Dutch Bros Coffee", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dutch-bros.webp",
+  alt: "Engraving of two cheerful brothers at a small drive-through coffee stand handing cups up to riders on horseback",
+  intro: "The two brothers\u2019 coffee stand \u2014 cups handed up to riders, with a cheer that travels.",
+  locations: [
+    { hold: "Camp Verde", address: "211 George Rothrock Rd, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-mcdonalds-camp-verde", name: "McDonald's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-mcdonalds.webp",
+  alt: "Engraving of a roadside feast hall with two great golden arches over its door, long tables of travelers eating burgers and fries",
+  intro: "The golden arches \u2014 a feast hall known in every hold, where the fries are salted and the line moves swift.",
+  locations: [
+    { hold: "Camp Verde", address: "Finnie Flat Rd, Camp Verde", phone: "No phone listed", hours: "Call for hours", note: "The listing gives the road only \u2014 no street number." }
+  ]
+},
+{
+  slug: "big-burger-king-camp-verde", name: "Burger King", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-burger-king.webp",
+  alt: "Engraving of a crowned king at a feast table holding a great stacked burger like a royal scepter, courtiers grilling over open flame",
+  intro: "The Burger King\u2019s hall \u2014 flame-grilled patties served with royal ceremony, made thy way.",
+  locations: [
+    { hold: "Camp Verde", address: "365 N Goswick Way, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-wendys-camp-verde", name: "Wendy's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-wendys.webp",
+  alt: "Engraving of a smiling red-haired girl with braids behind a tavern counter, square patties sizzling on a grill, frosty cups in a row",
+  intro: "The red-haired keeper\u2019s counter \u2014 square patties off the grill and a frosty cup to finish.",
+  locations: [
+    { hold: "Camp Verde", address: "1897 W Pueblo Ridge Rd, Suite C, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-taco-bell-camp-verde", name: "Taco Bell", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-taco-bell.webp",
+  alt: "Engraving of a mission bell tower above a courtyard where cooks fold tortillas on a great griddle, strings of chiles overhead",
+  intro: "The bell tower kitchen \u2014 folded tortillas and spiced fillings, rung out swift at almost any hour.",
+  locations: [
+    { hold: "Camp Verde", address: "1602 W Highway 260, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-subway-camp-verde", name: "Subway", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-subway.webp",
+  alt: "Engraving of a sandwich-wright at a long counter building a layered sandwich as long as a shield, loaves and greens in baskets",
+  intro: "The sandwich-wright\u2019s bench \u2014 a long layered sandwich built to thy measure, slice by slice.",
+  locations: [
+    { hold: "Camp Verde", address: "1673 W Hwy 260, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-sonic-drive-in-camp-verde", name: "Sonic Drive-In", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-sonic.webp",
+  alt: "Engraving of a drive-in feast stop where serving lads on roller skates carry trays to waiting wagons",
+  intro: "The skating servers\u2019 stop \u2014 trays carried swift to thy wagon, roller-skates and all.",
+  locations: [
+    { hold: "Camp Verde", address: "350 W Castle Lane, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-dairy-queen-grill-chill-camp-verde", name: "Dairy Queen Grill & Chill", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dairy-queen.webp",
+  alt: "Engraving of a dairy queen in a crown serving soft-serve swirls in cones to happy children at a country stand",
+  intro: "The Dairy Queen\u2019s stand \u2014 soft swirls in a cone, and a grill besides; a crown of cream for the road.",
+  locations: [
+    { hold: "Camp Verde", address: "1580 AZ-260, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-little-caesars-pizza-camp-verde", name: "Little Caesars Pizza", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-little-caesars.webp",
+  alt: "Engraving of a little emperor in a toga holding a round pizza like a shield, a spear of breadsticks in his other hand",
+  intro: "The little emperor\u2019s bakery \u2014 a round pie held like a shield, hot and ready.",
+  locations: [
+    { hold: "Camp Verde", address: "1673 W Hwy 260, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-dominos-pizza-camp-verde", name: "Domino's Pizza", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dominos.webp",
+  alt: "Engraving of a row of domino tiles toppling toward a pizza oven, a courier hurrying with a flat round box",
+  intro: "The falling tiles \u2014 a hot round pie raced to thy door in its flat box.",
+  locations: [
+    { hold: "Camp Verde", address: "452 Finnie Flat Rd, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-dennys-camp-verde", name: "Denny's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dennys.webp",
+  alt: "Engraving of a roadside diner at dawn with lamps still lit, travelers eating breakfast at a long counter, eggs and coffee steaming",
+  intro: "The dawn diner \u2014 lamps lit at any hour, and breakfast for travelers of the night road.",
+  locations: [
+    { hold: "Camp Verde", address: "1630 W Arizona Highway 260, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-bashas-camp-verde", name: "Bashas'", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-bashas.webp",
+  alt: "Engraving of a desert grocery hall with woven baskets of bread, chiles and melons, red mountains seen through the door",
+  intro: "The desert larder \u2014 bread, chiles, and melons in woven baskets, under the red mountains.",
+  locations: [
+    { hold: "Camp Verde", address: "650 Finnie Flat Rd, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-dollar-general-camp-verde", name: "Dollar General", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dollar-general.webp",
+  alt: "Engraving of a small general store on a country road, barrels, bolts of cloth and dry goods, plain folk with baskets",
+  intro: "The country general store \u2014 barrels, cloth, and dry goods for the small-town road.",
+  locations: [
+    { hold: "Camp Verde", address: "1000 Finnie Flat Rd, Camp Verde", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Camp Verde", address: "2775 S Verde Lakes Dr, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-tractor-supply-co-camp-verde", name: "Tractor Supply Co.", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-tractor-supply.webp",
+  alt: "Engraving of a farm supply hall with plows, feed sacks and boots, farmers loading a wagon",
+  intro: "The farm supply hall \u2014 plows, feed, and boots for the working farm.",
+  locations: [
+    { hold: "Camp Verde", address: "311 N Goswick Way, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-napa-auto-parts-camp-verde", name: "NAPA Auto Parts", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-napa.webp",
+  alt: "Engraving of a parts counter with tall shelves of wagon parts, a clerk on a ladder fetching a part",
+  intro: "The parts counter of long shelves \u2014 a clerk on a ladder fetching the very part thou needest.",
+  locations: [
+    { hold: "Camp Verde", address: "522 Finnie Flat Rd, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-oreilly-auto-parts-camp-verde", name: "O'Reilly Auto Parts", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-oreilly.webp",
+  alt: "Engraving of a cheerful Irish parts keeper under a green banner, shelves of parts behind his counter",
+  intro: "The green-banner parts house \u2014 a cheerful keeper and shelves of parts behind him.",
+  locations: [
+    { hold: "Camp Verde", address: "1016 Finnie Flat Rd, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-starbucks-sedona", name: "Starbucks", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-starbucks.webp",
+  alt: "Engraving of a coffee house with a carved mermaid sign over the door, travelers at small tables drinking coffee, sacks of coffee beans by the counter",
+  intro: "The mermaid\u2019s coffee house \u2014 a cup known on every road in the realm, brewed swift and priced by the Company.",
+  locations: [
+    { hold: "Sedona", address: "1885 W State Rte 89A, Sedona", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Sedona", address: "160 Coffee Pot Dr, Sedona", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-mcdonalds-sedona", name: "McDonald's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-mcdonalds.webp",
+  alt: "Engraving of a roadside feast hall with two great golden arches over its door, long tables of travelers eating burgers and fries",
+  intro: "The golden arches \u2014 a feast hall known in every hold, where the fries are salted and the line moves swift.",
+  locations: [
+    { hold: "Sedona", address: "2380 W State Rte 89A, Sedona", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-subway-sedona", name: "Subway", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-subway.webp",
+  alt: "Engraving of a sandwich-wright at a long counter building a layered sandwich as long as a shield, loaves and greens in baskets",
+  intro: "The sandwich-wright\u2019s bench \u2014 a long layered sandwich built to thy measure, slice by slice.",
+  locations: [
+    { hold: "Sedona", address: "182 Coffee Pot Dr Ste A, Sedona", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Sedona", address: "6501 State Route 179, Sedona", phone: "No phone listed", hours: "Call for hours", note: "Village of Oak Creek." }
+  ]
+},
+{
+  slug: "big-chipotle-mexican-grill-sedona", name: "Chipotle Mexican Grill", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-chipotle.webp",
+  alt: "Engraving of smoked red peppers hanging in strings over a grill, great burritos wrapped like scrolls on a board",
+  intro: "The smoked-pepper grill \u2014 burritos wrapped like scrolls, and a heat that earns its keep.",
+  locations: [
+    { hold: "Sedona", address: "361 Forest Rd, Sedona", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-dominos-pizza-sedona", name: "Domino's Pizza", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dominos.webp",
+  alt: "Engraving of a row of domino tiles toppling toward a pizza oven, a courier hurrying with a flat round box",
+  intro: "The falling tiles \u2014 a hot round pie raced to thy door in its flat box.",
+  locations: [
+    { hold: "Sedona", address: "1890 W State Route 89A, Sedona", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-starbucks-show-low", name: "Starbucks", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-starbucks.webp",
+  alt: "Engraving of a coffee house with a carved mermaid sign over the door, travelers at small tables drinking coffee, sacks of coffee beans by the counter",
+  intro: "The mermaid\u2019s coffee house \u2014 a cup known on every road in the realm, brewed swift and priced by the Company.",
+  locations: [
+    { hold: "Show Low", address: "421 N White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Show Low", address: "900 W Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours", note: "The counter inside Safeway." },
+    { hold: "Lakeside", address: "20 W White Mountain Blvd, Lakeside", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-mcdonalds-show-low", name: "McDonald's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-mcdonalds.webp",
+  alt: "Engraving of a roadside feast hall with two great golden arches over its door, long tables of travelers eating burgers and fries",
+  intro: "The golden arches \u2014 a feast hall known in every hold, where the fries are salted and the line moves swift.",
+  locations: [
+    { hold: "Show Low", address: "225 White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Lakeside", address: "6 W White Mountain Rd, Lakeside", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-burger-king-show-low", name: "Burger King", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-burger-king.webp",
+  alt: "Engraving of a crowned king at a feast table holding a great stacked burger like a royal scepter, courtiers grilling over open flame",
+  intro: "The Burger King\u2019s hall \u2014 flame-grilled patties served with royal ceremony, made thy way.",
+  locations: [
+    { hold: "Show Low", address: "100 W Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Pinetop", address: "365 E White Mountain Blvd, Pinetop", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-wendys-show-low", name: "Wendy's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-wendys.webp",
+  alt: "Engraving of a smiling red-haired girl with braids behind a tavern counter, square patties sizzling on a grill, frosty cups in a row",
+  intro: "The red-haired keeper\u2019s counter \u2014 square patties off the grill and a frosty cup to finish.",
+  locations: [
+    { hold: "Show Low", address: "5201 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-taco-bell-show-low", name: "Taco Bell", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-taco-bell.webp",
+  alt: "Engraving of a mission bell tower above a courtyard where cooks fold tortillas on a great griddle, strings of chiles overhead",
+  intro: "The bell tower kitchen \u2014 folded tortillas and spiced fillings, rung out swift at almost any hour.",
+  locations: [
+    { hold: "Show Low", address: "4425 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Lakeside", address: "127 W White Mountain Blvd, Lakeside", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-subway-show-low", name: "Subway", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-subway.webp",
+  alt: "Engraving of a sandwich-wright at a long counter building a layered sandwich as long as a shield, loaves and greens in baskets",
+  intro: "The sandwich-wright\u2019s bench \u2014 a long layered sandwich built to thy measure, slice by slice.",
+  locations: [
+    { hold: "Show Low", address: "161 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Show Low", address: "4431 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Lakeside", address: "20 E White Mountain Blvd, Lakeside", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-sonic-drive-in-show-low", name: "Sonic Drive-In", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-sonic.webp",
+  alt: "Engraving of a drive-in feast stop where serving lads on roller skates carry trays to waiting wagons",
+  intro: "The skating servers\u2019 stop \u2014 trays carried swift to thy wagon, roller-skates and all.",
+  locations: [
+    { hold: "Show Low", address: "640 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-dairy-queen-show-low", name: "Dairy Queen", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dairy-queen.webp",
+  alt: "Engraving of a dairy queen in a crown serving soft-serve swirls in cones to happy children at a country stand",
+  intro: "The Dairy Queen\u2019s stand \u2014 soft swirls in a cone, and a grill besides; a crown of cream for the road.",
+  locations: [
+    { hold: "Show Low", address: "160 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-jack-in-the-box-show-low", name: "Jack in the Box", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-jack-in-the-box.webp",
+  alt: "Engraving of a jester leaping out of a great wooden box on a feast counter, startled travelers laughing, burgers beside him",
+  intro: "The jester\u2019s box \u2014 spring out for burgers, tacos, and whatever the fool is frying tonight.",
+  locations: [
+    { hold: "Show Low", address: "4435 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-kfc-show-low", name: "KFC", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-kfc.webp",
+  alt: "Engraving of a white-suited colonel with a bow tie serving a bucket of fried chicken at a country table",
+  intro: "The Colonel\u2019s country table \u2014 fried chicken by the bucket, served with ceremony.",
+  locations: [
+    { hold: "Show Low", address: "180 N White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Lakeside", address: "44 E White Mountain Rd, Lakeside", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-carls-jr-show-low", name: "Carl's Jr.", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-carls-jr.webp",
+  alt: "Engraving of a smiling golden star shining over a roadside burger stand, travelers at picnic tables",
+  intro: "The smiling star\u2019s burger stand \u2014 a bright sign and a charbroiled patty.",
+  locations: [
+    { hold: "Show Low", address: "5401 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-arbys-show-low", name: "Arby's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-arbys.webp",
+  alt: "Engraving of a tall wide-brimmed hat on a stand above a counter of sliced roast-beef sandwiches, a carving knife at work",
+  intro: "The tall hat\u2019s carving counter \u2014 roast beef sliced thin and stacked high.",
+  locations: [
+    { hold: "Show Low", address: "680 W Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-culvers-show-low", name: "Culver's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-culvers.webp",
+  alt: "Engraving of a farm kitchen with a buttered burger on a platter and a custard churn, cows grazing in a meadow beyond the window",
+  intro: "The butter-burger farm kitchen \u2014 a fresh patty in a buttered bun, and custard churned the same day.",
+  locations: [
+    { hold: "Show Low", address: "4595 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-firehouse-subs-show-low", name: "Firehouse Subs", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-firehouse-subs.webp",
+  alt: "Engraving of a fire brigade hall where firefighters in helmets build long sandwiches on a trestle table",
+  intro: "The fire brigade\u2019s sandwich table \u2014 long subs built by the crew that answers the bell.",
+  locations: [
+    { hold: "Show Low", address: "5551 S White Mountain Rd, Ste 4, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-panda-express-show-low", name: "Panda Express", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-panda-express.webp",
+  alt: "Engraving of a panda working a great wok in an eastern kitchen, steam rising over bowls of rice and glazed meats",
+  intro: "The panda\u2019s wok kitchen \u2014 steam, glazed meats, and rice by the bowl.",
+  locations: [
+    { hold: "Show Low", address: "5301 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-dominos-pizza-show-low", name: "Domino's Pizza", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dominos.webp",
+  alt: "Engraving of a row of domino tiles toppling toward a pizza oven, a courier hurrying with a flat round box",
+  intro: "The falling tiles \u2014 a hot round pie raced to thy door in its flat box.",
+  locations: [
+    { hold: "Show Low", address: "1240 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Lakeside", address: "20 W White Mountain Blvd, Lakeside", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-pizza-hut-show-low", name: "Pizza Hut", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-pizza-hut.webp",
+  alt: "Engraving of a red-roofed hut where a baker lifts a great round pizza on a wooden peel from a stone oven",
+  intro: "The red-roofed hut \u2014 pan pies and breadsticks under the realm\u2019s best-known roof.",
+  locations: [
+    { hold: "Show Low", address: "4460 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-little-caesars-show-low", name: "Little Caesars", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-little-caesars.webp",
+  alt: "Engraving of a little emperor in a toga holding a round pizza like a shield, a spear of breadsticks in his other hand",
+  intro: "The little emperor\u2019s bakery \u2014 a round pie held like a shield, hot and ready.",
+  locations: [
+    { hold: "Show Low", address: "1651 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Pinetop", address: "485 E White Mountain Blvd, Pinetop", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-papa-johns-show-low", name: "Papa John's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-papa-johns.webp",
+  alt: "Engraving of a fatherly baker tossing pizza dough in the air in a family bakery, children watching",
+  intro: "The father\u2019s bakery \u2014 dough tossed high and pies made for the family table.",
+  locations: [
+    { hold: "Lakeside", address: "5658 AZ-260, Suite 24, Lakeside", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-dennys-show-low", name: "Denny's", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dennys.webp",
+  alt: "Engraving of a roadside diner at dawn with lamps still lit, travelers eating breakfast at a long counter, eggs and coffee steaming",
+  intro: "The dawn diner \u2014 lamps lit at any hour, and breakfast for travelers of the night road.",
+  locations: [
+    { hold: "Show Low", address: "4471 White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-dollar-general-show-low", name: "Dollar General", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dollar-general.webp",
+  alt: "Engraving of a small general store on a country road, barrels, bolts of cloth and dry goods, plain folk with baskets",
+  intro: "The country general store \u2014 barrels, cloth, and dry goods for the small-town road.",
+  locations: [
+    { hold: "Show Low", address: "1701 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Show Low", address: "650 N Clark Rd, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Pinetop", address: "321 E White Mountain Blvd, Pinetop", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-dollar-tree-show-low", name: "Dollar Tree", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-dollar-tree.webp",
+  alt: "Engraving of a great tree hung with coins, ribbons and small useful goods, travelers picking treasures from its branches",
+  intro: "The coin tree \u2014 small useful treasures hung for the picking, each for a song.",
+  locations: [
+    { hold: "Show Low", address: "4441 S White Mountain Rd, Ste 102, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-family-dollar-show-low", name: "Family Dollar", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-family-dollar.webp",
+  alt: "Engraving of a family general store where parents and children fill baskets with household goods",
+  intro: "The family store \u2014 household goods by the basket, priced for the household purse.",
+  locations: [
+    { hold: "Show Low", address: "161 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours", note: "Safeway Plaza." },
+    { hold: "Lakeside", address: "20 E White Mountain Blvd #8a, Lakeside", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Pinetop", address: "2604 E White Mountain Blvd, Pinetop", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-harbor-freight-tools-show-low", name: "Harbor Freight Tools", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-harbor-freight.webp",
+  alt: "Engraving of a harbor warehouse where dockworkers unload crates of tools, anvils, ropes and lanterns",
+  intro: "The harbor tool warehouse \u2014 anvils, ropes, and lanterns by the crate, at dockside prices.",
+  locations: [
+    { hold: "Show Low", address: "4421 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-c-a-l-ranch-stores-show-low", name: "C-A-L Ranch Stores", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-c-a-l-ranch.webp",
+  alt: "Engraving of a ranch supply hall with ropes, boots, hats and feed sacks, cowboys trying on boots",
+  intro: "The ranch supply hall \u2014 ropes, boots, and feed for the ranch road.",
+  locations: [
+    { hold: "Show Low", address: "750 W Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-ace-hardware-show-low", name: "Ace Hardware", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-ace-hardware.webp",
+  alt: "Engraving of a helpful hardware keeper handing a hammer across a wooden counter, shelves of tools behind him",
+  intro: "The helpful keeper\u2019s counter \u2014 a hammer handed over with good counsel.",
+  locations: [
+    { hold: "Show Low", address: "221 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Pinetop", address: "95 W White Mountain Blvd, Pinetop", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-t-j-maxx-show-low", name: "T.J. Maxx", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-t-j-maxx.webp",
+  alt: "Engraving of a treasure hall of fine garments on racks, shoppers finding bargains among silks and cloaks",
+  intro: "The treasure hall of fine garments \u2014 silks and cloaks at finding-prices.",
+  locations: [
+    { hold: "Show Low", address: "700 W Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-boot-barn-show-low", name: "Boot Barn", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-boot-barn.webp",
+  alt: "Engraving of a great barn filled with rows of boots, hats and saddles, a cowboy trying on a pair",
+  intro: "The great boot barn \u2014 rows of boots, hats, and saddles under one roof.",
+  locations: [
+    { hold: "Show Low", address: "4481 S White Mountain Rd, Ste 4, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-planet-fitness-show-low", name: "Planet Fitness", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-planet-fitness.webp",
+  alt: "Engraving of a gymnasium where strong folk lift great stones and pull ropes, banners overhead",
+  intro: "The training hall of the strong \u2014 stones lifted and ropes pulled, open to any traveler.",
+  locations: [
+    { hold: "Show Low", address: "750 W Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-supercuts-show-low", name: "Supercuts", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-supercuts.webp",
+  alt: "Engraving of a barber\u2019s hall with a row of chairs and mirrors, barbers giving quick haircuts",
+  intro: "The quick barber\u2019s hall \u2014 a row of chairs and mirrors, and a trim in no time.",
+  locations: [
+    { hold: "Show Low", address: "5551 S White Mountain Rd #1, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-circle-k-show-low", name: "Circle K", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-circle-k.webp",
+  alt: "Engraving of a roadside store at midnight with a lantern that never goes out, a night traveler warming his hands",
+  intro: "The never-dark store \u2014 a lantern lit at midnight on the traveler\u2019s road.",
+  locations: [
+    { hold: "Show Low", address: "1600 W Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Lakeside", address: "1654 W White Mountain Blvd, Lakeside", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Pinetop", address: "453 E White Mountain Blvd, Pinetop", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-speedway-show-low", name: "Speedway", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-speedway.webp",
+  alt: "Engraving of a swift fuel stop on a fast road, racing horses in stalls and wagons taking on supplies",
+  intro: "The swift fuel stop \u2014 tanks filled, horses rested, and back to the fast road.",
+  locations: [
+    { hold: "Show Low", address: "331 W Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-maverik-show-low", name: "Maverik", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-maverik.webp",
+  alt: "Engraving of a frontier adventure stop under desert cliffs, a cowboy loading supplies onto a wagon",
+  intro: "The frontier adventure stop \u2014 supplies for the desert road, under the red cliffs.",
+  locations: [
+    { hold: "Show Low", address: "901 N Penrod Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-chevron-show-low", name: "Chevron", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-chevron.webp",
+  alt: "Engraving of roadside fuel pumps under a banner of chevron stripes, an attendant filling a traveler\u2019s tank",
+  intro: "The striped-shield fuel post \u2014 an attendant to fill thy tank on the road.",
+  locations: [
+    { hold: "Pinetop", address: "971 E White Mountain Blvd, Pinetop", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-verizon-show-low", name: "Verizon", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-verizon.webp",
+  alt: "Engraving of a tall signal tower on a hill sending light signals across a valley, messengers below holding glowing slates",
+  intro: "The signal tower \u2014 light-signals across the valley, and slates that speak afar.",
+  locations: [
+    { hold: "Show Low", address: "451 N White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Show Low", address: "4431 S White Mountain Rd, Ste C5, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-cricket-wireless-show-low", name: "Cricket Wireless", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-cricket-wireless.webp",
+  alt: "Engraving of a small signal shop with a cricket carved on its signpost, travelers holding glowing slates",
+  intro: "The cricket\u2019s signal shop \u2014 a small post with a cheerful sign, and slates within.",
+  locations: [
+    { hold: "Show Low", address: "280 N White Mountain Rd, Ste C, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Lakeside", address: "20 E White Mountain Blvd, Ste B-8, Lakeside", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-discount-tire-show-low", name: "Discount Tire", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-discount-tire.webp",
+  alt: "Engraving of a wheelwright\u2019s bargain yard, stacks of wheels and tires with travelers haggling happily",
+  intro: "The bargain wheel yard \u2014 stacks of wheels and a fair haggle.",
+  locations: [
+    { hold: "Show Low", address: "401 N White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-big-o-tires-show-low", name: "Big O Tires", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-big-o-tires.webp",
+  alt: "Engraving of a wheelwright\u2019s yard with great round black tires stacked like millstones, a smith fitting one to a wagon",
+  intro: "The wheelwright\u2019s yard \u2014 great round tires stacked like millstones, fitted while thou waitest.",
+  locations: [
+    { hold: "Show Low", address: "1781 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Lakeside", address: "1625 W White Mountain Blvd, Lakeside", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-jiffy-lube-show-low", name: "Jiffy Lube", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-jiffy-lube.webp",
+  alt: "Engraving of swift mechanics in a pit under a raised wagon, changing its lantern oil quick as a wink",
+  intro: "The swift pit crew \u2014 thy wagon\u2019s oil changed quick as a wink.",
+  locations: [
+    { hold: "Show Low", address: "141 N White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-napa-auto-parts-show-low", name: "NAPA Auto Parts", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-napa.webp",
+  alt: "Engraving of a parts counter with tall shelves of wagon parts, a clerk on a ladder fetching a part",
+  intro: "The parts counter of long shelves \u2014 a clerk on a ladder fetching the very part thou needest.",
+  locations: [
+    { hold: "Lakeside", address: "5249 AZ-260, Lakeside", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-autozone-show-low", name: "AutoZone", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-autozone.webp",
+  alt: "Engraving of a parts hall where travelers fetch their own parts from tall shelves",
+  intro: "The self-fetch parts hall \u2014 tall shelves, and the part thou needest among them.",
+  locations: [
+    { hold: "Show Low", address: "204 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Pinetop", address: "758 E White Mountain Blvd, Pinetop", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-oreilly-auto-parts-show-low", name: "O'Reilly Auto Parts", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-oreilly.webp",
+  alt: "Engraving of a cheerful Irish parts keeper under a green banner, shelves of parts behind his counter",
+  intro: "The green-banner parts house \u2014 a cheerful keeper and shelves of parts behind him.",
+  locations: [
+    { hold: "Show Low", address: "201 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
+    { hold: "Pinetop", address: "823 E White Mountain Blvd, Pinetop", phone: "No phone listed", hours: "Call for hours" }
+  ]
+},
+{
+  slug: "big-starbucks-prescott", name: "Starbucks", category: "empire", big: true, lastChecked: "December 7, 2026",
+  img: "big-empire-starbucks.webp",
+  alt: "Engraving of a coffee house with a carved mermaid sign over the door, travelers at small tables drinking coffee, sacks of coffee beans by the counter",
+  intro: "The mermaid\u2019s coffee house \u2014 a cup known on every road in the realm, brewed swift and priced by the Company.",
+  locations: [
+    { hold: "Prescott", address: "450 White Spar Rd, Prescott", phone: "No phone listed", hours: "Call for hours", note: "Inside Safeway." },
+    { hold: "Prescott", address: "950 Fair St, Prescott", phone: "No phone listed", hours: "Call for hours", note: "Inside Fry's." }
+  ]
+}
 ];
     CATEGORIES = CATEGORIES.concat(BIG_CATEGORIES);
     CATEGORIES.sort(function (a, b) { return a.name.localeCompare(b.name); });
@@ -6358,6 +7311,11 @@ var BIG_VENDORS = [
     function isHealthcare(id) { return HEALTHCARE_IDS.indexOf(id) !== -1; }
     var RENDER_ORDER = CATEGORIES.filter(function (c) { return !isHealthcare(c.id); })
       .concat(CATEGORIES.filter(function (c) { return isHealthcare(c.id); }));
+    /* The East Empire Company stands last of all (Clay's ruling, 2026-12-07):
+       the great chains are filed behind every trade and care section, so the
+       hold's own merchants always come first. */
+    RENDER_ORDER = RENDER_ORDER.filter(function (c) { return c.id !== "empire"; })
+      .concat(CATEGORIES.filter(function (c) { return c.id === "empire"; }));
     function catName(id) {
       for (var i = 0; i < CATEGORIES.length; i++) if (CATEGORIES[i].id === id) return CATEGORIES[i].name;
       return id;
@@ -8645,6 +9603,7 @@ var BIG_VENDORS = [
         var list = VENDORS.filter(function (v) { return v.category === c.id; })
           .concat(BIG_VENDORS.filter(function (v) { return v.category === c.id; }));
         if (!list.length) return;
+        if (!isHealthcare(c.id) && healthcareOpen) { h += '</section>'; healthcareOpen = false; }
         if (isHealthcare(c.id) && !healthcareOpen) {
           healthcareOpen = true;
           h += '<section class="cat-section" id="cat-healthcare">';
@@ -8656,6 +9615,7 @@ var BIG_VENDORS = [
         } else {
           h += '<section class="cat-section" id="cat-' + c.id + '">';
           h += '<div class="cat-head"><h2>' + esc(c.name) + '</h2><span class="cat-gloss">' + esc(c.gloss) + '</span></div>';
+          if (c.intro) h += '<p class="cat-intro">' + esc(c.intro) + '</p>';
         }
         h += '<div class="vendor-list">';
         list.forEach(function (v) {
