@@ -132,6 +132,75 @@
       }
       .tabs a:hover { background: var(--quote-bg); color: var(--accent-deep); }
 
+      .tabs .tab-btn {
+        display: inline-block;
+        font-family: "Alegreya SC", Georgia, serif;
+        font-size: 15px;
+        color: var(--ink);
+        background: var(--card);
+        border: 1px solid var(--card-line);
+        border-bottom: 3px solid var(--accent);
+        padding: 6px 12px 5px;
+        cursor: pointer;
+      }
+      .tabs .tab-btn:hover { background: var(--quote-bg); color: var(--accent-deep); }
+
+      /* ---------- the search (added 2026-12-06, Clay's design) ---------- */
+      .gp-search-panel {
+        border: 1px solid var(--card-line);
+        background: var(--card);
+        box-shadow: 2px 3px 0 var(--shadow);
+        padding: 16px 18px 14px;
+        margin: 14px 0 6px;
+      }
+      .gp-search-panel[hidden] { display: none; }
+      .gp-search-box {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border: 1px solid var(--card-line);
+        background: var(--paper);
+        padding: 10px 14px;
+      }
+      .gp-search-box .mag { font-size: 20px; line-height: 1; color: var(--ink-soft); }
+      .gp-search-box input {
+        flex: 1;
+        min-width: 0;
+        border: 0;
+        background: transparent;
+        color: var(--ink);
+        font: inherit;
+        font-size: 17px;
+        outline: none;
+      }
+      .gp-search-note { margin: 8px 2px 0; font-size: 14px; color: var(--ink-soft); }
+      .gp-search-cats { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 2px; }
+      .gp-search-cats label {
+        font-size: 14.5px;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        cursor: pointer;
+      }
+      .gp-search-count {
+        font-family: "Alegreya SC", Georgia, serif;
+        font-size: 16px;
+        color: var(--accent-deep);
+        margin: 12px 0 0;
+      }
+      .gp-search-clear {
+        margin-top: 10px;
+        font-family: "Alegreya SC", Georgia, serif;
+        font-size: 15px;
+        color: var(--ink);
+        background: var(--paper);
+        border: 1px solid var(--card-line);
+        border-bottom: 3px solid var(--accent);
+        padding: 6px 12px 5px;
+        cursor: pointer;
+      }
+      .gp-search-clear:hover { background: var(--quote-bg); color: var(--accent-deep); }
+
       /* ---------- category sections ---------- */
       .cat-section { margin-top: 42px; scroll-margin-top: 18px; }
       .cat-head {
@@ -7002,7 +7071,7 @@ var BIG_VENDORS = [
     }
     function bigCard(v, c) {
       var h = "";
-      h += '<article class="card big">';
+      h += '<article class="card big" data-cat="' + v.category + '" data-search="' + esc(bigSearchText(v, c)) + '">';
       h += '<a href="#/big/' + v.slug + '" aria-label="Open the full listing for ' + esc(v.name) + '"><img class="thumb" src="' + v.img + '" alt="' + esc(v.alt) + '" loading="lazy" /></a>';
       h += '<div class="card-body">';
       h += '<p class="meta">' + esc(c.name) + " \u00B7 Directory entry \u00B7 " + v.locations.length + (v.locations.length === 1 ? " location" : " locations") + "</p>";
@@ -7065,6 +7134,96 @@ var BIG_VENDORS = [
       h += "</footer>";
       app.innerHTML = h;
     }
+    /* ---- The search (Clay's design, 2026-12-06): a "Search" selection at
+       the head of the trade tabs opens a larger search box; at rest the
+       panel is hidden and the page is exactly as it always was. ---- */
+    var gpState = { open: false, q: "", off: {} };
+    function gpText(s) { return String(s == null ? "" : s).replace(/\s+/g, " ").toLowerCase(); }
+    function vendorSearchText(v, c) {
+      var parts = [v.name, v.town, c.name, v.teaser, v.offerings, v.signature, v.address, v.why, v.goodToKnow, v.sweetroll];
+      if (v.blurb) parts = parts.concat(v.blurb);
+      if (v.heraldry) parts = parts.concat(v.heraldry);
+      if (v.review && v.review.text) parts.push(v.review.text);
+      return gpText(parts.join(" "));
+    }
+    function bigSearchText(v, c) {
+      var parts = [v.name, c.name, v.intro, v.alt];
+      (v.locations || []).forEach(function (L) { parts.push(L.hold, L.address); });
+      return gpText(parts.join(" "));
+    }
+    function gpApplySearch() {
+      var words = gpText(gpState.q).split(" ").filter(function (w) { return w.length; });
+      var anyOff = false;
+      for (var k in gpState.off) if (gpState.off[k]) anyOff = true;
+      var filtering = words.length > 0 || anyOff;
+      var shown = 0;
+      var cards = document.querySelectorAll("#app article.card[data-search]");
+      for (var i = 0; i < cards.length; i++) {
+        var cat = cards[i].getAttribute("data-cat");
+        var inCat = !gpState.off[cat];
+        var text = cards[i].getAttribute("data-search") || "";
+        var match = inCat;
+        if (match) for (var j = 0; j < words.length; j++) {
+          if (text.indexOf(words[j]) === -1) { match = false; break; }
+        }
+        cards[i].style.display = match ? "" : "none";
+        if (match) shown++;
+      }
+      var sections = document.querySelectorAll("#app [id^='cat-']");
+      for (var s = 0; s < sections.length; s++) {
+        if (sections[s].id === "cat-healthcare") continue;
+        var inner = sections[s].querySelectorAll("article.card[data-search]");
+        var any = false;
+        for (var n = 0; n < inner.length; n++) if (inner[n].style.display !== "none") { any = true; break; }
+        sections[s].style.display = (!filtering || any) ? "" : "none";
+      }
+      var hw = document.getElementById("cat-healthcare");
+      if (hw) {
+        var subs = hw.querySelectorAll(".subcat");
+        var anySub = false;
+        for (var u = 0; u < subs.length; u++) if (subs[u].style.display !== "none") { anySub = true; break; }
+        hw.style.display = (!filtering || anySub) ? "" : "none";
+      }
+      var fic = document.getElementById("mail-order-skyrim");
+      if (fic) fic.style.display = filtering ? "none" : "";
+      var count = document.getElementById("gp-search-count");
+      if (count) count.textContent = shown + (shown === 1 ? " shop found" : " shops found") +
+        (filtering && shown === 0 ? " \u2014 try other words, or check more sections." : "");
+    }
+    function gpInitSearch() {
+      var toggle = document.getElementById("gp-search-toggle");
+      var panel = document.getElementById("gp-search-panel");
+      var input = document.getElementById("gp-search-input");
+      var clear = document.getElementById("gp-search-clear");
+      if (!toggle || !panel || !input || !clear) return;
+      panel.hidden = !gpState.open;
+      toggle.setAttribute("aria-expanded", gpState.open ? "true" : "false");
+      input.value = gpState.q;
+      var boxes = panel.querySelectorAll(".gp-cat-check");
+      for (var i = 0; i < boxes.length; i++) boxes[i].checked = !gpState.off[boxes[i].value];
+      toggle.addEventListener("click", function () {
+        gpState.open = !gpState.open;
+        if (!gpState.open) { gpState.q = ""; gpState.off = {}; input.value = "";
+          var bs = panel.querySelectorAll(".gp-cat-check");
+          for (var i = 0; i < bs.length; i++) bs[i].checked = true; }
+        panel.hidden = !gpState.open;
+        toggle.setAttribute("aria-expanded", gpState.open ? "true" : "false");
+        gpApplySearch();
+        if (gpState.open) input.focus();
+      });
+      input.addEventListener("input", function () { gpState.q = input.value; gpApplySearch(); });
+      for (var b = 0; b < boxes.length; b++) boxes[b].addEventListener("change", function () {
+        gpState.off[this.value] = !this.checked; gpApplySearch();
+      });
+      clear.addEventListener("click", function () {
+        gpState.q = ""; gpState.off = {}; input.value = "";
+        var bs = panel.querySelectorAll(".gp-cat-check");
+        for (var i = 0; i < bs.length; i++) bs[i].checked = true;
+        gpApplySearch(); input.focus();
+      });
+      gpApplySearch();
+    }
+
     function renderIndex() {
       document.title = "The Gilded Pages of the Holds";
       var h = "";
@@ -7076,12 +7235,24 @@ var BIG_VENDORS = [
       h += '</div>';
       h += '</div>';
       h += '<ul class="tabs" aria-label="Jump to a trade">';
+      h += '<li><button type="button" class="tab-btn" id="gp-search-toggle" aria-expanded="false" aria-controls="gp-search-panel">Search</button></li>';
       CATEGORIES.forEach(function (c) {
         if (isHealthcare(c.id)) return;
         h += '<li><a href="#cat-' + c.id + '">' + esc(c.name) + '</a></li>';
       });
       h += '<li><a href="#cat-healthcare">Healthcare</a></li>';
-      h += '</ul></header>';
+      h += '</ul>';
+      h += '<div class="gp-search-panel" id="gp-search-panel" hidden>';
+      h += '<div class="gp-search-box"><span class="mag" aria-hidden="true">\u2315</span><input type="search" id="gp-search-input" placeholder="Try a shop, a town, or a thing" aria-label="Search the Gilded Pages" /></div>';
+      h += '<p class="gp-search-note">Enter one or more words to find them in the Pages. Only the checked sections are searched.</p>';
+      h += '<div class="gp-search-cats" role="group" aria-label="Sections to search">';
+      CATEGORIES.forEach(function (c) {
+        h += '<label><input type="checkbox" class="gp-cat-check" value="' + c.id + '" checked /> ' + esc(c.name) + '</label>';
+      });
+      h += '</div>';
+      h += '<p class="gp-search-count" id="gp-search-count" aria-live="polite"></p>';
+      h += '<button type="button" class="gp-search-clear" id="gp-search-clear">Clear the search</button>';
+      h += '</div></header>';
 
       h += '<main>';
       var healthcareOpen = false;
@@ -7104,7 +7275,7 @@ var BIG_VENDORS = [
         h += '<div class="vendor-list">';
         list.forEach(function (v) {
           if (v.big) { h += bigCard(v, c); return; }
-          h += '<article class="card">';
+          h += '<article class="card" data-cat="' + v.category + '" data-search="' + esc(vendorSearchText(v, c)) + '">';
           h += '<a href="#/vendor/' + v.slug + '" aria-label="Open the full page for ' + esc(v.name) + '"><img class="thumb" src="' + v.img + '" alt="' + esc(v.alt) + '" loading="lazy" /></a>';
           h += '<div class="card-body">';
           h += '<p class="meta">' + esc(c.name) + ' \u00B7 ' + esc(v.town) + '</p>';
@@ -7163,6 +7334,7 @@ var BIG_VENDORS = [
       h += '</footer>';
 
       app.innerHTML = h;
+      gpInitSearch();
     }
 
     function factRow(label, valueHtml, cls) {
