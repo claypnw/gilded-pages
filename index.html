@@ -102,7 +102,10 @@
         font-size: clamp(17px, 2.6vw, 21px);
         color: var(--ink-soft);
         margin: 0 0 14px;
-        max-width: 62ch;
+        /* Full width of the main column (Clay's word, 2026-12-07): the
+           opening words span the page as the section heads do, and follow
+           the page width at smaller sizes. */
+        max-width: none;
       }
       .masthead-grid {
         display: grid;
@@ -273,6 +276,13 @@
         border-bottom: 1px solid var(--card-line);
         filter: sepia(0.25) saturate(0.85);
       }
+      /* Fast-first pictures (2026-12-07): a small copy stands on the card at
+         once under a soft blur; the full engraving takes its place as it
+         loads and the picture comes clear. */
+      .card img.thumb.gp-img { filter: sepia(0.25) saturate(0.85) blur(6px); transition: filter 0.6s ease; }
+      .card img.thumb.gp-img.gp-done { filter: sepia(0.25) saturate(0.85); }
+      figure.engraving img.gp-img { filter: sepia(0.22) saturate(0.85) blur(6px); transition: filter 0.6s ease; }
+      figure.engraving img.gp-img.gp-done { filter: sepia(0.22) saturate(0.85); }
       .card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
       .card h3 {
         font-family: "Alegreya SC", Georgia, serif;
@@ -1164,8 +1174,7 @@ var BIG_VENDORS = [
   intro: "The Verde Valley's healers \u2014 a full hospital in Cottonwood and a day-and-night emergency door in Sedona.",
   locations: [
     { hold: "Cottonwood", address: "269 S Candy Ln, Cottonwood", phone: "(928) 634-2251", hours: "Emergency open 24 hours, every day", note: "Level IV Trauma Center. Nearest full hospital to Camp Verde (~20 min)." },
-    { hold: "Sedona", address: "VVMC Sedona Campus, 3700 W State Route 89A, Sedona", phone: "(928) 204-4100", hours: "Emergency open 24 hours, every day", note: "Freestanding emergency department." },
-    { hold: "Camp Verde", address: "NAH Urgent Care, 1298 Finnie Flat Rd, Camp Verde", phone: "(928) 639-5555", hours: "Daily 8 AM\u20136 PM", note: "Camp Verde's urgent care." }
+    { hold: "Sedona", address: "VVMC Sedona Campus, 3700 W State Route 89A, Sedona", phone: "(928) 204-4100", hours: "Emergency open 24 hours, every day", note: "Freestanding emergency department." }
   ]
 },
 {
@@ -1215,27 +1224,61 @@ var BIG_VENDORS = [
 },
 /* ---------------- DENTAL ---------------- */
 {
-  slug: "big-emergency-dental", name: "Emergency Dental Care, Payson", category: "dental", big: true, lastChecked: "November 1, 2026",
+  slug: "big-anderson-dental-group", name: "Anderson Dental Group", category: "dental", big: true, lastChecked: "November 1, 2026",
   img: "big-emergency-dental.webp",
   website: "https://andersondentalonline.com/emergency-dental-services/",
   alt: "Engraving of a tooth-healer's workshop \u2014 a healer holding a carved wooden tooth, shelves of bottles, a patient in a wooden chair, lamplight",
-  intro: "The tooth-healers \u2014 Payson's dentists who take emergencies and same-day urgent visits, for the toothache that ruins a vacation.",
+  intro: "Payson\u2019s dedicated emergency tooth-healers \u2014 severe toothache, broken teeth, lost crowns, taken in hand.",
   locations: [
-    { hold: "Payson", address: "Anderson Dental Group, 712 N Beeline Hwy, Payson", phone: "(928) 474-4581", hours: "Mon\u2013Thu 8 AM\u20135 PM; Fri 8 AM\u20131 PM", note: "Dedicated emergency dentistry; severe toothache, broken teeth, lost crowns. Call ahead to confirm Friday hours." },
+    { hold: "Payson", address: "Anderson Dental Group, 712 N Beeline Hwy, Payson", phone: "(928) 474-4581", hours: "Mon\u2013Thu 8 AM\u20135 PM; Fri 8 AM\u20131 PM", note: "Dedicated emergency dentistry; severe toothache, broken teeth, lost crowns. Call ahead to confirm Friday hours." }
+  ]
+},
+{
+  slug: "big-center-point-dental", name: "Center Point Dental", category: "dental", big: true, lastChecked: "November 1, 2026",
+  img: "big-emergency-dental.webp",
+  alt: "Engraving of a tooth-healer's workshop \u2014 a healer holding a carved wooden tooth, shelves of bottles, a patient in a wooden chair, lamplight",
+  intro: "Tooth-healers on the south Beeline \u2014 emergency dental care, and same-day urgent visits where they can be fit in.",
+  locations: [
     { hold: "Payson", address: "Center Point Dental, 906 S Beeline Hwy, Payson", phone: "(928) 472-2500", hours: "Mon\u2013Thu 8 AM\u20135 PM", note: "Emergency dental care; often accommodates same-day urgent visits." }
   ]
 },
 /* ---------------- APOTHECARIES ---------------- */
 {
-  slug: "big-pharmacy", name: "Pharmacies, Payson", category: "pharmacy", big: true,
+  slug: "big-walgreens-pharmacy-payson", name: "Walgreens - Payson", category: "pharmacy", big: true,
   img: "big-pharmacy.webp",
   website: "https://www.walgreens.com/locator/walgreens-100+s+beeline+hwy-payson-az-85541/id=6533",
   alt: "Engraving of an apothecary shop \u2014 shelves of jars and bottles, an apothecary handing a parcel to a traveler, mortar and pestle over the door",
-  intro: "The apothecaries \u2014 where to fill a prescription in Payson. No 24-hour pharmacy in town; Walgreens keeps the latest hours.",
+  intro: "The apothecaries of the Beeline \u2014 Payson\u2019s Walgreens, keeping the latest pharmacy hours in town; no 24-hour pharmacy stands in Payson.",
   locations: [
-    { hold: "Payson", address: "Walgreens, 100 S Beeline Hwy, Payson", phone: "(928) 474-1599", hours: "Daily 7 AM\u201310 PM", note: "Latest pharmacy hours in Payson; most central." },
-    { hold: "Payson", address: "Walmart Pharmacy, 300 N Beeline Hwy, Payson", phone: "(928) 474-0034", hours: "Mon\u2013Sat 9 AM\u20137 PM; Sun 10 AM\u20136 PM (closed 1:30\u20132 PM for lunch)", note: "" },
-    { hold: "Payson", address: "Safeway Pharmacy, 401 AZ-260, Payson", phone: "(928) 472-8242", hours: "Mon\u2013Fri 8 AM\u20138 PM; Sat 9 AM\u20136 PM; Sun 10 AM\u20136 PM (closed 1:30\u20132 PM for lunch)", note: "" },
+    { hold: "Payson", address: "Walgreens, 100 S Beeline Hwy, Payson", phone: "(928) 474-1599", hours: "Daily 7 AM\u201310 PM", note: "Latest pharmacy hours in Payson; most central." }
+  ]
+},
+{
+  slug: "big-walmart-pharmacy-payson", name: "Walmart Pharmacy - Payson", category: "pharmacy", big: true,
+  img: "big-pharmacy.webp",
+  website: "https://www.walmart.com",
+  alt: "Engraving of an apothecary shop \u2014 shelves of jars and bottles, an apothecary handing a parcel to a traveler, mortar and pestle over the door",
+  intro: "The apothecary counter inside Payson\u2019s great provisioning hall, up the north Beeline.",
+  locations: [
+    { hold: "Payson", address: "Walmart Pharmacy, 300 N Beeline Hwy, Payson", phone: "(928) 474-0034", hours: "Mon\u2013Sat 9 AM\u20137 PM; Sun 10 AM\u20136 PM (closed 1:30\u20132 PM for lunch)", note: "" }
+  ]
+},
+{
+  slug: "big-safeway-pharmacy-payson", name: "Safeway Pharmacy - Payson", category: "pharmacy", big: true,
+  img: "big-pharmacy.webp",
+  website: "https://www.safeway.com",
+  alt: "Engraving of an apothecary shop \u2014 shelves of jars and bottles, an apothecary handing a parcel to a traveler, mortar and pestle over the door",
+  intro: "The apothecaries inside Payson\u2019s Safeway, on AZ-260.",
+  locations: [
+    { hold: "Payson", address: "Safeway Pharmacy, 401 AZ-260, Payson", phone: "(928) 472-8242", hours: "Mon\u2013Fri 8 AM\u20138 PM; Sat 9 AM\u20136 PM; Sun 10 AM\u20136 PM (closed 1:30\u20132 PM for lunch)", note: "" }
+  ]
+},
+{
+  slug: "big-bashas-pharmacy-payson", name: "Bashas' Pharmacy - Payson", category: "pharmacy", big: true,
+  img: "big-pharmacy.webp",
+  alt: "Engraving of an apothecary shop \u2014 shelves of jars and bottles, an apothecary handing a parcel to a traveler, mortar and pestle over the door",
+  intro: "The apothecaries inside Payson\u2019s Bashas\u2019, on AZ-260 \u2014 closed Sundays.",
+  locations: [
     { hold: "Payson", address: "Bashas' Pharmacy, 142 AZ-260, Payson", phone: "(928) 474-7039", hours: "Mon\u2013Fri 9 AM\u20135 PM; Sat 9 AM\u20135:30 PM; closed Sunday (closed 1:30\u20132 PM for lunch)", note: "" }
   ]
 },
@@ -9403,15 +9446,61 @@ var BIG_VENDORS = [
         return '<a href="tel:+1' + d + '">' + m + "</a>";
       });
     }
+    /* ---- Fast-first pictures (Clay's way, 2026-12-07): each picture first
+       stands as its small copy, so no card is ever an empty box; the full
+       engraving loads only as the card nears the screen, then takes the
+       small copy's place and the picture comes clear. If a small copy is
+       missing, the full file stands in its place. ---- */
+    function gpSmall(img) { return String(img).replace(/\.[^.]+$/, "-small.webp"); }
+    function gpThumb(img, alt) {
+      return '<img class="thumb gp-img" src="' + gpSmall(img) + '" data-full="' + img + '" alt="' + esc(alt) + '" loading="lazy" />';
+    }
+    function gpFull(img, alt) {
+      return '<img class="gp-img" src="' + gpSmall(img) + '" data-full="' + img + '" alt="' + esc(alt) + '" loading="lazy" />';
+    }
+    function gpSwap(el) {
+      var full = el.getAttribute("data-full");
+      if (!full) return;
+      el.removeAttribute("data-full");
+      var pre = new Image();
+      pre.onload = function () { el.src = full; el.classList.add("gp-done"); };
+      pre.onerror = function () { el.classList.add("gp-done"); };
+      pre.src = full;
+    }
+    var gpIO = null;
+    function gpWatch() {
+      var imgs = document.querySelectorAll("img.gp-img[data-full]");
+      if (!("IntersectionObserver" in window)) {
+        for (var i = 0; i < imgs.length; i++) gpSwap(imgs[i]);
+        return;
+      }
+      if (!gpIO) {
+        gpIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { gpIO.unobserve(e.target); gpSwap(e.target); }
+          });
+        }, { rootMargin: "900px 0px" });
+      }
+      for (var j = 0; j < imgs.length; j++) gpIO.observe(imgs[j]);
+    }
+    document.addEventListener("error", function (e) {
+      var t = e.target;
+      if (!t || t.tagName !== "IMG" || !t.classList || !t.classList.contains("gp-img")) return;
+      var full = t.getAttribute("data-full");
+      if (full && t.getAttribute("src") !== full) { t.removeAttribute("data-full"); t.src = full; }
+      else t.classList.add("gp-done");
+    }, true);
     function bigCard(v, c) {
       var h = "";
       h += '<article class="card big" data-cat="' + v.category + '" data-search="' + esc(bigSearchText(v, c)) + '">';
-      h += '<a href="#/big/' + v.slug + '" aria-label="Open the full listing for ' + esc(v.name) + '"><img class="thumb" src="' + v.img + '" alt="' + esc(v.alt) + '" loading="lazy" /></a>';
+      h += '<a href="#/big/' + v.slug + '" aria-label="Open the full listing for ' + esc(v.name) + '">' + gpThumb(v.img, v.alt) + '</a>';
       h += '<div class="card-body">';
       h += '<p class="meta">' + esc(c.name) + " \u00B7 Directory entry \u00B7 " + v.locations.length + (v.locations.length === 1 ? " location" : " locations") + "</p>";
       h += '<h3><a href="#/big/' + v.slug + '">' + esc(v.name) + "</a></h3>";
       h += '<p class="teaser">' + esc(v.intro) + "</p>";
-      h += '<p class="featured-line">' + v.locations.map(function (L) { return esc(L.hold); }).join(" \u00B7 ") + "</p>";
+      var holdsSeen = [];
+      v.locations.forEach(function (L) { if (holdsSeen.indexOf(L.hold) === -1) holdsSeen.push(L.hold); });
+      h += '<p class="featured-line">' + holdsSeen.map(function (hd) { return esc(hd); }).join(" \u00B7 ") + "</p>";
       h += '<div class="card-foot"><a class="open-link" href="#/big/' + v.slug + '">Open its page \u2192</a></div>';
       h += '<p class="checked-line"><span class="cl-label">Last Courier\u2019s Scroll on</span> ' + esc(v.lastChecked || "October 3, 2026") + '</p>';
       h += "</div></article>";
@@ -9439,7 +9528,7 @@ var BIG_VENDORS = [
       h += '<p class="meta-line">' + esc(cat) + " \u00B7 Directory entry \u00B7 " + v.locations.length + (v.locations.length === 1 ? " location" : " locations") + "</p>";
       h += "</header>";
       h += "<main>";
-      h += '<figure class="engraving"><img src="' + v.img + '" alt="' + esc(v.alt) + '" /></figure>';
+      h += '<figure class="engraving">' + gpFull(v.img, v.alt) + '</figure>';
       h += '<p class="lede">' + esc(v.intro) + "</p>";
       var byHold = {};
       v.locations.forEach(function (L) {
@@ -9467,6 +9556,7 @@ var BIG_VENDORS = [
       h += '<p class="colophon">The Gilded Pages of the Holds \u00B7 Kept for the guests of Mogollon\u2019s Hearth</p>';
       h += "</footer>";
       app.innerHTML = h;
+      gpWatch();
     }
     /* ---- The search (Clay's design, 2026-12-06): a "Search" selection at
        the head of the trade tabs opens a larger search box; at rest the
@@ -9626,7 +9716,7 @@ var BIG_VENDORS = [
         list.forEach(function (v) {
           if (v.big) { h += bigCard(v, c); return; }
           h += '<article class="card" data-cat="' + v.category + '" data-search="' + esc(vendorSearchText(v, c)) + '">';
-          h += '<a href="#/vendor/' + v.slug + '" aria-label="Open the full page for ' + esc(v.name) + '"><img class="thumb" src="' + v.img + '" alt="' + esc(v.alt) + '" loading="lazy" /></a>';
+          h += '<a href="#/vendor/' + v.slug + '" aria-label="Open the full page for ' + esc(v.name) + '">' + gpThumb(v.img, v.alt) + '</a>';
           h += '<div class="card-body">';
           h += '<p class="meta">' + esc(c.name) + ' \u00B7 ' + esc(v.town) + '</p>';
           h += '<h3><a href="#/vendor/' + v.slug + '">' + esc(v.name) + '</a></h3>';
@@ -9657,7 +9747,7 @@ var BIG_VENDORS = [
       FICTION.forEach(function (f) {
         h += '<article class="card jest">';
         h += '<span class="jest-ribbon">Pure Jest</span>';
-        h += '<a href="#/fiction/' + f.slug + '" aria-label="Open the jest page for ' + esc(f.name) + ' (pure fiction)"><img class="thumb" src="' + f.img + '" alt="' + esc(f.alt) + '" loading="lazy" /></a>';
+        h += '<a href="#/fiction/' + f.slug + '" aria-label="Open the jest page for ' + esc(f.name) + ' (pure fiction)">' + gpThumb(f.img, f.alt) + '</a>';
         h += '<div class="card-body">';
         h += '<p class="meta">Mail Order Skyrim \u00B7 ' + esc(f.trade) + '</p>';
         h += '<h3><a href="#/fiction/' + f.slug + '">' + esc(f.name) + '</a></h3>';
@@ -9685,6 +9775,7 @@ var BIG_VENDORS = [
 
       app.innerHTML = h;
       gpInitSearch();
+      gpWatch();
     }
 
     function factRow(label, valueHtml, cls) {
@@ -9711,7 +9802,7 @@ var BIG_VENDORS = [
       h += '</header>';
 
       h += '<main>';
-      h += '<figure class="engraving"><img src="' + v.img + '" alt="' + esc(v.alt) + '" />' + (v.caption ? '<figcaption>' + esc(v.caption) + '</figcaption>' : '') + '</figure>';
+      h += '<figure class="engraving">' + gpFull(v.img, v.alt) + (v.caption ? '<figcaption>' + esc(v.caption) + '</figcaption>' : '') + '</figure>';
       h += '<div class="vendor-grid">';
       h += '<div>';
       h += '<blockquote class="review"><p class="rq">\u201C' + esc(v.review.text) + '\u201D</p>';
@@ -9786,6 +9877,7 @@ var BIG_VENDORS = [
       h += '</footer>';
 
       app.innerHTML = h;
+      gpWatch();
     }
 
     function renderFiction(f) {
@@ -9804,7 +9896,7 @@ var BIG_VENDORS = [
 
       h += '<main>';
       h += '<div class="jest-banner"><span class="jb-title">Mail Order Skyrim \u2014 Pure Jest</span>' + esc(JEST_LABEL) + '</div>';
-      h += '<figure class="engraving"><img src="' + f.img + '" alt="' + esc(f.alt) + '" /><figcaption>' + esc(f.caption) + '</figcaption></figure>';
+      h += '<figure class="engraving">' + gpFull(f.img, f.alt) + '<figcaption>' + esc(f.caption) + '</figcaption></figure>';
       h += '<div class="vendor-grid">';
       h += '<div>';
       h += '<div class="why-box"><span class="wb-title">How to order</span><p>' + esc(f.order) + '</p></div>';
@@ -9852,6 +9944,7 @@ var BIG_VENDORS = [
       h += '</footer>';
 
       app.innerHTML = h;
+      gpWatch();
     }
 
     function route() {
