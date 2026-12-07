@@ -281,6 +281,12 @@
       /* Fast-first pictures (2026-12-07): a small copy stands on the card at
          once under a soft blur; the full engraving takes its place as it
          loads and the picture comes clear. */
+      /* A small quiet road back up (Clay, 2026-12-07): every card carries a
+         tiny "Top" button at the very bottom, middle, that takes the reader
+         back to the top of the page. */
+      .card-top-wrap { text-align: center; margin-top: auto; padding-top: 8px; }
+      .gp-top-btn { font-family: inherit; font-size: 11px; letter-spacing: 0.08em; background: none; border: 1px solid var(--card-line); color: var(--ink-soft); border-radius: 999px; padding: 2px 12px; cursor: pointer; }
+      .gp-top-btn:hover, .gp-top-btn:focus { color: var(--ink); border-color: var(--ink); }
       .card img.thumb.gp-img { filter: sepia(0.25) saturate(0.85) blur(6px); transition: filter 0.6s ease; }
       .card img.thumb.gp-img.gp-done { filter: sepia(0.25) saturate(0.85); }
       figure.engraving img.gp-img { filter: sepia(0.22) saturate(0.85) blur(6px); transition: filter 0.6s ease; }
@@ -1237,8 +1243,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-center-point-dental", name: "Center Point Dental", category: "dental", big: true, lastChecked: "November 1, 2026",
-  img: "big-emergency-dental.webp",
-  alt: "Engraving of a tooth-healer's workshop \u2014 a healer holding a carved wooden tooth, shelves of bottles, a patient in a wooden chair, lamplight",
+  img: "big-dental-center-point.webp",
+  alt: "Engraving of a tooth-healer's cottage at dawn, a carved wooden tooth for a sign, a patient arriving in a pony cart",
   intro: "Tooth-healers on the south Beeline \u2014 emergency dental care, and same-day urgent visits where they can be fit in.",
   locations: [
     { hold: "Payson", address: "Center Point Dental, 906 S Beeline Hwy, Payson", phone: "(928) 472-2500", hours: "Mon\u2013Thu 8 AM\u20135 PM", note: "Emergency dental care; often accommodates same-day urgent visits." }
@@ -1257,9 +1263,9 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-walmart-pharmacy-payson", name: "Walmart Pharmacy - Payson", category: "pharmacy", big: true,
-  img: "big-pharmacy.webp",
+  img: "big-pharmacy-walmart.webp",
   website: "https://www.walmart.com",
-  alt: "Engraving of an apothecary shop \u2014 shelves of jars and bottles, an apothecary handing a parcel to a traveler, mortar and pestle over the door",
+  alt: "Engraving of a rider setting out at dawn from the great provisioning hall, a wrapped medicine parcel tied behind the saddle",
   intro: "The apothecary counter inside Payson\u2019s great provisioning hall, up the north Beeline.",
   locations: [
     { hold: "Payson", address: "Walmart Pharmacy, 300 N Beeline Hwy, Payson", phone: "(928) 474-0034", hours: "Mon\u2013Sat 9 AM\u20137 PM; Sun 10 AM\u20136 PM (closed 1:30\u20132 PM for lunch)", note: "" }
@@ -1267,9 +1273,9 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-safeway-pharmacy-payson", name: "Safeway Pharmacy - Payson", category: "pharmacy", big: true,
-  img: "big-pharmacy.webp",
+  img: "big-pharmacy-safeway.webp",
   website: "https://www.safeway.com",
-  alt: "Engraving of an apothecary shop \u2014 shelves of jars and bottles, an apothecary handing a parcel to a traveler, mortar and pestle over the door",
+  alt: "Engraving of a keeper gathering healing herbs in a walled garden, a basket of fresh-cut greens on her arm",
   intro: "The apothecaries inside Payson\u2019s Safeway, on AZ-260.",
   locations: [
     { hold: "Payson", address: "Safeway Pharmacy, 401 AZ-260, Payson", phone: "(928) 472-8242", hours: "Mon\u2013Fri 8 AM\u20138 PM; Sat 9 AM\u20136 PM; Sun 10 AM\u20136 PM (closed 1:30\u20132 PM for lunch)", note: "" }
@@ -1277,8 +1283,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-bashas-pharmacy-payson", name: "Bashas' Pharmacy - Payson", category: "pharmacy", big: true,
-  img: "big-pharmacy.webp",
-  alt: "Engraving of an apothecary shop \u2014 shelves of jars and bottles, an apothecary handing a parcel to a traveler, mortar and pestle over the door",
+  img: "big-pharmacy-bashas.webp",
+  alt: "Engraving of an apothecary shop front at dawn — the keeper opening the shutters and hanging out the mortar-and-pestle sign, red hills behind",
   intro: "The apothecaries inside Payson\u2019s Bashas\u2019, on AZ-260 \u2014 closed Sundays.",
   locations: [
     { hold: "Payson", address: "Bashas' Pharmacy, 142 AZ-260, Payson", phone: "(928) 474-7039", hours: "Mon\u2013Fri 9 AM\u20135 PM; Sat 9 AM\u20135:30 PM; closed Sunday (closed 1:30\u20132 PM for lunch)", note: "" }
@@ -3641,9 +3647,9 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-cvs-sedona", name: "CVS Pharmacy - Sedona", category: "pharmacy", big: true, lastChecked: "November 13, 2026",
-  img: "big-cvs-sedona.webp",
+  img: "big-cvs-sedona-bottles.webp",
   website: "https://www.cvs.com/store-locator/sedona-az-pharmacies/20-airport-road-sedona-az-86336/storeid=10425",
-  alt: "Engraving of an apothecary shop in Sedona with red rock mesas behind - a woman apothecary in her forties with an oval face, olive skin, long straight black hair in a braid and a sturdy build, handing a cloth-wrapped medicine bottle across a wooden counter to a young man traveler in his twenties with a narrow face, pale skin, short wavy red hair and a lean build, shelves of glass bottles and a mortar and pestle on the counter",
+  alt: "Engraving of blown bottles cooling on a glassblower's bench while the keeper fills a bottle from a small copper tap, red rocks at the window",
   intro: "The apothecaries of Airport Road - Sedona's CVS, for prescriptions, flu draughts and daily needs.",
   locations: [
     { hold: "Sedona", address: "20 Airport Rd, Sedona", phone: "(928) 282-8569", hours: "Store daily 8 AM-10 PM; pharmacy Mon-Fri 9 AM-7 PM, Sat 10 AM-6 PM, Sun 11 AM-5 PM, pharmacy closed for lunch 1:30-2 PM daily (official)", note: "CVS Pharmacy store 10425, per its official store page, checked live this run: prescription refills, drive-thru pharmacy, flu shots and immunizations, and a UPS Access Point for parcel drop-off and pickup. EBT is not accepted at this hall and no film developing is done here, per its official page." }
@@ -3661,9 +3667,9 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-safeway-pharmacy-sedona", name: "Safeway Pharmacy - Sedona", category: "pharmacy", big: true, lastChecked: "November 13, 2026",
-  img: "big-safeway-pharmacy-sedona.webp",
+  img: "big-safeway-pharmacy-sedona-kettle.webp",
   website: "https://local.pharmacy.safeway.com/safeway/az/sedona/2300-w-hwy-89a.html",
-  alt: "Engraving of an apothecary counter inside a great provisions hall in Sedona with red desert hills through the window - a young woman apothecary in her twenties with a heart-shaped face, fair freckled skin, auburn hair in a bun and a petite build, giving a small vial to an elderly man in his seventies with a square jaw, deep brown skin, a shaved bald head and a broad muscular build, baskets of bread and jars of preserves on shelves nearby",
+  alt: "Engraving of a keeper stirring a great kettle of tonic over a small stone fire among the red rocks, steam rising",
   intro: "The apothecaries inside Sedona's Safeway - prescriptions, vaccines and pet medicines on West 89A.",
   locations: [
     { hold: "Sedona", address: "2300 W Hwy 89A, Sedona", phone: "(928) 282-1712", hours: "Pharmacy Mon-Fri 8 AM-1:30 PM and 2 PM-7 PM (closed for lunch 1:30-2 PM), Sat-Sun 10 AM-5 PM; store daily 6 AM-10 PM (official)", note: "Safeway Pharmacy, inside the Safeway store at this address, per its official pharmacy page, checked live this run: prescription refills and transfers, specialty pharmacy, medication review and disposal, vaccines including flu, COVID-19, shingles, pneumonia and RSV, blood pressure support, diabetes consultations, and pet prescriptions. The pharmacy number published here is (928) 282-1712; the store's own number is (928) 282-0118." }
@@ -3793,9 +3799,9 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-safeway-pharmacy-cottonwood", name: "Safeway Pharmacy - Cottonwood", category: "pharmacy", big: true, lastChecked: "November 15, 2026",
-  img: "big-safeway-pharmacy-cottonwood.webp",
+  img: "big-safeway-pharmacy-cottonwood-shelves.webp",
   website: "https://local.pharmacy.safeway.com/safeway/az/cottonwood/1635-e-cottonwood-st.html",
-  alt: "Engraving of a pharmacy counter inside a grocery hall in Cottonwood - a man apothecary in his sixties with a round face, light olive skin, a bald head with a grey fringe and a stocky build, handing a medicine bottle to a woman customer in her thirties with a square face, dark skin, short curly black hair and a slim build",
+  alt: "Engraving of a keeper high on a ladder shelving jars on the topmost shelf, an apprentice steadying the ladder below",
   intro: "The apothecaries inside Cottonwood's Safeway - prescriptions and vaccines on East Cottonwood Street.",
   locations: [
     { hold: "Cottonwood", address: "1635 E Cottonwood St, Cottonwood", phone: "(928) 634-2464", hours: "Pharmacy Mon-Fri 8 AM-8 PM; Sat 9 AM-6 PM; Sun 10 AM-6 PM (official)", note: "Safeway Pharmacy, inside the Safeway store at this address, per its official pharmacy page, checked live this run. The pharmacy number published here is (928) 634-2464; the store's own number is (928) 634-3711. A CDC directory lists this pharmacy closing one hour earlier each day - the official Safeway hours are published here." }
@@ -4023,9 +4029,9 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-vvmc-retail-pharmacy", name: "VVMC Retail Pharmacy", category: "pharmacy", big: true, lastChecked: "November 18, 2026",
-  img: "big-vvmc-retail-pharmacy.webp",
+  img: "big-vvmc-retail-pharmacy-counting.webp",
   website: "https://nahealth.com/pharmacy-services/",
-  alt: "Engraving of an apothecary counter inside a great stone healing hall in Cottonwood - a man apothecary in his thirties with a broad smiling face, medium brown skin, short black curly hair and a heavy muscular build, handing a corked medicine bottle to an elderly woman customer in her eighties with a wrinkled oval face, pale skin, long white hair in a plait and a frail build",
+  alt: "Engraving of a keeper counting tablets into a brass counting tray at a long bench in a hospital apothecary hall",
   intro: "The hospital's own apothecaries - prescriptions for the whole valley, inside Verde Valley Medical Center.",
   locations: [
     { hold: "Cottonwood", address: "269 S Candy Ln, Cottonwood", phone: "(928) 639-6635", hours: "Mon-Fri 8:30 AM-4:30 PM (directory)", note: "VVMC Retail Pharmacy, a division of Verde Valley Medical Center (Northern Arizona Healthcare), per NAH's official pharmacy page, checked live this run: a full-service retail pharmacy open to the public, filling prescriptions and selling over-the-counter goods, with refills by phone, app or renewal site and 90-day supplies. Its address, phone and hours rest on its place listing - NAH's page names the pharmacy and its services but prints none of them. Distinct from the medical center itself and from its inpatient pharmacy, which serves hospital patients only." }
@@ -4073,9 +4079,9 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-genoa-healthcare-cottonwood", name: "Genoa Healthcare - Cottonwood", category: "pharmacy", big: true, lastChecked: "November 19, 2026",
-  img: "big-genoa-healthcare-cottonwood.webp",
+  img: "big-genoa-healthcare-cottonwood-herbs.webp",
   website: "https://www.genoahealthcare.com/",
-  alt: "Engraving of an apothecary hall inside a clinic building on Cottonwood Street in Cottonwood - a man pharmacist in his thirties with a narrow angular face, light brown skin, straight black hair tied back and a slim build, handing a small medicine vial across a wooden counter to a woman patient in her seventies with a heart-shaped face, pale freckled skin, long silver hair in a braid and a petite build",
+  alt: "Engraving of a keeper on a stool tying fresh herb bundles and hanging them from the rafters to dry",
   intro: "The clinic apothecaries of Cottonwood Street - Genoa's in-clinic pharmacy for mind-healing care.",
   locations: [
     { hold: "Cottonwood", address: "8 E Cottonwood St Bldg C Ste P, Cottonwood", phone: "(928) 203-5425", hours: "Mon-Fri 8 AM-5 PM; Sat-Sun closed", note: "Genoa Healthcare's Cottonwood pharmacy, per the Blue Cross Blue Shield Health Choice pharmacy directory updated November 1, 2026, checked this run: an in-clinic and long-term-care pharmacy inside the Spectrum Healthcare campus at this address - ring ahead, as it is not a walk-in retail storefront. It moved here from 651 W Mingus Ave, which is permanently closed; older listings that still point to Mingus Avenue are stale. The phone carried over from the old hall." }
@@ -4093,9 +4099,9 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-cvs-show-low", name: "CVS Pharmacy - Show Low", category: "pharmacy", big: true, lastChecked: "November 19, 2026",
-  img: "big-cvs-show-low.webp",
+  img: "big-cvs-show-low-lantern.webp",
   website: "https://www.cvs.com/store-locator/show-low-az-pharmacies/60-e-deuce-of-clubs-dr-show-low-az-85901/storeid=2412",
-  alt: "Engraving of a grand apothecary storefront on Deuce of Clubs in Show Low among pine trees - a man apothecary in his sixties with a broad square face, sun-tanned skin, a thick grey moustache and bald head and a heavy broad build, weighing herbs on brass scales for a young father in his twenties with a thin face, fair skin, wavy auburn hair and a wiry build holding a small child",
+  alt: "Engraving of a keeper trimming a lantern in the shop doorway at dusk among tall pines, warm light spilling from the shelves inside",
   intro: "The apothecaries of Deuce of Clubs - Show Low's own CVS, standing alone among the pines.",
   locations: [
     { hold: "Show Low", address: "60 E Deuce of Clubs Dr, Show Low", phone: "(928) 532-3200", hours: "Pharmacy Mon-Fri 8 AM-1:30 PM, 2-8 PM; Sat-Sun 9 AM-1:30 PM, 2-7 PM; store 8 AM-10 PM (official)", note: "CVS Pharmacy store 2412, a standalone hall (not inside another store), per its official store page, checked live this run: prescription refills and transfers, drive-thru pharmacy, immunizations, photo and grocery needs, and a UPS Access Point. The pharmacy counter closes for lunch 1:30-2 PM daily, per its official hours." }
@@ -4103,9 +4109,9 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-walgreens-show-low", name: "Walgreens - Show Low", category: "pharmacy", big: true, lastChecked: "November 19, 2026",
-  img: "big-walgreens-show-low.webp",
+  img: "big-walgreens-show-low-roots.webp",
   website: "https://www.walgreens.com/locator/walgreens-5160+s+white+mountain+rd-show+low-az-85901/id=5090",
-  alt: "Engraving of an apothecary hall on White Mountain Road in Show Low - a woman apothecary in her twenties with a diamond-shaped face, golden-brown skin, long straight dark brown hair over one shoulder and a slender build, handing a wrapped parcel of medicine to an older man in his eighties with a gaunt face, pale skin, wispy white side hair and a stooped thin build",
+  alt: "Engraving of a keeper chopping roots and bark on a broad board with a heavy knife at a work bench",
   intro: "The apothecaries of White Mountain Road - Show Low's Walgreens, for prescriptions and daily needs.",
   locations: [
     { hold: "Show Low", address: "5160 S White Mountain Rd, Show Low", phone: "(928) 532-5502", hours: "Store Mon-Fri 7 AM-10 PM; Sat-Sun 8 AM-10 PM; pharmacy opens 8 AM, pharmacy closing not confirmed - ring ahead (official)", note: "Walgreens store 5090, per its official store page, checked live this run: pharmacy, vaccinations, photo services and everyday needs. Its official page confirms the store hours and the pharmacy's 8 AM opening, but the pharmacy's closing and lunch hours could not be settled from that page this run - ring ahead for the pharmacy counter's hours." }
@@ -4113,9 +4119,9 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-safeway-pharmacy-show-low", name: "Safeway Pharmacy - Show Low", category: "pharmacy", big: true, lastChecked: "November 19, 2026",
-  img: "big-safeway-pharmacy-show-low.webp",
+  img: "big-safeway-pharmacy-show-low-delivery.webp",
   website: "https://local.pharmacy.safeway.com/safeway/az/show-low/900-w-deuce-of-clubs.html",
-  alt: "Engraving of a pharmacy counter inside a provisioning hall on Deuce of Clubs in Show Low - a man clerk in his fifties with a round chubby face, fair ruddy skin, short curly sandy hair and a stocky build, passing a medicine bottle to a woman in her forties with a square jaw, tan skin, dark hair in two braids and a strong tall build",
+  alt: "Engraving of a handcart of herb sacks and crates arriving at the shop door, the keeper coming out to receive the delivery",
   intro: "The apothecaries inside Show Low's Safeway - prescriptions and vaccines on Deuce of Clubs.",
   locations: [
     { hold: "Show Low", address: "900 W Deuce of Clubs, Show Low", phone: "(928) 532-5659", hours: "Pharmacy Mon-Fri 8 AM-1:30 PM, 2-8 PM; Sat 9 AM-1:30 PM, 2-6 PM; Sun 10 AM-1:30 PM, 2-6 PM (official)", note: "Safeway Pharmacy, inside the Safeway store at this address, per its official pharmacy page, checked live this run: refills and transfers, flu, COVID, shingles, pneumonia, RSV and travel vaccines, medication reviews, pet prescriptions, blood pressure checks and diabetes counsel. The pharmacy number published here is (928) 532-5659; the store's own number is (928) 532-5656. The pharmacy counter closes for lunch 1:30-2 PM, per its official hours." }
@@ -4254,8 +4260,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-white-mountain-pharmacy", name: "White Mountain Pharmacy", category: "pharmacy", big: true, lastChecked: "November 21, 2026",
-  img: "big-white-mountain-pharmacy.webp",
-  alt: "Engraving of an apothecary shop in Show Low - a woman apothecary in her fifties with a wide face, golden-brown skin, dark hair streaked with grey in a low ponytail and a plump build, grinding herbs with a pestle, serving a young father in his thirties with a chiselled face, fair skin, short sandy hair and an athletic build holding a small child",
+  img: "big-white-mountain-pharmacy-sieve.webp",
+  alt: "Engraving of a keeper sifting dried herbs through a great sieve over a cloth, white-capped mountains at the window",
   intro: "The White Mountain Road apothecary - an independent Show Low pharmacy opened in 2017.",
   locations: [
     { hold: "Show Low", address: "4461 S White Mountain Rd, Show Low", phone: "(928) 537-8555", hours: "Mon-Fri 8:30 AM-5:30 PM", note: "Directory entry: no official website was found, so no website is printed. Per its place listing and a current insurer directory, checked this run: MedSync refills, multi-dose packaging, next-day compounding, delivery, mail service and immunizations. Its suite is given differently across directories, so no suite is printed - ring ahead. A second hall stands in Heber-Overgaard." }
@@ -4263,9 +4269,9 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-summit-healthcare-pharmacy", name: "Summit Healthcare Pharmacy", category: "pharmacy", big: true, lastChecked: "November 21, 2026",
-  img: "big-summit-healthcare-pharmacy.webp",
+  img: "big-summit-healthcare-pharmacy-leaf.webp",
   website: "https://summithealthcare.net/on-site-retail-pharmacy/",
-  alt: "Engraving of a hospital apothecary counter in Show Low - a man apothecary in his sixties with a gaunt face, light skin, a long grey beard and thinning grey hair, tall and stooped, handing a small bottle to a woman in her forties with a diamond-shaped face, olive skin, black hair in a crown braid and a medium build",
+  alt: "Engraving of a keeper holding a leafy sprig up to the window light, checking it against a drawn herbarium page",
   intro: "The hospital's own apothecary - Summit Healthcare's retail pharmacy in Building A.",
   locations: [
     { hold: "Show Low", address: "4951 S White Mountain Rd Building A, Show Low", phone: "(928) 537-6336", hours: "Mon-Thu 8 AM-5 PM; Fri 8 AM-12 PM", note: "Per its official pharmacy page, checked live this run: the on-site retail pharmacy of Summit Healthcare Regional Medical Center, in Building A. Hours rest on place listings and the hospital's own Building A hours pattern - its pharmacy page prints no hours, so ring ahead. The pharmacy number is its own; the hospital's main and clinic lines are different numbers." }
@@ -4402,9 +4408,9 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-walgreens-prescott", name: "Walgreens - Prescott", category: "pharmacy", big: true, lastChecked: "November 23, 2026",
-  img: "big-walgreens-prescott.webp",
+  img: "big-walgreens-prescott-parcels.webp",
   website: "https://www.walgreens.com/locator/walgreens-178+e+sheldon+st-prescott-az-86301/id=2555",
-  alt: "Engraving of an apothecary shop in old Prescott, shelves of glass tonic bottles and herb bundles - an apothecary man in his forties with a long narrow face, olive skin, dark hair in a low tail and a medium build, handing a small bottle to an older woman customer in her sixties with a square face, fair skin, grey hair in a bun and a stout build",
+  alt: "Engraving of a keeper wrapping parcels in cloth and twine at a packing bench, a stack of tied parcels beside",
   intro: "The Prescott apothecaries - Walgreens' two Prescott stores, on Sheldon Street and Willow Creek Road.",
   locations: [
     { hold: "Prescott", address: "178 E Sheldon St, Prescott", phone: "(928) 776-1936", hours: "Store: Mon-Sat 7 AM-11 PM; Sun 8 AM-10 PM", note: "Store hours per Walgreens' official locator page, checked live this run. Pharmacy hours were not confirmed this run - ring ahead for the pharmacy counter. This is store #2555." },
@@ -4423,9 +4429,9 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-cvs-prescott", name: "CVS Pharmacy - Prescott", category: "pharmacy", big: true, lastChecked: "November 24, 2026",
-  img: "big-cvs-prescott.webp",
+  img: "big-cvs-prescott-apprentice.webp",
   website: "https://www.cvs.com/store-locator/prescott-az-pharmacies/901-willow-lake-rd-prescott-az-86301/storeid=10147",
-  alt: "Engraving of an apothecary shop in Prescott, shelves of glass tonic bottles - a man apothecary in his thirties with a square face, deep-brown skin, short curly black hair and a broad muscular build, handing a bottle to a young woman customer in her twenties with a round face, pale freckled skin, long straight blond hair and a petite build",
+  alt: "Engraving of a senior apothecary teaching a young apprentice, pointing along a high wall of shelves filled with jars",
   intro: "The Willow Lake Road apothecary - CVS Pharmacy store 10147 in Prescott.",
   locations: [
     { hold: "Prescott", address: "901 Willow Lake Rd, Prescott", phone: "(928) 771-0278", hours: "Store: Mon-Sat 8 AM-9 PM; Sun 10 AM-7 PM. Pharmacy: Mon-Fri 8 AM-7 PM; Sat 9 AM-6 PM; Sun 10 AM-6 PM; pharmacy closed for lunch 1:30-2 PM daily", note: "Per its official CVS store page, opened live in research (this machine's plain fetch is bot-blocked): drive-thru pharmacy and UPS Access Point. Distinct from the CVS hall at 506 Miller Valley Rd in Prescott, which is a different store on a different phone." }
@@ -6733,8 +6739,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-chevron-pine", name: "Chevron", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-chevron.webp",
-  alt: "Engraving of roadside fuel pumps under a banner of chevron stripes, an attendant filling a traveler\u2019s tank",
+  img: "big-empire-chevron-pine.webp",
+  alt: "Engraving of a lantern-lit fuel shed among tall pines at dusk, a keeper filling a traveler's lantern from a hand pump",
   intro: "The striped-shield fuel post \u2014 an attendant to fill thy tank on the road.",
   locations: [
     { hold: "Pine", address: "4102 N Hwy 87, Pine", phone: "No phone listed", hours: "Call for hours", note: "At Uncle Tom's Kwik Stop." }
@@ -6742,8 +6748,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-starbucks-camp-verde", name: "Starbucks", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-starbucks.webp",
-  alt: "Engraving of a coffee house with a carved mermaid sign over the door, travelers at small tables drinking coffee, sacks of coffee beans by the counter",
+  img: "big-empire-starbucks-camp-verde.webp",
+  alt: "Engraving of the inside of a coffee house by a river, a keeper pouring from a tall pot at the counter, sacks of beans beside",
   intro: "The mermaid\u2019s coffee house \u2014 a cup known on every road in the realm, brewed swift and priced by the Company.",
   locations: [
     { hold: "Camp Verde", address: "1620 W Highway 260, Camp Verde", phone: "No phone listed", hours: "Call for hours", note: "Kokopelli Plaza." }
@@ -6760,8 +6766,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-mcdonalds-camp-verde", name: "McDonald's", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-mcdonalds.webp",
-  alt: "Engraving of a roadside feast hall with two great golden arches over its door, long tables of travelers eating burgers and fries",
+  img: "big-empire-mcdonalds-camp-verde.webp",
+  alt: "Engraving of a roadside cookhouse with golden arches carved in wood over its front, a cook at an outdoor grill, travelers at picnic tables",
   intro: "The golden arches \u2014 a feast hall known in every hold, where the fries are salted and the line moves swift.",
   locations: [
     { hold: "Camp Verde", address: "Finnie Flat Rd, Camp Verde", phone: "No phone listed", hours: "Call for hours", note: "The listing gives the road only \u2014 no street number." }
@@ -6769,8 +6775,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-burger-king-camp-verde", name: "Burger King", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-burger-king.webp",
-  alt: "Engraving of a crowned king at a feast table holding a great stacked burger like a royal scepter, courtiers grilling over open flame",
+  img: "big-empire-burger-king-camp-verde.webp",
+  alt: "Engraving of an outdoor grill yard by a river, a cook flipping patties over flame, a crown carved in the grill-house sign",
   intro: "The Burger King\u2019s hall \u2014 flame-grilled patties served with royal ceremony, made thy way.",
   locations: [
     { hold: "Camp Verde", address: "365 N Goswick Way, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
@@ -6778,8 +6784,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-wendys-camp-verde", name: "Wendy's", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-wendys.webp",
-  alt: "Engraving of a smiling red-haired girl with braids behind a tavern counter, square patties sizzling on a grill, frosty cups in a row",
+  img: "big-empire-wendys-camp-verde.webp",
+  alt: "Engraving of a red-roofed tavern at a river crossing, travelers tying horses at a rail, a red-haired keeper at the door with a tray",
   intro: "The red-haired keeper\u2019s counter \u2014 square patties off the grill and a frosty cup to finish.",
   locations: [
     { hold: "Camp Verde", address: "1897 W Pueblo Ridge Rd, Suite C, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
@@ -6787,8 +6793,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-taco-bell-camp-verde", name: "Taco Bell", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-taco-bell.webp",
-  alt: "Engraving of a mission bell tower above a courtyard where cooks fold tortillas on a great griddle, strings of chiles overhead",
+  img: "big-empire-taco-bell-camp-verde.webp",
+  alt: "Engraving of a night market stall strung with lanterns, a keeper ringing a small hand bell over a griddle of tacos",
   intro: "The bell tower kitchen \u2014 folded tortillas and spiced fillings, rung out swift at almost any hour.",
   locations: [
     { hold: "Camp Verde", address: "1602 W Highway 260, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
@@ -6796,8 +6802,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-subway-camp-verde", name: "Subway", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-subway.webp",
-  alt: "Engraving of a sandwich-wright at a long counter building a layered sandwich as long as a shield, loaves and greens in baskets",
+  img: "big-empire-subway-camp-verde.webp",
+  alt: "Engraving of the inside of a sandwich hall, a keeper filling one very long loaf along a wooden counter, jars of pickles in a row",
   intro: "The sandwich-wright\u2019s bench \u2014 a long layered sandwich built to thy measure, slice by slice.",
   locations: [
     { hold: "Camp Verde", address: "1673 W Hwy 260, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
@@ -6814,8 +6820,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-dairy-queen-grill-chill-camp-verde", name: "Dairy Queen Grill & Chill", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-dairy-queen.webp",
-  alt: "Engraving of a dairy queen in a crown serving soft-serve swirls in cones to happy children at a country stand",
+  img: "big-empire-dairy-queen-camp-verde.webp",
+  alt: "Engraving of a riverside ice-house stall, the keeper shaving ice into wooden cups for a line of children",
   intro: "The Dairy Queen\u2019s stand \u2014 soft swirls in a cone, and a grill besides; a crown of cream for the road.",
   locations: [
     { hold: "Camp Verde", address: "1580 AZ-260, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
@@ -6832,8 +6838,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-dominos-pizza-camp-verde", name: "Domino's Pizza", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-dominos.webp",
-  alt: "Engraving of a row of domino tiles toppling toward a pizza oven, a courier hurrying with a flat round box",
+  img: "big-empire-dominos-camp-verde.webp",
+  alt: "Engraving of a baker sliding a pizza into a domed stone oven on a long peel, domino tiles carved along the oven's arch",
   intro: "The falling tiles \u2014 a hot round pie raced to thy door in its flat box.",
   locations: [
     { hold: "Camp Verde", address: "452 Finnie Flat Rd, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
@@ -6841,8 +6847,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-dennys-camp-verde", name: "Denny's", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-dennys.webp",
-  alt: "Engraving of a roadside diner at dawn with lamps still lit, travelers eating breakfast at a long counter, eggs and coffee steaming",
+  img: "big-empire-dennys-camp-verde.webp",
+  alt: "Engraving of a long diner hall at dawn, a cook at a great griddle of pancakes, the first travelers taking seats",
   intro: "The dawn diner \u2014 lamps lit at any hour, and breakfast for travelers of the night road.",
   locations: [
     { hold: "Camp Verde", address: "1630 W Arizona Highway 260, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
@@ -6850,8 +6856,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-bashas-camp-verde", name: "Bashas'", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-bashas.webp",
-  alt: "Engraving of a desert grocery hall with woven baskets of bread, chiles and melons, red mountains seen through the door",
+  img: "big-empire-bashas-camp-verde.webp",
+  alt: "Engraving of an outdoor desert market at sunrise, awnings over baskets of melons and peppers, the keeper arranging produce",
   intro: "The desert larder \u2014 bread, chiles, and melons in woven baskets, under the red mountains.",
   locations: [
     { hold: "Camp Verde", address: "650 Finnie Flat Rd, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
@@ -6859,8 +6865,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-dollar-general-camp-verde", name: "Dollar General", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-dollar-general.webp",
-  alt: "Engraving of a small general store on a country road, barrels, bolts of cloth and dry goods, plain folk with baskets",
+  img: "big-empire-dollar-general-camp-verde.webp",
+  alt: "Engraving of the inside of a general store, a keeper measuring a length of cloth across the counter for a customer",
   intro: "The country general store \u2014 barrels, cloth, and dry goods for the small-town road.",
   locations: [
     { hold: "Camp Verde", address: "1000 Finnie Flat Rd, Camp Verde", phone: "No phone listed", hours: "Call for hours" },
@@ -6878,8 +6884,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-napa-auto-parts-camp-verde", name: "NAPA Auto Parts", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-napa.webp",
-  alt: "Engraving of a parts counter with tall shelves of wagon parts, a clerk on a ladder fetching a part",
+  img: "big-empire-napa-camp-verde.webp",
+  alt: "Engraving of a keeper carrying a heavy wheel hub out of a parts store to a traveler's waiting cart on a desert road",
   intro: "The parts counter of long shelves \u2014 a clerk on a ladder fetching the very part thou needest.",
   locations: [
     { hold: "Camp Verde", address: "522 Finnie Flat Rd, Camp Verde", phone: "No phone listed", hours: "Call for hours" }
@@ -6896,8 +6902,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-starbucks-sedona", name: "Starbucks", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-starbucks.webp",
-  alt: "Engraving of a coffee house with a carved mermaid sign over the door, travelers at small tables drinking coffee, sacks of coffee beans by the counter",
+  img: "big-empire-starbucks-sedona.webp",
+  alt: "Engraving of a coffee terrace among red rocks, travelers with steaming cups at stone tables, a carved mermaid sign on a post",
   intro: "The mermaid\u2019s coffee house \u2014 a cup known on every road in the realm, brewed swift and priced by the Company.",
   locations: [
     { hold: "Sedona", address: "1885 W State Rte 89A, Sedona", phone: "No phone listed", hours: "Call for hours" },
@@ -6906,8 +6912,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-mcdonalds-sedona", name: "McDonald's", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-mcdonalds.webp",
-  alt: "Engraving of a roadside feast hall with two great golden arches over its door, long tables of travelers eating burgers and fries",
+  img: "big-empire-mcdonalds-sedona.webp",
+  alt: "Engraving of a hall with golden arches carved over its doorway among the red rocks at sunset, a keeper handing a tray at the door",
   intro: "The golden arches \u2014 a feast hall known in every hold, where the fries are salted and the line moves swift.",
   locations: [
     { hold: "Sedona", address: "2380 W State Rte 89A, Sedona", phone: "No phone listed", hours: "Call for hours" }
@@ -6915,8 +6921,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-subway-sedona", name: "Subway", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-subway.webp",
-  alt: "Engraving of a sandwich-wright at a long counter building a layered sandwich as long as a shield, loaves and greens in baskets",
+  img: "big-empire-subway-sedona.webp",
+  alt: "Engraving of a picnic on flat red rocks, travelers sharing one great long sandwich laid on a cloth between them",
   intro: "The sandwich-wright\u2019s bench \u2014 a long layered sandwich built to thy measure, slice by slice.",
   locations: [
     { hold: "Sedona", address: "182 Coffee Pot Dr Ste A, Sedona", phone: "No phone listed", hours: "Call for hours" },
@@ -6925,8 +6931,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-chipotle-mexican-grill-sedona", name: "Chipotle Mexican Grill", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-chipotle.webp",
-  alt: "Engraving of smoked red peppers hanging in strings over a grill, great burritos wrapped like scrolls on a board",
+  img: "big-empire-chipotle-sedona.webp",
+  alt: "Engraving of a red-rock courtyard kitchen, a woman pressing tortillas by hand at a stone table, peppers roasting on a griddle",
   intro: "The smoked-pepper grill \u2014 burritos wrapped like scrolls, and a heat that earns its keep.",
   locations: [
     { hold: "Sedona", address: "361 Forest Rd, Sedona", phone: "No phone listed", hours: "Call for hours" }
@@ -6934,8 +6940,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-dominos-pizza-sedona", name: "Domino's Pizza", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-dominos.webp",
-  alt: "Engraving of a row of domino tiles toppling toward a pizza oven, a courier hurrying with a flat round box",
+  img: "big-empire-dominos-sedona.webp",
+  alt: "Engraving of a stone table on a red-rock terrace, a keeper serving pizza slices to travelers, a domino game on the table's corner",
   intro: "The falling tiles \u2014 a hot round pie raced to thy door in its flat box.",
   locations: [
     { hold: "Sedona", address: "1890 W State Route 89A, Sedona", phone: "No phone listed", hours: "Call for hours" }
@@ -6943,8 +6949,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-starbucks-show-low", name: "Starbucks", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-starbucks.webp",
-  alt: "Engraving of a coffee house with a carved mermaid sign over the door, travelers at small tables drinking coffee, sacks of coffee beans by the counter",
+  img: "big-empire-starbucks-show-low.webp",
+  alt: "Engraving of a winter coffee hut among snowy pines, a keeper serving cups through a small hatch to travelers on a bench",
   intro: "The mermaid\u2019s coffee house \u2014 a cup known on every road in the realm, brewed swift and priced by the Company.",
   locations: [
     { hold: "Show Low", address: "421 N White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" },
@@ -6954,8 +6960,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-mcdonalds-show-low", name: "McDonald's", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-mcdonalds.webp",
-  alt: "Engraving of a roadside feast hall with two great golden arches over its door, long tables of travelers eating burgers and fries",
+  img: "big-empire-mcdonalds-show-low.webp",
+  alt: "Engraving of a rider on horseback at a side serving window of the arched hall, receiving a tied food bag from the keeper",
   intro: "The golden arches \u2014 a feast hall known in every hold, where the fries are salted and the line moves swift.",
   locations: [
     { hold: "Show Low", address: "225 White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" },
@@ -6964,8 +6970,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-burger-king-show-low", name: "Burger King", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-burger-king.webp",
-  alt: "Engraving of a crowned king at a feast table holding a great stacked burger like a royal scepter, courtiers grilling over open flame",
+  img: "big-empire-burger-king-show-low.webp",
+  alt: "Engraving of a keeper wearing a small crown serving burgers on wooden platters to travelers at a long table under the pines",
   intro: "The Burger King\u2019s hall \u2014 flame-grilled patties served with royal ceremony, made thy way.",
   locations: [
     { hold: "Show Low", address: "100 W Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
@@ -6974,8 +6980,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-wendys-show-low", name: "Wendy's", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-wendys.webp",
-  alt: "Engraving of a smiling red-haired girl with braids behind a tavern counter, square patties sizzling on a grill, frosty cups in a row",
+  img: "big-empire-wendys-show-low.webp",
+  alt: "Engraving of a tavern hearth room, a great pot of chili steaming over the fire, a red-haired keeper ladling bowls for travelers",
   intro: "The red-haired keeper\u2019s counter \u2014 square patties off the grill and a frosty cup to finish.",
   locations: [
     { hold: "Show Low", address: "5201 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
@@ -6983,8 +6989,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-taco-bell-show-low", name: "Taco Bell", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-taco-bell.webp",
-  alt: "Engraving of a mission bell tower above a courtyard where cooks fold tortillas on a great griddle, strings of chiles overhead",
+  img: "big-empire-taco-bell-show-low.webp",
+  alt: "Engraving of a mission kitchen in pine country, a cook at a great flat griddle of tortillas, a bell in a wooden frame on the wall",
   intro: "The bell tower kitchen \u2014 folded tortillas and spiced fillings, rung out swift at almost any hour.",
   locations: [
     { hold: "Show Low", address: "4425 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" },
@@ -6993,8 +6999,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-subway-show-low", name: "Subway", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-subway.webp",
-  alt: "Engraving of a sandwich-wright at a long counter building a layered sandwich as long as a shield, loaves and greens in baskets",
+  img: "big-empire-subway-show-low.webp",
+  alt: "Engraving of a baker carrying a giant long loaf across his shoulder through a pine village street, children following",
   intro: "The sandwich-wright\u2019s bench \u2014 a long layered sandwich built to thy measure, slice by slice.",
   locations: [
     { hold: "Show Low", address: "161 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
@@ -7004,8 +7010,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-sonic-drive-in-show-low", name: "Sonic Drive-In", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-sonic.webp",
-  alt: "Engraving of a drive-in feast stop where serving lads on roller skates carry trays to waiting wagons",
+  img: "big-empire-sonic-show-low.webp",
+  alt: "Engraving of a drive-in yard in pine country, wagons parked in stalls, a keeper carrying a tray to one of the wagons at dusk",
   intro: "The skating servers\u2019 stop \u2014 trays carried swift to thy wagon, roller-skates and all.",
   locations: [
     { hold: "Show Low", address: "640 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" }
@@ -7013,8 +7019,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-dairy-queen-show-low", name: "Dairy Queen", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-dairy-queen.webp",
-  alt: "Engraving of a dairy queen in a crown serving soft-serve swirls in cones to happy children at a country stand",
+  img: "big-empire-dairy-queen-show-low.webp",
+  alt: "Engraving of a serving window in a snowy pine village, the keeper handing swirled cones to children in warm cloaks",
   intro: "The Dairy Queen\u2019s stand \u2014 soft swirls in a cone, and a grill besides; a crown of cream for the road.",
   locations: [
     { hold: "Show Low", address: "160 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" }
@@ -7022,8 +7028,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-jack-in-the-box-show-low", name: "Jack in the Box", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-jack-in-the-box.webp",
-  alt: "Engraving of a jester leaping out of a great wooden box on a feast counter, startled travelers laughing, burgers beside him",
+  img: "big-empire-jack-in-the-box-show-low.webp",
+  alt: "Engraving of a small grill house at dusk, a carved jack-in-the-box jester for its hanging sign, travelers at the window counter",
   intro: "The jester\u2019s box \u2014 spring out for burgers, tacos, and whatever the fool is frying tonight.",
   locations: [
     { hold: "Show Low", address: "4435 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
@@ -7050,8 +7056,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-arbys-show-low", name: "Arby's", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-arbys.webp",
-  alt: "Engraving of a tall wide-brimmed hat on a stand above a counter of sliced roast-beef sandwiches, a carving knife at work",
+  img: "big-empire-arbys-show-low.webp",
+  alt: "Engraving of a great roast turning on a spit over an open fire outside a timber hall in pine country, the keeper basting",
   intro: "The tall hat\u2019s carving counter \u2014 roast beef sliced thin and stacked high.",
   locations: [
     { hold: "Show Low", address: "680 W Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" }
@@ -7059,8 +7065,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-culvers-show-low", name: "Culver's", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-culvers.webp",
-  alt: "Engraving of a farm kitchen with a buttered burger on a platter and a custard churn, cows grazing in a meadow beyond the window",
+  img: "big-empire-culvers-show-low.webp",
+  alt: "Engraving of a dairy yard at morning, a keeper carrying two pails of fresh milk from the barn, cows at the fence",
   intro: "The butter-burger farm kitchen \u2014 a fresh patty in a buttered bun, and custard churned the same day.",
   locations: [
     { hold: "Show Low", address: "4595 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
@@ -7086,8 +7092,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-dominos-pizza-show-low", name: "Domino's Pizza", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-dominos.webp",
-  alt: "Engraving of a row of domino tiles toppling toward a pizza oven, a courier hurrying with a flat round box",
+  img: "big-empire-dominos-show-low.webp",
+  alt: "Engraving of a galloping delivery rider carrying a flat pizza parcel through a pine forest path",
   intro: "The falling tiles \u2014 a hot round pie raced to thy door in its flat box.",
   locations: [
     { hold: "Show Low", address: "1240 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
@@ -7096,8 +7102,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-pizza-hut-show-low", name: "Pizza Hut", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-pizza-hut.webp",
-  alt: "Engraving of a red-roofed hut where a baker lifts a great round pizza on a wooden peel from a stone oven",
+  img: "big-empire-pizza-hut-show-low.webp",
+  alt: "Engraving of the inside of a round hut, a family around a round table sharing one great pizza, warm firelight",
   intro: "The red-roofed hut \u2014 pan pies and breadsticks under the realm\u2019s best-known roof.",
   locations: [
     { hold: "Show Low", address: "4460 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
@@ -7105,8 +7111,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-little-caesars-show-low", name: "Little Caesars", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-little-caesars.webp",
-  alt: "Engraving of a little emperor in a toga holding a round pizza like a shield, a spear of breadsticks in his other hand",
+  img: "big-empire-little-caesars-show-low.webp",
+  alt: "Engraving of a legion camp kitchen, a cook in a red cloak tossing pizza dough high, soldiers waiting at a camp table",
   intro: "The little emperor\u2019s bakery \u2014 a round pie held like a shield, hot and ready.",
   locations: [
     { hold: "Show Low", address: "1651 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
@@ -7124,8 +7130,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-dennys-show-low", name: "Denny's", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-dennys.webp",
-  alt: "Engraving of a roadside diner at dawn with lamps still lit, travelers eating breakfast at a long counter, eggs and coffee steaming",
+  img: "big-empire-dennys-show-low.webp",
+  alt: "Engraving of a lantern-lit diner hall at night, a keeper pouring coffee for tired travelers, a full moon over the pines",
   intro: "The dawn diner \u2014 lamps lit at any hour, and breakfast for travelers of the night road.",
   locations: [
     { hold: "Show Low", address: "4471 White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
@@ -7133,8 +7139,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-dollar-general-show-low", name: "Dollar General", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-dollar-general.webp",
-  alt: "Engraving of a small general store on a country road, barrels, bolts of cloth and dry goods, plain folk with baskets",
+  img: "big-empire-dollar-general-show-low.webp",
+  alt: "Engraving of a pack mule loaded with store goods arriving at a village store at dusk, the keeper unloading by lantern light",
   intro: "The country general store \u2014 barrels, cloth, and dry goods for the small-town road.",
   locations: [
     { hold: "Show Low", address: "1701 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
@@ -7144,8 +7150,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-dollar-tree-show-low", name: "Dollar Tree", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-dollar-tree.webp",
-  alt: "Engraving of a great tree hung with coins, ribbons and small useful goods, travelers picking treasures from its branches",
+  img: "big-empire-dollar-tree-show-low.webp",
+  alt: "Engraving of a small shop where every good costs one coin, a child handing a single coin to the keeper for a carved wooden toy",
   intro: "The coin tree \u2014 small useful treasures hung for the picking, each for a song.",
   locations: [
     { hold: "Show Low", address: "4441 S White Mountain Rd, Ste 102, Show Low", phone: "No phone listed", hours: "Call for hours" }
@@ -7164,8 +7170,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-harbor-freight-tools-show-low", name: "Harbor Freight Tools", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-harbor-freight.webp",
-  alt: "Engraving of a harbor warehouse where dockworkers unload crates of tools, anvils, ropes and lanterns",
+  img: "big-empire-harbor-freight-show-low.webp",
+  alt: "Engraving of the inside of a great tool warehouse, long benches of saws and hammers, a keeper testing a saw's edge",
   intro: "The harbor tool warehouse \u2014 anvils, ropes, and lanterns by the crate, at dockside prices.",
   locations: [
     { hold: "Show Low", address: "4421 S White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
@@ -7228,8 +7234,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-circle-k-show-low", name: "Circle K", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-circle-k.webp",
-  alt: "Engraving of a roadside store at midnight with a lantern that never goes out, a night traveler warming his hands",
+  img: "big-empire-circle-k-show-low.webp",
+  alt: "Engraving of a crossroads shop at dawn, a keeper sweeping the stone step, a plain circle carved on the hanging sign, wagons arriving",
   intro: "The never-dark store \u2014 a lantern lit at midnight on the traveler\u2019s road.",
   locations: [
     { hold: "Show Low", address: "1600 W Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
@@ -7239,8 +7245,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-speedway-show-low", name: "Speedway", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-speedway.webp",
-  alt: "Engraving of a swift fuel stop on a fast road, racing horses in stalls and wagons taking on supplies",
+  img: "big-empire-speedway-show-low.webp",
+  alt: "Engraving of a night fuel stop under stars, great lanterns on posts, a keeper filling a traveler's tank from a tall hand pump",
   intro: "The swift fuel stop \u2014 tanks filled, horses rested, and back to the fast road.",
   locations: [
     { hold: "Show Low", address: "331 W Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" }
@@ -7248,8 +7254,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-maverik-show-low", name: "Maverik", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-maverik.webp",
-  alt: "Engraving of a frontier adventure stop under desert cliffs, a cowboy loading supplies onto a wagon",
+  img: "big-empire-maverik-show-low.webp",
+  alt: "Engraving of a pine-country road station at dawn, a keeper watering horses at a long trough, mist over the meadow",
   intro: "The frontier adventure stop \u2014 supplies for the desert road, under the red cliffs.",
   locations: [
     { hold: "Show Low", address: "901 N Penrod Rd, Show Low", phone: "No phone listed", hours: "Call for hours" }
@@ -7257,8 +7263,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-chevron-show-low", name: "Chevron", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-chevron.webp",
-  alt: "Engraving of roadside fuel pumps under a banner of chevron stripes, an attendant filling a traveler\u2019s tank",
+  img: "big-empire-chevron-show-low.webp",
+  alt: "Engraving of two keepers rolling heavy fuel barrels up a ramp into a storage shed on a mountain road",
   intro: "The striped-shield fuel post \u2014 an attendant to fill thy tank on the road.",
   locations: [
     { hold: "Pinetop", address: "971 E White Mountain Blvd, Pinetop", phone: "No phone listed", hours: "Call for hours" }
@@ -7266,8 +7272,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-verizon-show-low", name: "Verizon", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-verizon.webp",
-  alt: "Engraving of a tall signal tower on a hill sending light signals across a valley, messengers below holding glowing slates",
+  img: "big-empire-verizon-show-low.webp",
+  alt: "Engraving of a hilltop signal tower among pines at night, a keeper tending a great signal lantern, its beam crossing the dark valley",
   intro: "The signal tower \u2014 light-signals across the valley, and slates that speak afar.",
   locations: [
     { hold: "Show Low", address: "451 N White Mountain Rd, Show Low", phone: "No phone listed", hours: "Call for hours" },
@@ -7276,8 +7282,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-cricket-wireless-show-low", name: "Cricket Wireless", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-cricket-wireless.webp",
-  alt: "Engraving of a small signal shop with a cricket carved on its signpost, travelers holding glowing slates",
+  img: "big-empire-cricket-wireless-show-low.webp",
+  alt: "Engraving of a hilltop signal cottage, a great cricket carved on its tall post, a keeper waving a signal flag to a distant tower",
   intro: "The cricket\u2019s signal shop \u2014 a small post with a cheerful sign, and slates within.",
   locations: [
     { hold: "Show Low", address: "280 N White Mountain Rd, Ste C, Show Low", phone: "No phone listed", hours: "Call for hours" },
@@ -7295,8 +7301,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-big-o-tires-show-low", name: "Big O Tires", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-big-o-tires.webp",
-  alt: "Engraving of a wheelwright\u2019s yard with great round black tires stacked like millstones, a smith fitting one to a wagon",
+  img: "big-empire-big-o-tires-show-low.webp",
+  alt: "Engraving of a wheelwright's forge in pine country, a smith hammering a great iron wheel rim at the anvil",
   intro: "The wheelwright\u2019s yard \u2014 great round tires stacked like millstones, fitted while thou waitest.",
   locations: [
     { hold: "Show Low", address: "1781 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
@@ -7314,8 +7320,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-napa-auto-parts-show-low", name: "NAPA Auto Parts", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-napa.webp",
-  alt: "Engraving of a parts counter with tall shelves of wagon parts, a clerk on a ladder fetching a part",
+  img: "big-empire-napa-show-low.webp",
+  alt: "Engraving of a smith fitting a metal part to a wagon axle on a heavy bench in a parts workshop",
   intro: "The parts counter of long shelves \u2014 a clerk on a ladder fetching the very part thou needest.",
   locations: [
     { hold: "Lakeside", address: "5249 AZ-260, Lakeside", phone: "No phone listed", hours: "Call for hours" }
@@ -7333,8 +7339,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-oreilly-auto-parts-show-low", name: "O'Reilly Auto Parts", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-oreilly.webp",
-  alt: "Engraving of a cheerful Irish parts keeper under a green banner, shelves of parts behind his counter",
+  img: "big-empire-oreilly-show-low.webp",
+  alt: "Engraving of a parts shop at dusk, lanterns lit in its windows, a traveler loading sacks of parts onto a wagon",
   intro: "The green-banner parts house \u2014 a cheerful keeper and shelves of parts behind him.",
   locations: [
     { hold: "Show Low", address: "201 E Deuce of Clubs, Show Low", phone: "No phone listed", hours: "Call for hours" },
@@ -7343,8 +7349,8 @@ var BIG_VENDORS = [
 },
 {
   slug: "big-starbucks-prescott", name: "Starbucks", category: "empire", big: true, lastChecked: "December 7, 2026",
-  img: "big-empire-starbucks.webp",
-  alt: "Engraving of a coffee house with a carved mermaid sign over the door, travelers at small tables drinking coffee, sacks of coffee beans by the counter",
+  img: "big-empire-starbucks-prescott.webp",
+  alt: "Engraving of a coffee stall on a town square, a keeper turning beans in a small drum roaster, townsfolk with cups under a great tree",
   intro: "The mermaid\u2019s coffee house \u2014 a cup known on every road in the realm, brewed swift and priced by the Company.",
   locations: [
     { hold: "Prescott", address: "450 White Spar Rd, Prescott", phone: "No phone listed", hours: "Call for hours", note: "Inside Safeway." },
@@ -8295,8 +8301,8 @@ var BIG_VENDORS = [
         lastChecked: "December 7, 2026",
         featured: "Thursday, October 15, 2026",
         edition: "Vol. 2610, No. 15",
-        img: "carpenters-wife-antiques.jpg",
-        alt: "Engraving of a medieval antique shop packed with furniture, books, and treasures",
+        img: "carpenters-wife-antiques-yard.jpg",
+        alt: "Engraving of the shop's backyard of rust and relics — wagon wheels, iron tools and old furniture under a lean-to",
         caption: "Thirteen rooms of treasure, stacked to the rafters like a trader’s hoard.",
         teaser: "A proper general-goods trader’s shop for the Hold: thirteen rooms packed to the ceiling with antique furniture, home decor, collectibles, boutique clothing, antique books, candles, and Western and Native pieces, plus local jams and honey — and a backyard of rust-and-relics besides.",
         blurb: [
@@ -9454,6 +9460,9 @@ var BIG_VENDORS = [
        small copy's place and the picture comes clear. If a small copy is
        missing, the full file stands in its place. ---- */
     function gpSmall(img) { return String(img).replace(/\.[^.]+$/, "-small.webp"); }
+    function gpTopBtn() {
+      return '<div class="card-top-wrap"><button type="button" class="gp-top-btn" onclick="window.scrollTo({top:0,behavior:\'smooth\'})">Top</button></div>';
+    }
     function gpThumb(img, alt) {
       return '<img class="thumb gp-img" src="' + gpSmall(img) + '" data-full="' + img + '" alt="' + esc(alt) + '" loading="lazy" />';
     }
@@ -9505,6 +9514,7 @@ var BIG_VENDORS = [
       h += '<p class="featured-line">' + holdsSeen.map(function (hd) { return esc(hd); }).join(" \u00B7 ") + "</p>";
       h += '<div class="card-foot"><a class="open-link" href="#/big/' + v.slug + '">Open its page \u2192</a></div>';
       h += '<p class="checked-line"><span class="cl-label">Last Courier\u2019s Scroll on</span> ' + esc(v.lastChecked || "October 3, 2026") + '</p>';
+      h += gpTopBtn();
       h += "</div></article>";
       return h;
     }
@@ -9728,6 +9738,7 @@ var BIG_VENDORS = [
           h += '<p class="checked-line"><span class="cl-label">Last Courier\u2019s Scroll on</span> ' + esc(v.lastChecked || LAST_CHECKED) + '</p>';
           h += '<div class="card-foot"><span class="featured-line">' + addrLink(v.address) + ' \u00B7 ' + esc(v.phone) + '</span>';
           h += '<a class="open-link" href="#/vendor/' + v.slug + '">Open its page \u2192</a></div>';
+          h += gpTopBtn();
           h += '</div></article>';
         });
         h += '</div><div class="back-page1-wrap"><a class="back-page1-btn" href="#/">\u21A9 Return to the First Page</a></div>';
@@ -9757,6 +9768,7 @@ var BIG_VENDORS = [
         h += '<p class="featured-line">' + esc(JEST_LABEL) + '</p>';
         h += '<div class="card-foot"><span class="featured-line">No door to find \u2014 by raven only</span>';
         h += '<a class="open-link" href="#/fiction/' + f.slug + '">Read the jest \u2192</a></div>';
+        h += gpTopBtn();
         h += '</div></article>';
       });
       h += '</div>';
