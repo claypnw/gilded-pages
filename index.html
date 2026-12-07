@@ -131,6 +131,9 @@
         padding: 6px 12px 5px;
       }
       .tabs a:hover { background: var(--quote-bg); color: var(--accent-deep); }
+      /* The East Empire Trading Company of Nirn carries a long name on its tab:
+         a smaller face, scoped to that one tab, so the whole name fits its place. */
+      .tabs a.tab-long { font-size: 12.5px; padding-top: 8px; padding-bottom: 7px; }
 
       .tabs .tab-btn {
         display: inline-block;
@@ -182,6 +185,8 @@
         gap: 5px;
         cursor: pointer;
       }
+      /* Same long name in the search panel: smaller face, this label only. */
+      .gp-search-cats label.gp-cat-long { font-size: 12px; }
       .gp-search-count {
         font-family: "Alegreya SC", Georgia, serif;
         font-size: 16px;
@@ -728,7 +733,7 @@ var BIG_CATEGORIES = [
   { id: "imaging", name: "Imaging", gloss: "Ultrasound & diagnostic imaging halls" },
   { id: "hearing", name: "Hearing", gloss: "Ear-healers & hearing aids" },
   { id: "nursing", name: "Nursing & Rehabilitation", gloss: "Skilled nursing & rehabilitation halls" },
-  { id: "empire", name: "Nirn", gloss: "The East Empire Trading Company \u2014 The Great Chains of Nirn",
+  { id: "empire", name: "The East Empire Trading Company of Nirn", gloss: "The Great Chains of Nirn",
     intro: "At the very back of this ledger stand The Great Chains of Nirn \u2014 the stores of the whole wide world we live in, standing in every land, whose signs rise over every road, and trading in these holds under one name: the East Empire Trading Company. They belong to no hold, and these Pages keep them apart on purpose: the book\u2019s heart is with the small stores, the family counters, and the keepers who know thy name. Yet a need sometimes runs past what the small stores hold \u2014 a tire at dusk, a cup on a long road, a part no village smith keeps \u2014 and for those times the world's halls stand written here, town by town, so a traveler can find them and be on their way." }
 ];
 
@@ -9580,7 +9585,7 @@ var BIG_VENDORS = [
       h += '<li><button type="button" class="tab-btn" id="gp-search-toggle" aria-expanded="false" aria-controls="gp-search-panel">Search</button></li>';
       CATEGORIES.forEach(function (c) {
         if (isHealthcare(c.id)) return;
-        h += '<li><a href="#cat-' + c.id + '">' + esc(c.name) + '</a></li>';
+        h += '<li><a href="#cat-' + c.id + '"' + (c.id === "empire" ? ' class="tab-long"' : '') + '>' + esc(c.name) + '</a></li>';
       });
       h += '<li><a href="#cat-healthcare">Healthcare</a></li>';
       h += '</ul>';
@@ -9590,7 +9595,7 @@ var BIG_VENDORS = [
       h += '<div class="gp-search-allrow"><button type="button" class="gp-search-all" id="gp-check-all">Check all</button><button type="button" class="gp-search-all" id="gp-clear-all">Clear all</button></div>';
       h += '<div class="gp-search-cats" role="group" aria-label="Sections to search">';
       CATEGORIES.forEach(function (c) {
-        h += '<label><input type="checkbox" class="gp-cat-check" value="' + c.id + '" checked /> ' + esc(c.name) + '</label>';
+        h += '<label' + (c.id === "empire" ? ' class="gp-cat-long"' : '') + '><input type="checkbox" class="gp-cat-check" value="' + c.id + '" checked /> ' + esc(c.name) + '</label>';
       });
       h += '</div>';
       h += '<p class="gp-search-count" id="gp-search-count" aria-live="polite"></p>';
