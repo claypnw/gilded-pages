@@ -104,7 +104,7 @@ function render(data) {
   }
   land();
 }
-fetch("healthcare-call-sheet-data.json")
+fetch("https://raw.githubusercontent.com/claypnw/gilded-pages/data/healthcare-call-sheet-data.json?t=" + Date.now(), { cache: "no-store" })
   .then(function (r) {
     if (!r.ok) { throw new Error("the data file did not answer"); }
     return r.json();
