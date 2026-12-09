@@ -1,0 +1,101 @@
+{
+ "title": "Gilded Pages Healthcare — Call Sheet",
+ "dateline": "Friday, November 6, 2026 — built from the rollout's own progress record (Day 34, 2026-11-06)",
+ "topnote_html": "<b>16 names stand not yet listed, of the 224.</b> Seven of them wait on a phone call — a call settles each one: publish it, or close it.\nOne more, Alma Medical Clinic, is held out on the admin's own order and waits on his word, not on a call.\nThe rest of the 16 were settled in earlier sections of the progress record — duplicates, unverifiable names, and closed businesses — and no call is owed on those; they are named in the last section so the count stands whole.",
+ "sections": [
+  {
+   "heading": "Call these seven",
+   "rows": [
+    {
+     "mark": "☐",
+     "business": "Red Rock Dental",
+     "town": "Sedona",
+     "phone_html": "(928) 282-1282",
+     "fact_html": "Is Red Rock still open, and distinct from Westervelt in the same building at 1120 W SR 89A — and which suite is Red Rock's, with what hours and website? <span class=\"small\">(Do not call the inventoried (888) 217-4023 — the record marks it a call-tracking number.)</span>"
+    },
+    {
+     "mark": "☐",
+     "business": "Pacific Clear Vision",
+     "town": "Cottonwood",
+     "phone_html": "(928) 634-2905",
+     "fact_html": "Still open at 294 W SR 89A — and its hours, practitioner, website, and affiliation? <span class=\"small\">(Its named website lists Oregon locations only.)</span>"
+    },
+    {
+     "mark": "☐",
+     "business": "Alliance Homecare / Valley Respiratory",
+     "town": "Cottonwood",
+     "phone_html": "(928) 852-0880",
+     "fact_html": "Is 1756 E Villa Dr Ste C-9 still operating on this number — what are its Friday hours, and is it medical-equipment/respiratory only, or also home health?"
+    },
+    {
+     "mark": "☐",
+     "business": "Apria Healthcare",
+     "town": "Show Low",
+     "phone_html": "(888) 492-7742",
+     "fact_html": "Call the national line: does a Show Low branch or storefront exist today, or is Show Low delivery-only? <span class=\"small\">(No current source lists a Show Low branch; no source states a closure.)</span>"
+    },
+    {
+     "mark": "☐",
+     "business": "Summit Eye Surgeons",
+     "town": "Prescott",
+     "phone_html": "(623) 249-7589",
+     "fact_html": "Do you have, or are you opening, a Prescott location at 131 W Navajo Dr? <span class=\"small\">(This is the chain's central number; its site lists Scottsdale, Peoria, Chandler and Surprise only, and a 2026 city permit for work at that address stands on record.)</span>"
+    },
+    {
+     "mark": "☐",
+     "business": "Mended and Whole Counseling",
+     "town": "Prescott",
+     "phone_html": "number not in the record",
+     "fact_html": "No business phone exists in any source, so this one cannot be settled by dialing: it needs a written ask that yields a practice phone number, or the admin's exception to the every-location-carries-a-phone rule. Everything else about the entry is publishable."
+    },
+    {
+     "mark": "☐",
+     "business": "Solace Counseling, LLC",
+     "town": "Prescott",
+     "phone_html": "(928) 438-8680<br>or (928) 350-7097",
+     "fact_html": "Call the candidate numbers to settle which one reaches the practice at 1680 Iron Springs Rd Ste 103. <span class=\"small\">(The record holds three conflicting numbers: (928) 438-8680 from one directory only, (928) 350-7097 from the place record only, and a third, (928) 350-7503, from a stale registry entry — the record says do not use that one.)</span>"
+    }
+   ],
+   "kind": "table",
+   "last_column": "The one fact the call must settle"
+  },
+  {
+   "heading": "Held on the admin's order — no call until he says so",
+   "rows": [
+    {
+     "mark": "☐",
+     "business": "Alma Medical Clinic",
+     "town": "Payson",
+     "phone_html": "(928) 474-8901",
+     "fact_html": "Held out since 2026-10-10 on the admin's order (\"hold it out for now\") — not to be listed, and not re-checked, until he says otherwise. The record shows the clinic at 1106 N Beeline Hwy, listed as \"Possibly Temporarily Closed\"; when the admin lifts the hold, the call settles whether the clinic is open."
+    }
+   ],
+   "kind": "table",
+   "last_column": "Where it stands"
+  },
+  {
+   "heading": "Settled earlier — no call owed",
+   "intro": "The progress record carries entries settled in its earlier sections inside the count of 16 not yet listed — duplicates, unverifiable names, and closed businesses. The ones its sections name:",
+   "items": [
+    "<b>Frontier Dental Arts</b> (Payson) — a duplicate of DiQuattro Dental, already listed; skipped.",
+    "<b>Lone Tooth</b> (Payson) — unverifiable: no street address stands in any source; skipped.",
+    "<b>Eyewear By ROI</b> (Sedona) — no Sedona storefront exists; the maker stands in Phoenix; skipped.",
+    "<b>Nurses Network</b> (Sedona) — resolved: no current Sedona office.",
+    "<b>Family Health Providers</b> (Cottonwood) — a duplicate/ghost of the Northern Arizona Healthcare Cottonwood practice, already listed under its current name; skipped.",
+    "<b>Legacy Home Health Care</b> (Cottonwood) — unverifiable: conflicting out-of-state records only.",
+    "<b>Nationwide Vision – Prescott</b> — closed/skipped: its location page is removed and its place listing reads \"Possibly Temporarily Closed\"; the Prescott Valley hall stands listed.",
+    "<b>Juniper Hill Counseling</b> (Prescott) — closed/skipped as a Prescott entry: the practice's in-person work moved to Utah.",
+    "<b>Valley Hospice of Arizona</b> (Payson) — closed: the legal entity was liquidated in Chapter 7.",
+    "<b>Biltmore Cardiology</b> (Payson) — closed at the inventoried address: place record permanently closed, its Payson page gone."
+   ],
+   "kind": "list"
+  }
+ ],
+ "foot": "Source: ~/workspace/gilded-pages/healthcare-progress.md — Day 34 section (2026-11-06) for the seven calls; the Alma hold note and the earlier day sections for the rest. Phone numbers are printed exactly as that record holds them; nothing here was looked up fresh and no number was invented. No calls were made in the making of this sheet.",
+ "counts": {
+  "call_rows": 7,
+  "held_rows": 1,
+  "settled_items": 10,
+  "rows": 18
+ }
+}
