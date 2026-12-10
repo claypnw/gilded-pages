@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-09",
- "count": 821,
+ "count": 822,
  "categories": [
   {
    "id": "pharmacy",
@@ -1986,6 +1986,37 @@
    },
    "goodToKnow": "free vineyard tours Fridays and Saturdays at 11:30 AM, and live music on the back lawn noon to 4:00 PM all three days of this holiday weekend.",
    "why": "The Hearth sends guests here for river air, green vines, and a goblet raised in peace — the closest thing to a mead hall the Verde Valley grows from grapes."
+  },
+  {
+   "slug": "sedona-beer-company",
+   "name": "Sedona Beer Company",
+   "category": "meadhalls",
+   "town": "Sedona",
+   "date": "2026-12-10",
+   "lastChecked": "December 10, 2026",
+   "featured": "Thursday, December 10, 2026",
+   "edition": "Vol. 2612, No. 10",
+   "img": "sedona-beer-company.jpg",
+   "alt": "Engraving of a medieval brewhouse with a copper kettle, barrels, and folk raising foaming mugs",
+   "caption": "The brewhouse at work — small batches, foaming mugs, and the Motherclucker on the way.",
+   "teaser": "An Uptown Sedona brewhouse pouring its own small-batch beers from a 5-barrel brewery, with the Desert Trip Hazy IPA in the lead.",
+   "blurb": [
+    "A Uptown Sedona brewhouse pouring its own beers from a 5-barrel brewery — the Desert Trip Hazy IPA and the Haterade Sour lead a rotating board that changes like a bard’s set list, as if a little brewing-charm kept every small batch bright. The signature pour is the Desert Trip, and the plate to chase it with is the Motherclucker Chicken Sandwich, famous among travelers."
+   ],
+   "offerings": "House-brewed beers on a rotating board — Desert Trip Hazy IPA, Haterade Sour — plus pub plates led by the Motherclucker Chicken Sandwich and the Steakhouse Burger",
+   "signature": "The Desert Trip Hazy IPA, and the Motherclucker Chicken Sandwich",
+   "address": "465 Jordan Rd, Sedona, AZ 86336",
+   "phone": "(928) 224-9002",
+   "hours": "Monday and Thursday–Sunday 12:00–8:00 PM; closed Tuesdays and Wednesdays",
+   "price": "Moderate prices ($$)",
+   "website": "http://sedonabeerco.com/",
+   "review": {
+    "text": "This is an awesome brewery with great beer choices and wonderful service.",
+    "source": "TripAdvisor (review by Debi, Nov 2024)",
+    "url": "https://www.tripadvisor.in/Restaurant_Review-g31352-d15049532-Reviews-Sedona_Beer_Company-Sedona_Arizona.html"
+   },
+   "goodToKnow": "Plan around the Tuesday–Wednesday closing — a Thursday visit, like today, is the right call.",
+   "why": "Because every mead hall worth its salt brews its own — and this one pours small-batch ales under the red rocks, an hour’s ride from the Hearth and worth every mile."
   },
   {
    "slug": "rim-country-recreation-rentals",
