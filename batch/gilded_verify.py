@@ -6,12 +6,20 @@ Batch job (fixed instructions; do not change without the admin's say-so).
 
 Checks, after a daily healthcare rollout batch has been published:
   1. Index check: the live index.html md5 vs the working-copy index.html md5.
-  2. Per slug: (a) the slug string appears in the LIVE index text, and
+  2. Data check: the live gilded-data.json md5 vs the working-copy
+     gilded-data.json md5.
+  3. Per slug: (a) the slug string appears in the LIVE data file, and
      (b) the live big-<slug>.webp md5 vs the local images file md5.
 
+Change, 2026-12-09 (the admin's conversion order, the prop-page shape):
+the page reads its entries from gilded-data.json when it opens, so the
+entries stand in the data file, not in the page. The slug check reads
+the live data file, and the data check above was added; the index check
+stands as it was — the working reader page against the live reader page.
+
 Zero-publish nights (rule change, the admin's order, 2026-11-06): a
-night that published zero entries is verified by the index check
-alone. An empty page-names list on such a night is a finished night,
+night that published zero entries is verified by the standing checks
+alone (the index check, and since 2026-12-09 the data check). An empty page-names list on such a night is a finished night,
 not a failure; it stamped FAIL on 2026-11-04, 2026-11-05 and
 2026-11-06 while the index matched, and that false stamp is removed.
 A page-names file that is MISSING entirely is still a failure — that
@@ -53,8 +61,18 @@ from zoneinfo import ZoneInfo
 
 JOB_DIR = "gilded-pages-healthcare-rollout"
 LIVE_BASE = "https://gilded-pages.pages.dev"
-LIVE_INDEX_URL = LIVE_BASE + "/index.html"
+LIVE_INDEX_URL = LIVE_BASE + "/"
+# The root address, not /index.html (fix, 2026-12-09): the /index.html
+# address answers with a redirect and an empty body, and this program's
+# download road does not follow redirects — the index check hashed the
+# empty body and failed against a correct site. The root address is
+# the address the admin opens, and it serves the page itself.
+# Number-two road (2026-12-09): the book's data file stands on the
+# repository's data branch; the live check reads it there.
+LIVE_DATA_URL = ("https://raw.githubusercontent.com/claypnw/"
+                 "gilded-pages/data/gilded-data.json")
 WORKING_INDEX = Path.home() / "workspace" / "BACKUP-github-websites-only" / "gilded-pages" / "index.html"
+WORKING_DATA = Path.home() / "workspace" / "BACKUP-github-websites-only" / "gilded-pages" / "gilded-data.json"
 LOCAL_IMAGES_DIR = Path.home() / "workspace" / "gilded-pages" / "images"
 LOG_ROOT = Path.home() / "workspace" / "batch-logs" / JOB_DIR
 TZ = ZoneInfo("America/Phoenix")
@@ -738,6 +756,48 @@ def _main(argv=None):
             _rl("OK", 2, f"live index md5={live_index_md5} == working copy md5={working_md5}")
         else:
             _rl("FAIL", 2, "; ".join(index_failures) if index_failures else "index check did not match")
+
+        # --- 1b. Data check (added 2026-12-09, the conversion) ---------
+        # The entries stand in the data file now; the live data file
+        # must match the working copy, and the slug checks below read
+        # the live data text.
+        out("Data check:")
+        live_data_path = tmpdir / "live-gilded-data.json"
+        live_data_text = None
+        live_data_md5 = None
+        data_match = False
+        try:
+            download(LIVE_DATA_URL, live_data_path)
+            live_data_md5 = md5_of_file(live_data_path)
+            live_data_text = live_data_path.read_text(encoding="utf-8", errors="replace")
+            out(f"  Live data:     {LIVE_DATA_URL}")
+            out(f"  Live md5:      {live_data_md5}")
+        except (urllib.error.URLError, OSError) as e:
+            out(f"  Live data:     DOWNLOAD FAILED — {e}")
+            failures.append(f"live data download failed: {e}")
+
+        working_data_md5 = None
+        if WORKING_DATA.is_file():
+            working_data_md5 = md5_of_file(WORKING_DATA)
+            out(f"  Working copy:  {WORKING_DATA}")
+            out(f"  Working md5:   {working_data_md5}")
+        else:
+            out(f"  Working copy:  NOT FOUND — {WORKING_DATA}")
+            failures.append("working copy data file not found")
+
+        if live_data_md5 is not None and working_data_md5 is not None:
+            if live_data_md5 == working_data_md5:
+                data_match = True
+                out("  Result: MATCH")
+            else:
+                out("  Result: FAIL — md5 mismatch")
+                failures.append("data md5 mismatch")
+        else:
+            out("  Result: FAIL — could not compare (see above)")
+            if "data md5 mismatch" not in failures:
+                failures.append("data check could not be completed")
+        out("")
+
         _rl("START", 3)
         slug_failures_before = len(failures)
         slug_pass_count = 0
@@ -751,9 +811,9 @@ def _main(argv=None):
                 out("  (no slugs to check)")
         for slug in slugs:
             in_live = None
-            if live_index_text is not None:
-                in_live = slug in live_index_text
-            in_live_str = "YES" if in_live else ("NO" if in_live is not None else "UNKNOWN (no live index)")
+            if live_data_text is not None:
+                in_live = slug in live_data_text
+            in_live_str = "YES" if in_live else ("NO" if in_live is not None else "UNKNOWN (no live data)")
 
             filename = f"big-{slug}.webp"
             live_url = f"{LIVE_BASE}/{filename}"
@@ -787,13 +847,13 @@ def _main(argv=None):
             if not slug_pass:
                 reasons = []
                 if not in_live:
-                    reasons.append("not in live index")
+                    reasons.append("not in live data")
                 if not image_match:
                     reasons.append("image md5 mismatch/failed")
                 failures.append(f"slug {slug}: {', '.join(reasons)}")
 
             out(
-                f"  {slug}: in_live_index={in_live_str} "
+                f"  {slug}: in_live_data={in_live_str} "
                 f"image={filename} live_md5={live_md5 or 'NONE'} "
                 f"local_md5={local_md5 or 'NONE'} image_md5={image_str} "
                 f"— {'PASS' if slug_pass else 'FAIL'}"
@@ -809,7 +869,7 @@ def _main(argv=None):
         elif slug_failures:
             _rl("FAIL", 3, "; ".join(slug_failures))
         else:
-            _rl("OK", 3, f"{slug_pass_count} of {len(slugs)} slugs in live index, all image md5s match")
+            _rl("OK", 3, f"{slug_pass_count} of {len(slugs)} slugs in live data, all image md5s match")
 
     # --- 3. Overall verdict ---------------------------------------------------
     overall_pass = index_match and not failures
