@@ -4657,17 +4657,17 @@
    "name": "Red Door Consignment Store (Red Door Home Decor)",
    "category": "relics",
    "big": true,
-   "lastChecked": "December 6, 2026",
+   "lastChecked": "December 10, 2026",
    "img": "big-red-door-consignment-store-lakeside.webp",
    "alt": "Engraving of a large consignment hall and antique mall with furniture, candles and a clothing boutique corner, a curly-haired young man browsing a vendor stall",
    "intro": "Seven thousand square feet of new and gently used furniture and home décor, an antique mall, and a clothing boutique — nearly twenty vendors under one roof.",
    "locations": [
     {
      "hold": "Lakeside",
-     "address": "2701 Porter Mountain Rd, Suite 1, Lakeside",
+     "address": "2671 Porter Mountain Rd, Unit 1, Lakeside",
      "phone": "(928) 368-2477",
      "hours": "Monday–Saturday 10:00 AM – 5:00 PM; Sunday 10:00 AM – 4:00 PM",
-     "note": "Consigned furniture stands alongside new Ashley and Benchcraft furniture, candles, and gifts. Also listed at 2671 Porter Mountain Rd, in the same shopping center."
+     "note": "Consigned furniture stands alongside new Ashley and Benchcraft furniture, candles, and gifts."
     }
    ]
   },
@@ -5073,18 +5073,18 @@
    "category": "sweetrolls",
    "town": "Payson",
    "date": "2026-10-10",
-   "lastChecked": "December 7, 2026",
+   "lastChecked": "December 10, 2026",
    "featured": "Saturday, October 10, 2026",
    "edition": "Vol. 2610, No. 10",
    "img": "kendras-country-bakery.jpg",
    "alt": "A baker in a medieval bakehouse presents a tall decorated celebration cake to delighted villagers",
    "caption": "Kendra's Country Bakery: where celebration cakes rise like mead-hall legends.",
-   "teaser": "A homegrown bakehouse on the Beeline turning out made-from-scratch cakes, cupcakes, cookies, and their famous bubble waffles.",
+   "teaser": "A homegrown bakehouse turning out made-from-scratch cakes, cupcakes, cookies, and their famous bubble waffles.",
    "blurb": [
-    "A homegrown bakehouse on the Beeline turning out made-from-scratch cakes, cupcakes, cookies, and their famous bubble waffles. Kendra and Maureen are the edible-art duo behind some of Rim Country's most talked-about wedding cakes. The little storefront smells like butter and vanilla from the sidewalk."
+    "A homegrown bakehouse turning out made-from-scratch cakes, cupcakes, cookies, and their famous bubble waffles. Kendra and Maureen are the edible-art duo behind some of Rim Country's most talked-about wedding cakes. A private, home-based bakery — every order is a pre-order, baked to thy word and picked up at the bakery."
    ],
-   "offerings": "A homegrown bakehouse on the Beeline turning out made-from-scratch cakes, cupcakes, cookies, and their famous bubble waffles.",
-   "address": "614 N Beeline Hwy, Payson — (928) 478-4696 — Wed–Fri 10–5, Sat–Sun 10–4 (call ahead; hours can vary) — prices moderate",
+   "offerings": "A homegrown bakehouse turning out made-from-scratch cakes, cupcakes, cookies, and their famous bubble waffles.",
+   "address": "182 N Matthews Ln, Payson — (928) 478-4696 — pre-orders only; pickup at the bakery (confirm pickup before driving) — prices moderate",
    "website": "http://www.kendrascountrybakery.com/",
    "review": {
     "text": "Everything is delicious, best bubble waffles in the world!",
@@ -14549,17 +14549,16 @@
    "name": "Dollar General",
    "category": "empire",
    "big": true,
-   "lastChecked": "December 7, 2026",
+   "lastChecked": "December 10, 2026",
    "img": "big-empire-dollar-general.webp",
    "alt": "Engraving of a small general store on a country road, barrels, bolts of cloth and dry goods, plain folk with baskets",
    "intro": "The country general store — barrels, cloth, and dry goods for the small-town road.",
    "locations": [
     {
-     "hold": "Payson",
-     "address": "143 Tonto Creek Trail, Payson",
-     "phone": "No phone listed",
-     "hours": "Call for hours",
-     "note": "Star Valley side; its own listing says Payson."
+     "hold": "Tonto Basin",
+     "address": "143 E Tonto Creek Trail, Tonto Basin",
+     "phone": "(928) 813-7116",
+     "hours": "Call for hours"
     }
    ]
   },
