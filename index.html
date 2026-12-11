@@ -346,6 +346,17 @@
         white-space: nowrap;
       }
       .open-link:hover { text-decoration: underline; }
+      /* The map line (Clay, 2026-12-10): every card carries its place's
+         coordinates as a tappable line that opens Google Maps at the
+         point, so a reader can see the map and decide whether to go. */
+      .card .map-line {
+        margin: 2px 0 0;
+        font-size: 14px;
+        line-height: 1.4;
+        letter-spacing: 0.02em;
+      }
+      .card .map-line a { color: var(--accent-deep); }
+      .card .map-line a:hover { text-decoration: underline; }
 
       /* ---------- vendor page ---------- */
       .crumbs {
@@ -781,6 +792,21 @@
     function gpTopBtn() {
       return '<div class="card-top-wrap"><button type="button" class="gp-top-btn" onclick="window.scrollTo({top:0,behavior:\'smooth\'})">Top</button></div>';
     }
+    /* The map line (Clay, 2026-12-10): the coordinates stand written out
+       on the card and the whole line is the link — tap it and Google
+       Maps opens at the point. A house with no driving point carries
+       its come-to-you or call-only line instead. */
+    function gpMapLine(lat, lng, holdLabel) {
+      var q = lat + "," + lng;
+      return '<p class="map-line">' + (holdLabel ? esc(holdLabel) + " \u00B7 " : "") +
+        '<a href="https://www.google.com/maps/search/?api=1&query=' + q + '" target="_blank" rel="noopener">' +
+        q + " \u2014 see it on the map</a></p>";
+    }
+    function gpAccessLine(access) {
+      if (access === "come-to-you") return '<p class="map-line">Comes to you \u2014 there is no place to drive to.</p>';
+      if (access === "call-only") return '<p class="map-line">Call only \u2014 there is no place to drive to.</p>';
+      return "";
+    }
     function gpThumb(img, alt) {
       return '<img class="thumb gp-img" src="' + gpSmall(img) + '" data-full="' + img + '" alt="' + esc(alt) + '" loading="lazy" />';
     }
@@ -830,6 +856,10 @@
       var holdsSeen = [];
       v.locations.forEach(function (L) { if (holdsSeen.indexOf(L.hold) === -1) holdsSeen.push(L.hold); });
       h += '<p class="featured-line">' + holdsSeen.map(function (hd) { return esc(hd); }).join(" \u00B7 ") + "</p>";
+      v.locations.forEach(function (L) {
+        if (L.lat != null && L.lng != null) h += gpMapLine(L.lat, L.lng, v.locations.length > 1 ? L.hold : null);
+      });
+      h += gpAccessLine(v.access);
       h += '<div class="card-foot"><a class="open-link" href="#/big/' + v.slug + '">Open its page \u2192</a></div>';
       h += '<p class="checked-line"><span class="cl-label">Last Courier\u2019s Scroll on</span> ' + esc(v.lastChecked || "October 3, 2026") + '</p>';
       h += gpTopBtn();
@@ -989,6 +1019,8 @@
       if (v.sweetroll) h += '<p class="sw-line"><span class="sw-label">Sweetroll Watch \u2014 </span>' + esc(v.sweetroll) + '</p>';
       h += '<p class="featured-line"><a href="' + editionURL(v) + '">' + esc(scrollCite(v)) + '</a></p>';
       h += '<p class="checked-line"><span class="cl-label">Last Courier\u2019s Scroll on</span> ' + esc(v.lastChecked || LAST_CHECKED) + '</p>';
+      if (v.lat != null && v.lng != null) h += gpMapLine(v.lat, v.lng, null);
+      h += gpAccessLine(v.access);
       h += '<div class="card-foot"><span class="featured-line">' + addrLink(v.address) + ' \u00B7 ' + esc(v.phone) + '</span>';
       h += '<a class="open-link" href="#/vendor/' + v.slug + '">Open its page \u2192</a></div>';
       h += gpTopBtn();
