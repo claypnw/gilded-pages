@@ -146,7 +146,7 @@
  ],
  "entries": [
   {
-   "code": "G001",
+   "code": "G00001",
    "slug": "big-walgreens-pharmacy-payson",
    "name": "Walgreens - Payson",
    "category": "pharmacy",
@@ -168,7 +168,7 @@
    ]
   },
   {
-   "code": "G002",
+   "code": "G00002",
    "slug": "big-walmart-pharmacy-payson",
    "name": "Walmart Pharmacy - Payson",
    "category": "pharmacy",
@@ -190,7 +190,7 @@
    ]
   },
   {
-   "code": "G003",
+   "code": "G00003",
    "slug": "big-safeway-pharmacy-payson",
    "name": "Safeway Pharmacy - Payson",
    "category": "pharmacy",
@@ -212,7 +212,7 @@
    ]
   },
   {
-   "code": "G004",
+   "code": "G00004",
    "slug": "big-bashas-pharmacy-payson",
    "name": "Bashas' Pharmacy - Payson",
    "category": "pharmacy",
@@ -233,7 +233,7 @@
    ]
   },
   {
-   "code": "G005",
+   "code": "G00005",
    "slug": "big-genoa-healthcare",
    "name": "Genoa Healthcare - Payson",
    "category": "pharmacy",
@@ -256,7 +256,7 @@
    ]
   },
   {
-   "code": "G006",
+   "code": "G00006",
    "slug": "big-cvs-camp-verde",
    "name": "CVS Pharmacy - Camp Verde",
    "category": "pharmacy",
@@ -279,7 +279,7 @@
    ]
   },
   {
-   "code": "G007",
+   "code": "G00007",
    "slug": "big-walgreens-camp-verde",
    "name": "Walgreens - Camp Verde",
    "category": "pharmacy",
@@ -302,7 +302,7 @@
    ]
   },
   {
-   "code": "G008",
+   "code": "G00008",
    "slug": "big-cvs-sedona",
    "name": "CVS Pharmacy - Sedona",
    "category": "pharmacy",
@@ -325,7 +325,7 @@
    ]
   },
   {
-   "code": "G009",
+   "code": "G00009",
    "slug": "big-walgreens-sedona",
    "name": "Walgreens - Sedona",
    "category": "pharmacy",
@@ -348,7 +348,7 @@
    ]
   },
   {
-   "code": "G010",
+   "code": "G00010",
    "slug": "big-safeway-pharmacy-sedona",
    "name": "Safeway Pharmacy - Sedona",
    "category": "pharmacy",
@@ -371,7 +371,7 @@
    ]
   },
   {
-   "code": "G011",
+   "code": "G00011",
    "slug": "big-safeway-pharmacy-cottonwood",
    "name": "Safeway Pharmacy - Cottonwood",
    "category": "pharmacy",
@@ -394,7 +394,7 @@
    ]
   },
   {
-   "code": "G012",
+   "code": "G00012",
    "slug": "big-walgreens-cottonwood",
    "name": "Walgreens - Cottonwood",
    "category": "pharmacy",
@@ -417,7 +417,7 @@
    ]
   },
   {
-   "code": "G013",
+   "code": "G00013",
    "slug": "big-vvmc-retail-pharmacy",
    "name": "VVMC Retail Pharmacy",
    "category": "pharmacy",
@@ -440,7 +440,7 @@
    ]
   },
   {
-   "code": "G014",
+   "code": "G00014",
    "slug": "big-genoa-healthcare-cottonwood",
    "name": "Genoa Healthcare - Cottonwood",
    "category": "pharmacy",
@@ -463,7 +463,7 @@
    ]
   },
   {
-   "code": "G015",
+   "code": "G00015",
    "slug": "big-cvs-show-low",
    "name": "CVS Pharmacy - Show Low",
    "category": "pharmacy",
@@ -486,7 +486,7 @@
    ]
   },
   {
-   "code": "G016",
+   "code": "G00016",
    "slug": "big-walgreens-show-low",
    "name": "Walgreens - Show Low",
    "category": "pharmacy",
@@ -509,7 +509,7 @@
    ]
   },
   {
-   "code": "G017",
+   "code": "G00017",
    "slug": "big-safeway-pharmacy-show-low",
    "name": "Safeway Pharmacy - Show Low",
    "category": "pharmacy",
@@ -532,7 +532,7 @@
    ]
   },
   {
-   "code": "G018",
+   "code": "G00018",
    "slug": "big-white-mountain-pharmacy",
    "name": "White Mountain Pharmacy",
    "category": "pharmacy",
@@ -554,7 +554,7 @@
    ]
   },
   {
-   "code": "G019",
+   "code": "G00019",
    "slug": "big-summit-healthcare-pharmacy",
    "name": "Summit Healthcare Pharmacy",
    "category": "pharmacy",
@@ -577,7 +577,7 @@
    ]
   },
   {
-   "code": "G020",
+   "code": "G00020",
    "slug": "big-walgreens-prescott",
    "name": "Walgreens - Prescott",
    "category": "pharmacy",
@@ -609,7 +609,7 @@
    ]
   },
   {
-   "code": "G021",
+   "code": "G00021",
    "slug": "big-cvs-prescott",
    "name": "CVS Pharmacy - Prescott",
    "category": "pharmacy",
@@ -632,7 +632,7 @@
    ]
   },
   {
-   "code": "G022",
+   "code": "G00022",
    "slug": "big-genoa-healthcare-prescott",
    "name": "Genoa Healthcare - Prescott",
    "category": "pharmacy",
@@ -655,7 +655,7 @@
    ]
   },
   {
-   "code": "G023",
+   "code": "G00023",
    "slug": "the-pinon-cafe",
    "name": "The Piñon Cafe",
    "category": "feasts",
@@ -710,7 +710,7 @@
    "lng": -111.3276406
   },
   {
-   "code": "G024",
+   "code": "G00024",
    "slug": "crosswinds-restaurant",
    "name": "Crosswinds Restaurant",
    "category": "feasts",
@@ -762,7 +762,7 @@
    "lng": -111.3375902
   },
   {
-   "code": "G025",
+   "code": "G00025",
    "slug": "indian-gardens-cafe-market",
    "name": "Indian Gardens Cafe & Market",
    "category": "feasts",
@@ -792,7 +792,7 @@
    "lng": -111.728773
   },
   {
-   "code": "G026",
+   "code": "G00026",
    "slug": "beeline-cafe",
    "name": "Beeline Cafe",
    "category": "feasts",
@@ -821,7 +821,7 @@
    "lng": -111.325953
   },
   {
-   "code": "G027",
+   "code": "G00027",
    "slug": "mackys-grill",
    "name": "Macky’s Grill",
    "category": "feasts",
@@ -851,7 +851,7 @@
    "lng": -111.3276598
   },
   {
-   "code": "G028",
+   "code": "G00028",
    "slug": "duzas-kitchen",
    "name": "Duza’s Kitchen",
    "category": "feasts",
@@ -881,7 +881,7 @@
    "lng": -111.338974
   },
   {
-   "code": "G029",
+   "code": "G00029",
    "slug": "early-bird-cafe",
    "name": "Early Bird Cafe",
    "category": "feasts",
@@ -914,7 +914,7 @@
    "lng": -111.4533993
   },
   {
-   "code": "G030",
+   "code": "G00030",
    "slug": "old-county-inn",
    "name": "Old County Inn",
    "category": "feasts",
@@ -946,7 +946,7 @@
    "lng": -111.4523985
   },
   {
-   "code": "G031",
+   "code": "G00031",
    "slug": "persnikkitys-cafe",
    "name": "Persnikkity’s Cafe",
    "category": "feasts",
@@ -977,7 +977,7 @@
    "lng": -110.024189
   },
   {
-   "code": "G032",
+   "code": "G00032",
    "slug": "bills-pizza",
    "name": "Bill’s Pizza",
    "category": "feasts",
@@ -1010,7 +1010,7 @@
    "lng": -112.46854
   },
   {
-   "code": "G033",
+   "code": "G00033",
    "slug": "fargos-steakhouse",
    "name": "Fargo’s Steakhouse",
    "category": "feasts",
@@ -1042,7 +1042,7 @@
    "lng": -111.3127765
   },
   {
-   "code": "G034",
+   "code": "G00034",
    "slug": "creekside-tavern",
    "name": "Creekside Tavern",
    "category": "feasts",
@@ -1075,7 +1075,7 @@
    "lng": -111.009342
   },
   {
-   "code": "G035",
+   "code": "G00035",
    "slug": "tinys-family-restaurant",
    "name": "Tiny’s Family Restaurant",
    "category": "feasts",
@@ -1108,7 +1108,7 @@
    "lng": -111.3148199
   },
   {
-   "code": "G036",
+   "code": "G00036",
    "slug": "mamajoes-italian-grill",
    "name": "Mamajoe’s Italian Grill",
    "category": "feasts",
@@ -1141,7 +1141,7 @@
    "lng": -111.492155
   },
   {
-   "code": "G037",
+   "code": "G00037",
    "slug": "delicious-cafe",
    "name": "Delicious Cafe",
    "category": "feasts",
@@ -1174,7 +1174,7 @@
    "lng": -111.3110193
   },
   {
-   "code": "G038",
+   "code": "G00038",
    "slug": "rim-country-bbq-and-wood-fired-pizza",
    "name": "Rim Country BBQ and Wood Fired Pizza",
    "category": "feasts",
@@ -1207,7 +1207,7 @@
    "lng": -111.327579
   },
   {
-   "code": "G039",
+   "code": "G00039",
    "slug": "el-rancho-restaurant",
    "name": "El Rancho Restaurant",
    "category": "feasts",
@@ -1237,7 +1237,7 @@
    "lng": -111.3235527
   },
   {
-   "code": "G040",
+   "code": "G00040",
    "slug": "gerardos-pizzeria",
    "name": "Gerardo’s Pizzeria",
    "category": "feasts",
@@ -1270,7 +1270,7 @@
    "lng": -111.806689
   },
   {
-   "code": "G041",
+   "code": "G00041",
    "slug": "fossil-creek-farm",
    "name": "Fossil Creek Farm",
    "category": "feasts",
@@ -1303,7 +1303,7 @@
    "lng": -111.5139512
   },
   {
-   "code": "G042",
+   "code": "G00042",
    "slug": "big-holidayinnexpress",
    "name": "Holiday Inn Express",
    "category": "inns",
@@ -1326,7 +1326,7 @@
    ]
   },
   {
-   "code": "G043",
+   "code": "G00043",
    "slug": "big-comfortinn",
    "name": "Comfort Inn",
    "category": "inns",
@@ -1357,7 +1357,7 @@
    ]
   },
   {
-   "code": "G044",
+   "code": "G00044",
    "slug": "big-daysinn",
    "name": "Days Inn",
    "category": "inns",
@@ -1388,7 +1388,7 @@
    ]
   },
   {
-   "code": "G045",
+   "code": "G00045",
    "slug": "big-bestwestern",
    "name": "Best Western Inn of Payson",
    "category": "inns",
@@ -1410,7 +1410,7 @@
    ]
   },
   {
-   "code": "G046",
+   "code": "G00046",
    "slug": "big-qualityinn",
    "name": "Quality Inn",
    "category": "inns",
@@ -1433,7 +1433,7 @@
    ]
   },
   {
-   "code": "G047",
+   "code": "G00047",
    "slug": "big-super8",
    "name": "Super 8",
    "category": "inns",
@@ -1455,7 +1455,7 @@
    ]
   },
   {
-   "code": "G048",
+   "code": "G00048",
    "slug": "big-knightsinn",
    "name": "Knights Inn",
    "category": "inns",
@@ -1477,7 +1477,7 @@
    ]
   },
   {
-   "code": "G049",
+   "code": "G00049",
    "slug": "big-hamptoninn",
    "name": "Hampton Inn",
    "category": "inns",
@@ -1499,7 +1499,7 @@
    ]
   },
   {
-   "code": "G050",
+   "code": "G00050",
    "slug": "big-hilton",
    "name": "Hilton",
    "category": "inns",
@@ -1530,7 +1530,7 @@
    ]
   },
   {
-   "code": "G051",
+   "code": "G00051",
    "slug": "big-enchantment",
    "name": "Enchantment Resort",
    "category": "inns",
@@ -1552,7 +1552,7 @@
    ]
   },
   {
-   "code": "G052",
+   "code": "G00052",
    "slug": "big-lauberge",
    "name": "L'Auberge de Sedona",
    "category": "inns",
@@ -1575,7 +1575,7 @@
    ]
   },
   {
-   "code": "G053",
+   "code": "G00053",
    "slug": "big-amara",
    "name": "Amara Resort and Spa",
    "category": "inns",
@@ -1597,7 +1597,7 @@
    ]
   },
   {
-   "code": "G054",
+   "code": "G00054",
    "slug": "big-hyattpinonpointe",
    "name": "Hyatt Vacation Club at Piñon Pointe",
    "category": "inns",
@@ -1619,7 +1619,7 @@
    ]
   },
   {
-   "code": "G055",
+   "code": "G00055",
    "slug": "big-element",
    "name": "Element Sedona",
    "category": "inns",
@@ -1641,7 +1641,7 @@
    ]
   },
   {
-   "code": "G056",
+   "code": "G00056",
    "slug": "big-wranch",
    "name": "W Ranch Resort",
    "category": "inns",
@@ -1662,7 +1662,7 @@
    ]
   },
   {
-   "code": "G057",
+   "code": "G00057",
    "slug": "big-hunterslodge",
    "name": "Hunters Lodge RV and Cabin Resort",
    "category": "inns",
@@ -1683,7 +1683,7 @@
    ]
   },
   {
-   "code": "G058",
+   "code": "G00058",
    "slug": "big-lamplighter",
    "name": "Lamplighter RV Resort",
    "category": "inns",
@@ -1706,7 +1706,7 @@
    ]
   },
   {
-   "code": "G059",
+   "code": "G00059",
    "slug": "big-walmart",
    "name": "Walmart Supercenter",
    "category": "larders",
@@ -1755,7 +1755,7 @@
    ]
   },
   {
-   "code": "G060",
+   "code": "G00060",
    "slug": "big-safeway",
    "name": "Safeway",
    "category": "larders",
@@ -1813,7 +1813,7 @@
    ]
   },
   {
-   "code": "G061",
+   "code": "G00061",
    "slug": "big-costco",
    "name": "Costco",
    "category": "larders",
@@ -1835,7 +1835,7 @@
    ]
   },
   {
-   "code": "G062",
+   "code": "G00062",
    "slug": "big-target",
    "name": "Target",
    "category": "larders",
@@ -1857,7 +1857,7 @@
    ]
   },
   {
-   "code": "G063",
+   "code": "G00063",
    "slug": "big-ross",
    "name": "Ross Dress for Less",
    "category": "larders",
@@ -1888,7 +1888,7 @@
    ]
   },
   {
-   "code": "G064",
+   "code": "G00064",
    "slug": "big-big5",
    "name": "Big 5 Sporting Goods",
    "category": "larders",
@@ -1910,7 +1910,7 @@
    ]
   },
   {
-   "code": "G065",
+   "code": "G00065",
    "slug": "big-staples",
    "name": "Staples",
    "category": "larders",
@@ -1932,7 +1932,7 @@
    ]
   },
   {
-   "code": "G066",
+   "code": "G00066",
    "slug": "big-officedepot",
    "name": "Office Depot",
    "category": "larders",
@@ -1954,7 +1954,7 @@
    ]
   },
   {
-   "code": "G067",
+   "code": "G00067",
    "slug": "big-bestbuy",
    "name": "Best Buy",
    "category": "larders",
@@ -1976,7 +1976,7 @@
    ]
   },
   {
-   "code": "G068",
+   "code": "G00068",
    "slug": "that-brewery-and-pub",
    "name": "THAT Brewery & Pub",
    "category": "meadhalls",
@@ -2027,7 +2027,7 @@
    "lng": -111.449775
   },
   {
-   "code": "G069",
+   "code": "G00069",
    "slug": "verde-brewing-company",
    "name": "Verde Brewing Company",
    "category": "meadhalls",
@@ -2056,7 +2056,7 @@
    "lng": -111.8547669
   },
   {
-   "code": "G070",
+   "code": "G00070",
    "slug": "buffalo-bar-grill",
    "name": "Buffalo Bar & Grill",
    "category": "meadhalls",
@@ -2084,7 +2084,7 @@
    "lng": -111.3227833
   },
   {
-   "code": "G071",
+   "code": "G00071",
    "slug": "oak-creek-brewing-company",
    "name": "Oak Creek Brewing Company",
    "category": "meadhalls",
@@ -2114,7 +2114,7 @@
    "lng": -111.7961332
   },
   {
-   "code": "G072",
+   "code": "G00072",
    "slug": "superstition-meadery",
    "name": "Superstition Meadery",
    "category": "meadhalls",
@@ -2145,7 +2145,7 @@
    "lng": -112.2989246
   },
   {
-   "code": "G073",
+   "code": "G00073",
    "slug": "backwoods-bar-grill",
    "name": "Backwoods Bar & Grill",
    "category": "meadhalls",
@@ -2175,7 +2175,7 @@
    "lng": -111.3202109
   },
   {
-   "code": "G074",
+   "code": "G00074",
    "slug": "lazyg-brewhouse",
    "name": "LazyG Brewhouse",
    "category": "meadhalls",
@@ -2205,7 +2205,7 @@
    "lng": -112.4713165
   },
   {
-   "code": "G075",
+   "code": "G00075",
    "slug": "alcantara-vineyards-and-winery",
    "name": "Alcantara Vineyards and Winery",
    "category": "meadhalls",
@@ -2237,7 +2237,7 @@
    "lng": -111.7839111
   },
   {
-   "code": "G076",
+   "code": "G00076",
    "slug": "sedona-beer-company",
    "name": "Sedona Beer Company",
    "category": "meadhalls",
@@ -2269,7 +2269,7 @@
    "why": "Because every mead hall worth its salt brews its own — and this one pours small-batch ales under the red rocks, an hour’s ride from the Hearth and worth every mile."
   },
   {
-   "code": "G077",
+   "code": "G00077",
    "slug": "rim-country-recreation-rentals",
    "name": "Rim Country Recreation Rentals",
    "category": "outfitters",
@@ -2316,7 +2316,7 @@
    "lng": -111.351284
   },
   {
-   "code": "G078",
+   "code": "G00078",
    "slug": "chasin-a-dream-outfitters",
    "name": "Chasin A Dream Outfitters",
    "category": "outfitters",
@@ -2345,7 +2345,7 @@
    "lng": -111.260878
   },
   {
-   "code": "G079",
+   "code": "G00079",
    "slug": "the-hike-house",
    "name": "The Hike House",
    "category": "outfitters",
@@ -2378,7 +2378,7 @@
    "lng": -111.7614612
   },
   {
-   "code": "G080",
+   "code": "G00080",
    "slug": "the-hike-shack",
    "name": "The Hike Shack",
    "category": "outfitters",
@@ -2411,7 +2411,7 @@
    "lng": -112.470472
   },
   {
-   "code": "G081",
+   "code": "G00081",
    "slug": "sedona-bike-bean",
    "name": "Sedona Bike & Bean",
    "category": "outfitters",
@@ -2444,7 +2444,7 @@
    "lng": -111.8185832
   },
   {
-   "code": "G082",
+   "code": "G00082",
    "slug": "canyon-outfitters",
    "name": "Canyon Outfitters",
    "category": "outfitters",
@@ -2473,7 +2473,7 @@
    "lng": -111.8066949
   },
   {
-   "code": "G083",
+   "code": "G00083",
    "slug": "explore-the-attic",
    "name": "Explore the Attic",
    "category": "relics",
@@ -2523,7 +2523,7 @@
    "lng": -111.311252
   },
   {
-   "code": "G084",
+   "code": "G00084",
    "slug": "ruby-road-vintage-mall",
    "name": "Ruby Road Vintage Mall",
    "category": "relics",
@@ -2576,7 +2576,7 @@
    "lng": -111.839769
   },
   {
-   "code": "G085",
+   "code": "G00085",
    "slug": "sweet-pea-trading",
    "name": "Sweet Pea Trading",
    "category": "relics",
@@ -2625,7 +2625,7 @@
    "lng": -111.861997
   },
   {
-   "code": "G086",
+   "code": "G00086",
    "slug": "western-village",
    "name": "Western Village",
    "category": "relics",
@@ -2673,7 +2673,7 @@
    "lng": -111.3198989
   },
   {
-   "code": "G087",
+   "code": "G00087",
    "slug": "carpenters-wife-antiques",
    "name": "Carpenter's Wife Antiques",
    "category": "relics",
@@ -2722,7 +2722,7 @@
    "lng": -111.324557
   },
   {
-   "code": "G088",
+   "code": "G00088",
    "slug": "pioneer-village-trading-post",
    "name": "Pioneer Village Trading Post",
    "category": "relics",
@@ -2771,7 +2771,7 @@
    "lng": -111.32192
   },
   {
-   "code": "G089",
+   "code": "G00089",
    "slug": "trinkets-and-treasures",
    "name": "Trinkets & Treasures",
    "category": "relics",
@@ -2820,7 +2820,7 @@
    "lng": -111.4552441
   },
   {
-   "code": "G090",
+   "code": "G00090",
    "slug": "debbies-unique-boutique",
    "name": "Debbie's Unique Boutique",
    "category": "relics",
@@ -2865,7 +2865,7 @@
    "lng": -111.319005
   },
   {
-   "code": "G091",
+   "code": "G00091",
    "slug": "payson-candle-factory",
    "name": "Payson Candle Factory",
    "category": "relics",
@@ -2914,7 +2914,7 @@
    "lng": -111.3196574
   },
   {
-   "code": "G092",
+   "code": "G00092",
    "slug": "prescott-antiques",
    "name": "Prescott Antiques",
    "category": "relics",
@@ -2964,7 +2964,7 @@
    "lng": -112.4699754
   },
   {
-   "code": "G093",
+   "code": "G00093",
    "slug": "red-rose-thriftique",
    "name": "Red Rose Thriftique",
    "category": "relics",
@@ -3017,7 +3017,7 @@
    "lng": -111.7626996
   },
   {
-   "code": "G094",
+   "code": "G00094",
    "slug": "carpenters-wife-antiques",
    "name": "Carpenter’s Wife Antiques",
    "category": "relics",
@@ -3046,7 +3046,7 @@
    "lng": -111.324557
   },
   {
-   "code": "G095",
+   "code": "G00095",
    "slug": "big-traders-corner-camp-verde",
    "name": "Traders Corner",
    "category": "relics",
@@ -3068,7 +3068,7 @@
    ]
   },
   {
-   "code": "G096",
+   "code": "G00096",
    "slug": "big-twice-nice-thriftique-camp-verde",
    "name": "Twice Nice Thriftique",
    "category": "relics",
@@ -3091,7 +3091,7 @@
    ]
   },
   {
-   "code": "G097",
+   "code": "G00097",
    "slug": "big-verde-valley-resale-camp-verde",
    "name": "Verde Valley Resale",
    "category": "relics",
@@ -3114,7 +3114,7 @@
    ]
   },
   {
-   "code": "G098",
+   "code": "G00098",
    "slug": "big-everything-must-goat-camp-verde",
    "name": "Everything Must Goat",
    "category": "relics",
@@ -3137,7 +3137,7 @@
    ]
   },
   {
-   "code": "G099",
+   "code": "G00099",
    "slug": "big-your-lost-treasures-camp-verde",
    "name": "Your Lost Treasures",
    "category": "relics",
@@ -3159,7 +3159,7 @@
    ]
   },
   {
-   "code": "G100",
+   "code": "G00100",
    "slug": "big-timeless-treasures-camp-verde",
    "name": "Timeless Treasures",
    "category": "relics",
@@ -3181,7 +3181,7 @@
    ]
   },
   {
-   "code": "G101",
+   "code": "G00101",
    "slug": "big-the-gilded-key-camp-verde",
    "name": "The Gilded Key",
    "category": "relics",
@@ -3204,7 +3204,7 @@
    ]
   },
   {
-   "code": "G102",
+   "code": "G00102",
    "slug": "big-the-copper-sparrow-by-granny-chic-camp-verde",
    "name": "The Copper Sparrow by Granny Chic",
    "category": "relics",
@@ -3227,7 +3227,7 @@
    ]
   },
   {
-   "code": "G103",
+   "code": "G00103",
    "slug": "big-the-refindery-camp-verde",
    "name": "The Refindery",
    "category": "relics",
@@ -3249,7 +3249,7 @@
    ]
   },
   {
-   "code": "G104",
+   "code": "G00104",
    "slug": "big-finnie-flat-flea-market-camp-verde",
    "name": "Finnie Flat Flea Market",
    "category": "relics",
@@ -3271,7 +3271,7 @@
    ]
   },
   {
-   "code": "G105",
+   "code": "G00105",
    "slug": "big-goodwill-payson",
    "name": "Goodwill Retail Store and Donation Center",
    "category": "relics",
@@ -3294,7 +3294,7 @@
    ]
   },
   {
-   "code": "G106",
+   "code": "G00106",
    "slug": "big-time-out-thrift-payson",
    "name": "Time Out Inc. Thrift Shop",
    "category": "relics",
@@ -3317,7 +3317,7 @@
    ]
   },
   {
-   "code": "G107",
+   "code": "G00107",
    "slug": "big-humane-society-resale-payson",
    "name": "Humane Society Resale Store & Vintage Boutique",
    "category": "relics",
@@ -3340,7 +3340,7 @@
    ]
   },
   {
-   "code": "G108",
+   "code": "G00108",
    "slug": "big-new-beginnings-thrift-payson",
    "name": "New Beginnings Thrift Store — The Nook",
    "category": "relics",
@@ -3363,7 +3363,7 @@
    ]
   },
   {
-   "code": "G109",
+   "code": "G00109",
    "slug": "big-u-turn-for-christ-thrift-payson",
    "name": "U-Turn for Christ Thrift Store",
    "category": "relics",
@@ -3386,7 +3386,7 @@
    ]
   },
   {
-   "code": "G110",
+   "code": "G00110",
    "slug": "big-st-vincent-de-paul-payson",
    "name": "St. Vincent de Paul Shopping Mall",
    "category": "relics",
@@ -3409,7 +3409,7 @@
    ]
   },
   {
-   "code": "G111",
+   "code": "G00111",
    "slug": "big-consign-your-design-payson",
    "name": "Consign Your Design",
    "category": "relics",
@@ -3432,7 +3432,7 @@
    ]
   },
   {
-   "code": "G112",
+   "code": "G00112",
    "slug": "big-serendipity-payson",
    "name": "Serendipity — A Unique Boutique",
    "category": "relics",
@@ -3455,7 +3455,7 @@
    ]
   },
   {
-   "code": "G113",
+   "code": "G00113",
    "slug": "big-rim-gifts-payson",
    "name": "Rim Gifts",
    "category": "relics",
@@ -3478,7 +3478,7 @@
    ]
   },
   {
-   "code": "G114",
+   "code": "G00114",
    "slug": "big-lamp-light-district-payson",
    "name": "Lamp Light District",
    "category": "relics",
@@ -3500,7 +3500,7 @@
    ]
   },
   {
-   "code": "G115",
+   "code": "G00115",
    "slug": "big-big-bear-antiques-payson",
    "name": "Big Bear Antiques",
    "category": "relics",
@@ -3523,7 +3523,7 @@
    ]
   },
   {
-   "code": "G116",
+   "code": "G00116",
    "slug": "big-art-and-antique-corral-payson",
    "name": "Art & Antique Corral",
    "category": "relics",
@@ -3545,7 +3545,7 @@
    ]
   },
   {
-   "code": "G117",
+   "code": "G00117",
    "slug": "big-barn-door-books-payson",
    "name": "Barn Door Books",
    "category": "relics",
@@ -3567,7 +3567,7 @@
    ]
   },
   {
-   "code": "G118",
+   "code": "G00118",
    "slug": "big-noleys-payson",
    "name": "Noley's — Books, Art & Whatnot",
    "category": "relics",
@@ -3590,7 +3590,7 @@
    ]
   },
   {
-   "code": "G119",
+   "code": "G00119",
    "slug": "big-library-friends-bookstore-payson",
    "name": "Library Friends of Payson Bookstore",
    "category": "relics",
@@ -3613,7 +3613,7 @@
    ]
   },
   {
-   "code": "G120",
+   "code": "G00120",
    "slug": "big-old-town-pawn-payson",
    "name": "Old Town Pawn",
    "category": "relics",
@@ -3635,7 +3635,7 @@
    ]
   },
   {
-   "code": "G121",
+   "code": "G00121",
    "slug": "big-rim-country-charm-pine",
    "name": "Rim Country Charm",
    "category": "relics",
@@ -3658,7 +3658,7 @@
    ]
   },
   {
-   "code": "G122",
+   "code": "G00122",
    "slug": "big-tymeless-antiques-treasures-pine",
    "name": "Tymeless Antiques & Treasures",
    "category": "relics",
@@ -3681,7 +3681,7 @@
    ]
   },
   {
-   "code": "G123",
+   "code": "G00123",
    "slug": "big-tymeless-antiques-treasures-too-pine",
    "name": "Tymeless Antiques & Treasures Too",
    "category": "relics",
@@ -3704,7 +3704,7 @@
    ]
   },
   {
-   "code": "G124",
+   "code": "G00124",
    "slug": "big-moose-mountain-gifts-antiques-pine",
    "name": "Moose Mountain Gifts & Antiques",
    "category": "relics",
@@ -3727,7 +3727,7 @@
    ]
   },
   {
-   "code": "G125",
+   "code": "G00125",
    "slug": "big-auntie-gails-collectibles-pine",
    "name": "Auntie Gail's Collectibles",
    "category": "relics",
@@ -3749,7 +3749,7 @@
    ]
   },
   {
-   "code": "G126",
+   "code": "G00126",
    "slug": "big-the-vintage-cottage-travel-services-pine",
    "name": "The Vintage Cottage & Travel Services",
    "category": "relics",
@@ -3772,7 +3772,7 @@
    ]
   },
   {
-   "code": "G127",
+   "code": "G00127",
    "slug": "big-gw-vintage-collectibles-pine",
    "name": "GW Vintage & Collectibles",
    "category": "relics",
@@ -3794,7 +3794,7 @@
    ]
   },
   {
-   "code": "G128",
+   "code": "G00128",
    "slug": "big-fancy-finds-pine",
    "name": "Fancy Finds",
    "category": "relics",
@@ -3816,7 +3816,7 @@
    ]
   },
   {
-   "code": "G129",
+   "code": "G00129",
    "slug": "big-pine-strawberry-thrift-shop-pine",
    "name": "Pine Strawberry Thrift Shop",
    "category": "relics",
@@ -3839,7 +3839,7 @@
    ]
   },
   {
-   "code": "G130",
+   "code": "G00130",
    "slug": "big-gingerbread-house-pine",
    "name": "Gingerbread House",
    "category": "relics",
@@ -3861,7 +3861,7 @@
    ]
   },
   {
-   "code": "G131",
+   "code": "G00131",
    "slug": "big-renewed-threads-llc-pine",
    "name": "Renewed Threads, LLC",
    "category": "relics",
@@ -3884,7 +3884,7 @@
    ]
   },
   {
-   "code": "G132",
+   "code": "G00132",
    "slug": "big-cortez-street-emporium-prescott",
    "name": "Cortez Street Emporium",
    "category": "relics",
@@ -3907,7 +3907,7 @@
    ]
   },
   {
-   "code": "G133",
+   "code": "G00133",
    "slug": "big-antiquities-storehouse-prescott",
    "name": "Antiquities Storehouse",
    "category": "relics",
@@ -3930,7 +3930,7 @@
    ]
   },
   {
-   "code": "G134",
+   "code": "G00134",
    "slug": "big-the-marketplace-prescott",
    "name": "The Marketplace",
    "category": "relics",
@@ -3952,7 +3952,7 @@
    ]
   },
   {
-   "code": "G135",
+   "code": "G00135",
    "slug": "big-scarletts-curated-collection-prescott",
    "name": "Scarlett's Curated Collection",
    "category": "relics",
@@ -3975,7 +3975,7 @@
    ]
   },
   {
-   "code": "G136",
+   "code": "G00136",
    "slug": "big-prescott-downtown-antiques-prescott",
    "name": "Prescott Downtown Antiques",
    "category": "relics",
@@ -3998,7 +3998,7 @@
    ]
   },
   {
-   "code": "G137",
+   "code": "G00137",
    "slug": "big-mid-century-madness-prescott",
    "name": "Mid-Century Madness",
    "category": "relics",
@@ -4020,7 +4020,7 @@
    ]
   },
   {
-   "code": "G138",
+   "code": "G00138",
    "slug": "big-lost-in-sports-antiques-off-square-prescott",
    "name": "Lost In Sports Antiques Off Square",
    "category": "relics",
@@ -4042,7 +4042,7 @@
    ]
   },
   {
-   "code": "G139",
+   "code": "G00139",
    "slug": "big-oggs-hogan-prescott",
    "name": "Ogg's Hogan",
    "category": "relics",
@@ -4065,7 +4065,7 @@
    ]
   },
   {
-   "code": "G140",
+   "code": "G00140",
    "slug": "big-patina-prescott",
    "name": "PATiNA",
    "category": "relics",
@@ -4087,7 +4087,7 @@
    ]
   },
   {
-   "code": "G141",
+   "code": "G00141",
    "slug": "big-pastime-pleasures-prescott",
    "name": "Pastime Pleasures",
    "category": "relics",
@@ -4109,7 +4109,7 @@
    ]
   },
   {
-   "code": "G142",
+   "code": "G00142",
    "slug": "big-the-house-of-plenty-prescott",
    "name": "The House of Plenty",
    "category": "relics",
@@ -4131,7 +4131,7 @@
    ]
   },
   {
-   "code": "G143",
+   "code": "G00143",
    "slug": "big-granite-creek-antiques-and-bayberrys-antique-dolls-prescott",
    "name": "Granite Creek Antiques & Bayberry's Antique Dolls",
    "category": "relics",
@@ -4154,7 +4154,7 @@
    ]
   },
   {
-   "code": "G144",
+   "code": "G00144",
    "slug": "big-fallons-down-home-vintage-prescott",
    "name": "Fallon's Down Home Vintage",
    "category": "relics",
@@ -4177,7 +4177,7 @@
    ]
   },
   {
-   "code": "G145",
+   "code": "G00145",
    "slug": "big-cowgirl-country-antiques-prescott",
    "name": "Cowgirl Country Antiques",
    "category": "relics",
@@ -4199,7 +4199,7 @@
    ]
   },
   {
-   "code": "G146",
+   "code": "G00146",
    "slug": "big-prescott-consignment-galleries-prescott",
    "name": "Prescott Consignment Galleries",
    "category": "relics",
@@ -4221,7 +4221,7 @@
    ]
   },
   {
-   "code": "G147",
+   "code": "G00147",
    "slug": "big-cowboy-country-antiques-prescott",
    "name": "Cowboy Country Antiques",
    "category": "relics",
@@ -4243,7 +4243,7 @@
    ]
   },
   {
-   "code": "G148",
+   "code": "G00148",
    "slug": "big-second-hand-man-prescott",
    "name": "Second-Hand-Man",
    "category": "relics",
@@ -4265,7 +4265,7 @@
    ]
   },
   {
-   "code": "G149",
+   "code": "G00149",
    "slug": "big-continental-collectibles-prescott",
    "name": "Continental Collectibles Inc.",
    "category": "relics",
@@ -4288,7 +4288,7 @@
    ]
   },
   {
-   "code": "G150",
+   "code": "G00150",
    "slug": "big-whiskey-n-wildflowers-prescott",
    "name": "Whiskey 'n' Wildflowers",
    "category": "relics",
@@ -4311,7 +4311,7 @@
    ]
   },
   {
-   "code": "G151",
+   "code": "G00151",
    "slug": "big-three-sisters-consignment-prescott",
    "name": "Three Sisters Consignment",
    "category": "relics",
@@ -4334,7 +4334,7 @@
    ]
   },
   {
-   "code": "G152",
+   "code": "G00152",
    "slug": "big-goodwill-iron-springs-prescott",
    "name": "Goodwill of Central and Northern Arizona — Iron Springs",
    "category": "relics",
@@ -4357,7 +4357,7 @@
    ]
   },
   {
-   "code": "G153",
+   "code": "G00153",
    "slug": "big-goodwill-willow-lake-prescott",
    "name": "Goodwill of Central and Northern Arizona — Willow Lake",
    "category": "relics",
@@ -4380,7 +4380,7 @@
    ]
   },
   {
-   "code": "G154",
+   "code": "G00154",
    "slug": "big-the-salvation-army-family-store-and-donation-center-prescott",
    "name": "The Salvation Army Family Store & Donation Center",
    "category": "relics",
@@ -4403,7 +4403,7 @@
    ]
   },
   {
-   "code": "G155",
+   "code": "G00155",
    "slug": "big-prescott-area-habitat-for-humanity-restore-prescott",
    "name": "Prescott Area Habitat for Humanity ReStore",
    "category": "relics",
@@ -4426,7 +4426,7 @@
    ]
   },
   {
-   "code": "G156",
+   "code": "G00156",
    "slug": "big-st-vincent-de-paul-society-thrift-store-prescott",
    "name": "St. Vincent de Paul Society Thrift Store",
    "category": "relics",
@@ -4449,7 +4449,7 @@
    ]
   },
   {
-   "code": "G157",
+   "code": "G00157",
    "slug": "big-yavapai-humane-society-thrift-store-prescott",
    "name": "Yavapai Humane Society Thrift Store",
    "category": "relics",
@@ -4472,7 +4472,7 @@
    ]
   },
   {
-   "code": "G158",
+   "code": "G00158",
    "slug": "big-noah-thrift-store-prescott",
    "name": "N.O.A.H. Thrift Store",
    "category": "relics",
@@ -4494,7 +4494,7 @@
    ]
   },
   {
-   "code": "G159",
+   "code": "G00159",
    "slug": "big-dav-5th-street-prescott",
    "name": "DAV Chapter 16 — 5th Street Thrift Store",
    "category": "relics",
@@ -4517,7 +4517,7 @@
    ]
   },
   {
-   "code": "G160",
+   "code": "G00160",
    "slug": "big-dav-downtown-prescott",
    "name": "DAV Chapter 16 — Downtown/Uptown Thrift Store",
    "category": "relics",
@@ -4540,7 +4540,7 @@
    ]
   },
   {
-   "code": "G161",
+   "code": "G00161",
    "slug": "big-ccj-second-glance-thrift-shoppe-prescott",
    "name": "CCJ Second Glance Thrift Shoppe",
    "category": "relics",
@@ -4563,7 +4563,7 @@
    ]
   },
   {
-   "code": "G162",
+   "code": "G00162",
    "slug": "big-united-animal-friends-furr-tastic-finds-rescue-resale-prescott",
    "name": "United Animal Friends — Furr-tastic Finds Rescue Resale",
    "category": "relics",
@@ -4586,7 +4586,7 @@
    ]
   },
   {
-   "code": "G163",
+   "code": "G00163",
    "slug": "big-cody-can-secondhand-prescott",
    "name": "Cody Can Secondhand",
    "category": "relics",
@@ -4609,7 +4609,7 @@
    ]
   },
   {
-   "code": "G164",
+   "code": "G00164",
    "slug": "big-all-about-2nd-hand-prescott",
    "name": "All About 2nd Hand",
    "category": "relics",
@@ -4631,7 +4631,7 @@
    ]
   },
   {
-   "code": "G165",
+   "code": "G00165",
    "slug": "big-coppertop-vintage-co-prescott",
    "name": "Coppertop Vintage Co.",
    "category": "relics",
@@ -4654,7 +4654,7 @@
    ]
   },
   {
-   "code": "G166",
+   "code": "G00166",
    "slug": "big-identifreed-garment-of-praise-prescott",
    "name": "IdentiFreed Garment of Praise",
    "category": "relics",
@@ -4677,7 +4677,7 @@
    ]
   },
   {
-   "code": "G167",
+   "code": "G00167",
    "slug": "big-paws-west-sedona",
    "name": "Paws West Thrift Store",
    "category": "relics",
@@ -4700,7 +4700,7 @@
    ]
   },
   {
-   "code": "G168",
+   "code": "G00168",
    "slug": "big-paw-prints-sedona",
    "name": "Paw Prints Thrift Store",
    "category": "relics",
@@ -4723,7 +4723,7 @@
    ]
   },
   {
-   "code": "G169",
+   "code": "G00169",
    "slug": "big-twice-nice-sedona",
    "name": "Twice Nice Thriftique – Sedona",
    "category": "relics",
@@ -4746,7 +4746,7 @@
    ]
   },
   {
-   "code": "G170",
+   "code": "G00170",
    "slug": "big-sedona-goodwill-retail-store-and-donations-center-sedona",
    "name": "Sedona Goodwill Retail Store and Donations Center",
    "category": "relics",
@@ -4769,7 +4769,7 @@
    ]
   },
   {
-   "code": "G171",
+   "code": "G00171",
    "slug": "big-the-closet-concierge-sedona",
    "name": "The Closet Concierge",
    "category": "relics",
@@ -4792,7 +4792,7 @@
    ]
   },
   {
-   "code": "G172",
+   "code": "G00172",
    "slug": "big-blackbird-vintage-sedona",
    "name": "Blackbird Vintage",
    "category": "relics",
@@ -4815,7 +4815,7 @@
    ]
   },
   {
-   "code": "G173",
+   "code": "G00173",
    "slug": "big-a-traveling-curation-sedona",
    "name": "A Traveling Curation",
    "category": "relics",
@@ -4837,7 +4837,7 @@
    ]
   },
   {
-   "code": "G174",
+   "code": "G00174",
    "slug": "big-sedona-estate-jewelry-store-consignment-center-sedona",
    "name": "Sedona Estate Jewelry Store & Consignment Center",
    "category": "relics",
@@ -4860,7 +4860,7 @@
    ]
   },
   {
-   "code": "G175",
+   "code": "G00175",
    "slug": "big-cielo-connection-sedona",
    "name": "Cielo Connection",
    "category": "relics",
@@ -4883,7 +4883,7 @@
    ]
   },
   {
-   "code": "G176",
+   "code": "G00176",
    "slug": "big-alt-books-and-records-sedona",
    "name": "ALT Books and Records",
    "category": "relics",
@@ -4906,7 +4906,7 @@
    ]
   },
   {
-   "code": "G177",
+   "code": "G00177",
    "slug": "big-hippiebird-life-sedona",
    "name": "HippieBird Life",
    "category": "relics",
@@ -4929,7 +4929,7 @@
    ]
   },
   {
-   "code": "G178",
+   "code": "G00178",
    "slug": "big-goodwill-show-low",
    "name": "Goodwill Retail Store and Donation Center — Show Low",
    "category": "relics",
@@ -4952,7 +4952,7 @@
    ]
   },
   {
-   "code": "G179",
+   "code": "G00179",
    "slug": "big-white-mountain-safe-house-thrift-show-low",
    "name": "White Mountain SAFE House Thrift",
    "category": "relics",
@@ -4974,7 +4974,7 @@
    ]
   },
   {
-   "code": "G180",
+   "code": "G00180",
    "slug": "big-the-sweet-potato-show-low",
    "name": "The Sweet Potato",
    "category": "relics",
@@ -4996,7 +4996,7 @@
    ]
   },
   {
-   "code": "G181",
+   "code": "G00181",
    "slug": "big-hopeful-treasures-resale-boutique-show-low",
    "name": "Hopeful Treasures Resale Boutique",
    "category": "relics",
@@ -5019,7 +5019,7 @@
    ]
   },
   {
-   "code": "G182",
+   "code": "G00182",
    "slug": "big-cooley-street-collectibles-show-low",
    "name": "Cooley Street Collectibles",
    "category": "relics",
@@ -5042,7 +5042,7 @@
    ]
   },
   {
-   "code": "G183",
+   "code": "G00183",
    "slug": "big-bin-time-show-low",
    "name": "Bin Time",
    "category": "relics",
@@ -5064,7 +5064,7 @@
    ]
   },
   {
-   "code": "G184",
+   "code": "G00184",
    "slug": "big-white-mountain-books-show-low",
    "name": "White Mountain Books",
    "category": "relics",
@@ -5087,7 +5087,7 @@
    ]
   },
   {
-   "code": "G185",
+   "code": "G00185",
    "slug": "big-goodwill-pinetop",
    "name": "Goodwill of Central & Northern Arizona — White Mountain (Pinetop)",
    "category": "relics",
@@ -5110,7 +5110,7 @@
    ]
   },
   {
-   "code": "G186",
+   "code": "G00186",
    "slug": "big-st-vincent-de-paul-thrift-store-pinetop",
    "name": "St. Vincent de Paul Thrift Store",
    "category": "relics",
@@ -5133,7 +5133,7 @@
    ]
   },
   {
-   "code": "G187",
+   "code": "G00187",
    "slug": "big-pinetop-warehouse-pinetop",
    "name": "Pinetop Warehouse",
    "category": "relics",
@@ -5156,7 +5156,7 @@
    ]
   },
   {
-   "code": "G188",
+   "code": "G00188",
    "slug": "big-doghouse-thrift-lakeside",
    "name": "The DOGhouse Thrift Shop",
    "category": "relics",
@@ -5179,7 +5179,7 @@
    ]
   },
   {
-   "code": "G189",
+   "code": "G00189",
    "slug": "big-purple-door-thrift-store-lakeside",
    "name": "Purple Door Thrift Store",
    "category": "relics",
@@ -5202,7 +5202,7 @@
    ]
   },
   {
-   "code": "G190",
+   "code": "G00190",
    "slug": "big-veterans-village-thrift-store-lakeside",
    "name": "Veterans Village Thrift Store",
    "category": "relics",
@@ -5225,7 +5225,7 @@
    ]
   },
   {
-   "code": "G191",
+   "code": "G00191",
    "slug": "big-suzys-consignment-shop-lakeside",
    "name": "Suzy's Consignment Shop",
    "category": "relics",
@@ -5248,7 +5248,7 @@
    ]
   },
   {
-   "code": "G192",
+   "code": "G00192",
    "slug": "big-red-door-consignment-store-lakeside",
    "name": "Red Door Consignment Store (Red Door Home Decor)",
    "category": "relics",
@@ -5270,7 +5270,7 @@
    ]
   },
   {
-   "code": "G193",
+   "code": "G00193",
    "slug": "big-bear-wallow-antiques-and-things-lakeside",
    "name": "Bear Wallow Antiques & Things",
    "category": "relics",
@@ -5292,7 +5292,7 @@
    ]
   },
   {
-   "code": "G194",
+   "code": "G00194",
    "slug": "big-little-log-cabin-antiques-lakeside",
    "name": "Little Log Cabin Antiques",
    "category": "relics",
@@ -5314,7 +5314,7 @@
    ]
   },
   {
-   "code": "G195",
+   "code": "G00195",
    "slug": "big-old-time-e-antiques-lakeside",
    "name": "Old Time \"E\" Antiques",
    "category": "relics",
@@ -5337,7 +5337,7 @@
    ]
   },
   {
-   "code": "G196",
+   "code": "G00196",
    "slug": "big-its-a-secret-antiques-lakeside",
    "name": "It's A Secret Antiques",
    "category": "relics",
@@ -5359,7 +5359,7 @@
    ]
   },
   {
-   "code": "G197",
+   "code": "G00197",
    "slug": "big-vintage-sisters-antiques-lakeside",
    "name": "Vintage Sisters Antiques",
    "category": "relics",
@@ -5381,7 +5381,7 @@
    ]
   },
   {
-   "code": "G198",
+   "code": "G00198",
    "slug": "big-woodland-treasure-chest-consignment-antique-warehouse-lakeside",
    "name": "Woodland Treasure Chest Consignment & Antique Warehouse",
    "category": "relics",
@@ -5404,7 +5404,7 @@
    ]
   },
   {
-   "code": "G199",
+   "code": "G00199",
    "slug": "pauls-ace-hardware",
    "name": "Paul's Ace Hardware & Hearth Shoppe",
    "category": "smiths",
@@ -5462,7 +5462,7 @@
    "lng": -111.322097
   },
   {
-   "code": "G200",
+   "code": "G00200",
    "slug": "pine-hardware",
    "name": "Pine Hardware",
    "category": "smiths",
@@ -5491,7 +5491,7 @@
    "lng": -111.4531576
   },
   {
-   "code": "G201",
+   "code": "G00201",
    "slug": "the-copper-needle",
    "name": "The Copper Needle",
    "category": "smiths",
@@ -5524,7 +5524,7 @@
    "lng": -111.32805689
   },
   {
-   "code": "G202",
+   "code": "G00202",
    "slug": "ace-hardware",
    "name": "Ace Hardware",
    "category": "smiths",
@@ -5557,7 +5557,7 @@
    "lng": -111.8545732
   },
   {
-   "code": "G203",
+   "code": "G00203",
    "slug": "big-homedepot",
    "name": "The Home Depot",
    "category": "smiths",
@@ -5598,7 +5598,7 @@
    ]
   },
   {
-   "code": "G204",
+   "code": "G00204",
    "slug": "big-lowes",
    "name": "Lowe's",
    "category": "smiths",
@@ -5629,7 +5629,7 @@
    ]
   },
   {
-   "code": "G205",
+   "code": "G00205",
    "slug": "big-tractorsupply",
    "name": "Tractor Supply Co.",
    "category": "smiths",
@@ -5660,7 +5660,7 @@
    ]
   },
   {
-   "code": "G206",
+   "code": "G00206",
    "slug": "bosa-donuts",
    "name": "BoSa Donuts",
    "category": "sweetrolls",
@@ -5716,7 +5716,7 @@
    "lng": -111.3227222
   },
   {
-   "code": "G207",
+   "code": "G00207",
    "slug": "kendras-country-bakery",
    "name": "Kendra's Country Bakery",
    "category": "sweetrolls",
@@ -5745,7 +5745,7 @@
    "lng": -111.136697
   },
   {
-   "code": "G208",
+   "code": "G00208",
    "slug": "udderly-divine",
    "name": "Udderly Divine",
    "category": "sweetrolls",
@@ -5775,7 +5775,7 @@
    "lng": -111.8392572
   },
   {
-   "code": "G209",
+   "code": "G00209",
    "slug": "wingfield-bread-company",
    "name": "Wingfield Bread Company",
    "category": "sweetrolls",
@@ -5807,7 +5807,7 @@
    "lng": -111.85339834
   },
   {
-   "code": "G210",
+   "code": "G00210",
    "slug": "laylas-bakery-cafe",
    "name": "Layla’s Bakery-Cafe",
    "category": "sweetrolls",
@@ -5840,7 +5840,7 @@
    "lng": -111.8163153
   },
   {
-   "code": "G211",
+   "code": "G00211",
    "slug": "bigfoot-blends-treasures",
    "name": "Bigfoot Blends & Treasures",
    "category": "sweetrolls",
@@ -5871,7 +5871,7 @@
    "lng": -111.323109
   },
   {
-   "code": "G212",
+   "code": "G00212",
    "slug": "piebar-az",
    "name": "PIEbar AZ",
    "category": "sweetrolls",
@@ -5904,7 +5904,7 @@
    "lng": -111.492713
   },
   {
-   "code": "G213",
+   "code": "G00213",
    "slug": "gramas-bakery",
    "name": "Grama’s Bakery",
    "category": "sweetrolls",
@@ -5937,7 +5937,7 @@
    "lng": -112.4706895
   },
   {
-   "code": "G214",
+   "code": "G00214",
    "slug": "verde-lea-market-deli-grill",
    "name": "Verde Lea Market Deli & Grill",
    "category": "sweetrolls",
@@ -5970,7 +5970,7 @@
    "lng": -112.011095
   },
   {
-   "code": "G215",
+   "code": "G00215",
    "slug": "randall-house-provisions",
    "name": "Randall House Provisions",
    "category": "sweetrolls",
@@ -6002,7 +6002,7 @@
    "lng": -111.4546065
   },
   {
-   "code": "G216",
+   "code": "G00216",
    "slug": "pink-tree-bakery",
    "name": "Pink Tree Bakery",
    "category": "sweetrolls",
@@ -6032,7 +6032,7 @@
    "lng": -111.327455
   },
   {
-   "code": "G217",
+   "code": "G00217",
    "slug": "sweet-country-charm-fudge-gifts",
    "name": "Sweet Country Charm Fudge & Gifts",
    "category": "sweetrolls",
@@ -6065,7 +6065,7 @@
    "lng": -111.3232402
   },
   {
-   "code": "G218",
+   "code": "G00218",
    "slug": "big-scrvstorage",
    "name": "SC RV & Mini Storage",
    "category": "town",
@@ -6087,7 +6087,7 @@
    ]
   },
   {
-   "code": "G219",
+   "code": "G00219",
    "slug": "big-starvalleyvet",
    "name": "Star Valley Veterinary Clinic",
    "category": "town",
@@ -6109,7 +6109,7 @@
    ]
   },
   {
-   "code": "G220",
+   "code": "G00220",
    "slug": "big-laceysgrooming",
    "name": "Lacey's Dog Gone Grooming Salon",
    "category": "town",
@@ -6131,7 +6131,7 @@
    ]
   },
   {
-   "code": "G221",
+   "code": "G00221",
    "slug": "common-grounds-coffee-house",
    "name": "Common Grounds Coffee House",
    "category": "wake",
@@ -6187,7 +6187,7 @@
    "lng": -111.325466
   },
   {
-   "code": "G222",
+   "code": "G00222",
    "slug": "wild-iris-coffee-house",
    "name": "Wild Iris Coffee House",
    "category": "wake",
@@ -6216,7 +6216,7 @@
    "lng": -112.471849
   },
   {
-   "code": "G223",
+   "code": "G00223",
    "slug": "scoops-ice-cream-espresso",
    "name": "Scoops Ice Cream & Espresso",
    "category": "wake",
@@ -6245,7 +6245,7 @@
    "lng": -111.32793023
   },
   {
-   "code": "G224",
+   "code": "G00224",
    "slug": "smashleys-coffee-company",
    "name": "Smashley’s Coffee Company",
    "category": "wake",
@@ -6275,7 +6275,7 @@
    "lng": -111.32316294
   },
   {
-   "code": "G225",
+   "code": "G00225",
    "slug": "noleys-books-art-whatnot",
    "name": "Noley’s Books, Art & Whatnot",
    "category": "wake",
@@ -6305,7 +6305,7 @@
    "lng": -111.3218378
   },
   {
-   "code": "G226",
+   "code": "G00226",
    "slug": "thanks-a-latte",
    "name": "Thanks A Latte",
    "category": "wake",
@@ -6337,7 +6337,7 @@
    "lng": -111.8551672
   },
   {
-   "code": "G227",
+   "code": "G00227",
    "slug": "merchant-coffee",
    "name": "Merchant Coffee",
    "category": "wake",
@@ -6368,7 +6368,7 @@
    "lng": -112.4580371
   },
   {
-   "code": "G228",
+   "code": "G00228",
    "slug": "arizona-mountain-coffee-co",
    "name": "Arizona Mountain Coffee Co.",
    "category": "wake",
@@ -6401,7 +6401,7 @@
    "lng": -110.0188197
   },
   {
-   "code": "G229",
+   "code": "G00229",
    "slug": "sip-at-5600",
    "name": "Sip at 5600",
    "category": "wake",
@@ -6434,7 +6434,7 @@
    "lng": -111.46656637
   },
   {
-   "code": "G230",
+   "code": "G00230",
    "slug": "grindhead-coffee-payson",
    "name": "Grindhead Coffee Payson",
    "category": "wake",
@@ -6465,7 +6465,7 @@
    "lng": -111.3238561
   },
   {
-   "code": "G231",
+   "code": "G00231",
    "slug": "dutch-bros-coffee",
    "name": "Dutch Bros Coffee",
    "category": "wake",
@@ -6498,7 +6498,7 @@
    "lng": -111.3238561
   },
   {
-   "code": "G232",
+   "code": "G00232",
    "slug": "rock-top-coffee",
    "name": "Rock Top Coffee",
    "category": "wake",
@@ -6531,7 +6531,7 @@
    "lng": -111.35248124599
   },
   {
-   "code": "G233",
+   "code": "G00233",
    "slug": "big-autozone",
    "name": "AutoZone",
    "category": "wheels",
@@ -6553,7 +6553,7 @@
    ]
   },
   {
-   "code": "G234",
+   "code": "G00234",
    "slug": "big-oreilly",
    "name": "O'Reilly Auto Parts",
    "category": "wheels",
@@ -6575,7 +6575,7 @@
    ]
   },
   {
-   "code": "G235",
+   "code": "G00235",
    "slug": "big-stevecouryford",
    "name": "Steve Coury Ford",
    "category": "wheels",
@@ -6607,7 +6607,7 @@
    ]
   },
   {
-   "code": "G236",
+   "code": "G00236",
    "slug": "big-carlstowing",
    "name": "Carl's Towing",
    "category": "wheels",
@@ -6628,7 +6628,7 @@
    ]
   },
   {
-   "code": "G237",
+   "code": "G00237",
    "slug": "big-paysonrideshare",
    "name": "Payson Rideshare Taxi Service",
    "category": "wheels",
@@ -6648,7 +6648,7 @@
    "access": "come-to-you"
   },
   {
-   "code": "G238",
+   "code": "G00238",
    "slug": "oneills-mobile-oil",
    "name": "O'Neill's Mobile Oil Change",
    "category": "wheels",
@@ -6668,7 +6668,7 @@
    "access": "come-to-you"
   },
   {
-   "code": "G239",
+   "code": "G00239",
    "slug": "big-anderson-dental-group",
    "name": "Anderson Dental Group",
    "category": "dental",
@@ -6691,7 +6691,7 @@
    ]
   },
   {
-   "code": "G240",
+   "code": "G00240",
    "slug": "big-center-point-dental",
    "name": "Center Point Dental",
    "category": "dental",
@@ -6713,7 +6713,7 @@
    ]
   },
   {
-   "code": "G241",
+   "code": "G00241",
    "slug": "big-payson-premier-dental",
    "name": "Payson Premier Dental",
    "category": "dental",
@@ -6736,7 +6736,7 @@
    ]
   },
   {
-   "code": "G242",
+   "code": "G00242",
    "slug": "big-winterholler-dental",
    "name": "Winterholler Dental Implants & Cosmetic Dentistry",
    "category": "dental",
@@ -6759,7 +6759,7 @@
    ]
   },
   {
-   "code": "G243",
+   "code": "G00243",
    "slug": "big-payson-orthodontics",
    "name": "Payson Orthodontics",
    "category": "dental",
@@ -6782,7 +6782,7 @@
    ]
   },
   {
-   "code": "G244",
+   "code": "G00244",
    "slug": "big-plets-dental",
    "name": "James H. Plets, DDS, MSD",
    "category": "dental",
@@ -6804,7 +6804,7 @@
    ]
   },
   {
-   "code": "G245",
+   "code": "G00245",
    "slug": "big-beier-dental",
    "name": "Beier Family Dentistry",
    "category": "dental",
@@ -6827,7 +6827,7 @@
    ]
   },
   {
-   "code": "G246",
+   "code": "G00246",
    "slug": "big-diquattro-dental",
    "name": "Ryan L. Diquattro, DDS (Frontier Dental Arts)",
    "category": "dental",
@@ -6849,7 +6849,7 @@
    ]
   },
   {
-   "code": "G247",
+   "code": "G00247",
    "slug": "big-bonanza-dental",
    "name": "Bonanza Square Dentistry",
    "category": "dental",
@@ -6871,7 +6871,7 @@
    ]
   },
   {
-   "code": "G248",
+   "code": "G00248",
    "slug": "big-donald-smith-dds",
    "name": "Donald L. Smith, DDS",
    "category": "dental",
@@ -6893,7 +6893,7 @@
    ]
   },
   {
-   "code": "G249",
+   "code": "G00249",
    "slug": "big-verde-smiles",
    "name": "Verde Smiles",
    "category": "dental",
@@ -6916,7 +6916,7 @@
    ]
   },
   {
-   "code": "G250",
+   "code": "G00250",
    "slug": "big-copper-canyon-dental",
    "name": "Copper Canyon Family Dental",
    "category": "dental",
@@ -6939,7 +6939,7 @@
    ]
   },
   {
-   "code": "G251",
+   "code": "G00251",
    "slug": "big-verde-dental-care",
    "name": "Verde Dental Care",
    "category": "dental",
@@ -6962,7 +6962,7 @@
    ]
   },
   {
-   "code": "G252",
+   "code": "G00252",
    "slug": "big-creative-dental-designs",
    "name": "Creative Dental Designs",
    "category": "dental",
@@ -6984,7 +6984,7 @@
    ]
   },
   {
-   "code": "G253",
+   "code": "G00253",
    "slug": "big-smiles-movement",
    "name": "The Smiles Movement",
    "category": "dental",
@@ -7007,7 +7007,7 @@
    ]
   },
   {
-   "code": "G254",
+   "code": "G00254",
    "slug": "big-sedona-dental-arts",
    "name": "Sedona Dental Arts",
    "category": "dental",
@@ -7030,7 +7030,7 @@
    ]
   },
   {
-   "code": "G255",
+   "code": "G00255",
    "slug": "big-westervelt-dental",
    "name": "Westervelt Family Dentistry",
    "category": "dental",
@@ -7053,7 +7053,7 @@
    ]
   },
   {
-   "code": "G256",
+   "code": "G00256",
    "slug": "big-sedona-family-dentistry",
    "name": "Sedona Family Dentistry",
    "category": "dental",
@@ -7076,7 +7076,7 @@
    ]
   },
   {
-   "code": "G257",
+   "code": "G00257",
    "slug": "big-adobe-dental-design",
    "name": "Adobe Dental Design of Sedona",
    "category": "dental",
@@ -7099,7 +7099,7 @@
    ]
   },
   {
-   "code": "G258",
+   "code": "G00258",
    "slug": "big-peak-family-dental",
    "name": "Peak Family Dental Care",
    "category": "dental",
@@ -7122,7 +7122,7 @@
    ]
   },
   {
-   "code": "G259",
+   "code": "G00259",
    "slug": "big-old-town-dentistry",
    "name": "Old Town General Dentistry and Denture Lab",
    "category": "dental",
@@ -7145,7 +7145,7 @@
    ]
   },
   {
-   "code": "G260",
+   "code": "G00260",
    "slug": "big-verde-river-dental",
    "name": "Verde River Dental",
    "category": "dental",
@@ -7168,7 +7168,7 @@
    ]
   },
   {
-   "code": "G261",
+   "code": "G00261",
    "slug": "big-arizona-smile-designers",
    "name": "Arizona Smile Designers",
    "category": "dental",
@@ -7191,7 +7191,7 @@
    ]
   },
   {
-   "code": "G262",
+   "code": "G00262",
    "slug": "big-david-herald-dds",
    "name": "David Herald, DDS",
    "category": "dental",
@@ -7214,7 +7214,7 @@
    ]
   },
   {
-   "code": "G263",
+   "code": "G00263",
    "slug": "big-mackey-family-dentistry",
    "name": "Mackey Family Dentistry",
    "category": "dental",
@@ -7237,7 +7237,7 @@
    ]
   },
   {
-   "code": "G264",
+   "code": "G00264",
    "slug": "big-ditterline-dental",
    "name": "Joe D. Ditterline, DMD",
    "category": "dental",
@@ -7260,7 +7260,7 @@
    ]
   },
   {
-   "code": "G265",
+   "code": "G00265",
    "slug": "big-robertson-periodontics",
    "name": "Northern Arizona Periodontics",
    "category": "dental",
@@ -7283,7 +7283,7 @@
    ]
   },
   {
-   "code": "G266",
+   "code": "G00266",
    "slug": "big-cottonwood-modern-dentistry",
    "name": "Cottonwood Modern Dentistry and Orthodontics",
    "category": "dental",
@@ -7306,7 +7306,7 @@
    ]
   },
   {
-   "code": "G267",
+   "code": "G00267",
    "slug": "big-arizona-family-dental",
    "name": "Arizona Family Dental",
    "category": "dental",
@@ -7328,7 +7328,7 @@
    ]
   },
   {
-   "code": "G268",
+   "code": "G00268",
    "slug": "big-beeler-orthodontics",
    "name": "Beeler Orthodontics",
    "category": "dental",
@@ -7351,7 +7351,7 @@
    ]
   },
   {
-   "code": "G269",
+   "code": "G00269",
    "slug": "big-comfortfit-dentures",
    "name": "ComfortFit Dentures",
    "category": "dental",
@@ -7374,7 +7374,7 @@
    ]
   },
   {
-   "code": "G270",
+   "code": "G00270",
    "slug": "big-meadow-creek-smiles",
    "name": "Meadow Creek Smiles",
    "category": "dental",
@@ -7397,7 +7397,7 @@
    ]
   },
   {
-   "code": "G271",
+   "code": "G00271",
    "slug": "big-advanced-dental-show-low",
    "name": "Advanced Dental Care",
    "category": "dental",
@@ -7420,7 +7420,7 @@
    ]
   },
   {
-   "code": "G272",
+   "code": "G00272",
    "slug": "big-steven-badger-dds",
    "name": "Steven C. Badger, DDS",
    "category": "dental",
@@ -7443,7 +7443,7 @@
    ]
   },
   {
-   "code": "G273",
+   "code": "G00273",
    "slug": "big-halls-advanced-dentistry",
    "name": "Halls Advanced Dentistry & Implant Center",
    "category": "dental",
@@ -7466,7 +7466,7 @@
    ]
   },
   {
-   "code": "G274",
+   "code": "G00274",
    "slug": "big-chet-adams-dmd",
    "name": "Chet Adams DMD",
    "category": "dental",
@@ -7489,7 +7489,7 @@
    ]
   },
   {
-   "code": "G275",
+   "code": "G00275",
    "slug": "big-hicks-dental",
    "name": "Hicks Dental Group",
    "category": "dental",
@@ -7512,7 +7512,7 @@
    ]
   },
   {
-   "code": "G276",
+   "code": "G00276",
    "slug": "big-prescott-orthodontics",
    "name": "Prescott Orthodontics",
    "category": "dental",
@@ -7535,7 +7535,7 @@
    ]
   },
   {
-   "code": "G277",
+   "code": "G00277",
    "slug": "big-prescott-dental-arts",
    "name": "Prescott Dental Arts",
    "category": "dental",
@@ -7558,7 +7558,7 @@
    ]
   },
   {
-   "code": "G278",
+   "code": "G00278",
    "slug": "big-smile-by-design",
    "name": "Smile By Design",
    "category": "dental",
@@ -7581,7 +7581,7 @@
    ]
   },
   {
-   "code": "G279",
+   "code": "G00279",
    "slug": "big-bower-dental",
    "name": "Bower Dental Care",
    "category": "dental",
@@ -7603,7 +7603,7 @@
    ]
   },
   {
-   "code": "G280",
+   "code": "G00280",
    "slug": "big-prescott-valley-dental-group",
    "name": "Prescott Valley Dental Group",
    "category": "dental",
@@ -7626,7 +7626,7 @@
    ]
   },
   {
-   "code": "G281",
+   "code": "G00281",
    "slug": "big-aspen-dental",
    "name": "Aspen Dental - Prescott Valley",
    "category": "dental",
@@ -7649,7 +7649,7 @@
    ]
   },
   {
-   "code": "G282",
+   "code": "G00282",
    "slug": "big-larson-dental",
    "name": "Larson Dental",
    "category": "dental",
@@ -7672,7 +7672,7 @@
    ]
   },
   {
-   "code": "G283",
+   "code": "G00283",
    "slug": "big-pv-dentistry",
    "name": "PV Dentistry",
    "category": "dental",
@@ -7695,7 +7695,7 @@
    ]
   },
   {
-   "code": "G284",
+   "code": "G00284",
    "slug": "big-yavapai-oral-surgery",
    "name": "Yavapai Oral & Facial Surgery",
    "category": "dental",
@@ -7718,7 +7718,7 @@
    ]
   },
   {
-   "code": "G285",
+   "code": "G00285",
    "slug": "big-bradshaw-family-dental",
    "name": "Bradshaw Family Dental",
    "category": "dental",
@@ -7741,7 +7741,7 @@
    ]
   },
   {
-   "code": "G286",
+   "code": "G00286",
    "slug": "big-chino-valley-family-dental",
    "name": "Chino Valley Family Dental",
    "category": "dental",
@@ -7764,7 +7764,7 @@
    ]
   },
   {
-   "code": "G287",
+   "code": "G00287",
    "slug": "big-savoini-dmd",
    "name": "Joseph A. Savoini, DMD, P.C.",
    "category": "dental",
@@ -7787,7 +7787,7 @@
    ]
   },
   {
-   "code": "G288",
+   "code": "G00288",
    "slug": "big-pv-endodontic",
    "name": "Prescott Valley Endodontic Associates",
    "category": "dental",
@@ -7810,7 +7810,7 @@
    ]
   },
   {
-   "code": "G289",
+   "code": "G00289",
    "slug": "big-patterson-orthodontics",
    "name": "Patterson Orthodontics",
    "category": "dental",
@@ -7842,7 +7842,7 @@
    ]
   },
   {
-   "code": "G290",
+   "code": "G00290",
    "slug": "big-kidzaam-dentistry",
    "name": "KidZaam Dentistry - Prescott Valley",
    "category": "dental",
@@ -7865,7 +7865,7 @@
    ]
   },
   {
-   "code": "G291",
+   "code": "G00291",
    "slug": "big-village-dentistry",
    "name": "Village Dentistry",
    "category": "dental",
@@ -7888,7 +7888,7 @@
    ]
   },
   {
-   "code": "G292",
+   "code": "G00292",
    "slug": "big-big-park-dental",
    "name": "Big Park Dental",
    "category": "dental",
@@ -7911,7 +7911,7 @@
    ]
   },
   {
-   "code": "G293",
+   "code": "G00293",
    "slug": "big-peak-family-dental-sedona",
    "name": "Peak Family Dental Care - Sedona",
    "category": "dental",
@@ -7934,7 +7934,7 @@
    ]
   },
   {
-   "code": "G294",
+   "code": "G00294",
    "slug": "big-sleep-better-southwest-sedona",
    "name": "Sleep Better Southwest - Sedona",
    "category": "dental",
@@ -7957,7 +7957,7 @@
    ]
   },
   {
-   "code": "G295",
+   "code": "G00295",
    "slug": "big-arizona-biological-dentistry",
    "name": "Arizona Biological Dentistry",
    "category": "dental",
@@ -7980,7 +7980,7 @@
    ]
   },
   {
-   "code": "G296",
+   "code": "G00296",
    "slug": "big-smith-dental-sedona",
    "name": "Smith Dental, LLC",
    "category": "dental",
@@ -8003,7 +8003,7 @@
    ]
   },
   {
-   "code": "G297",
+   "code": "G00297",
    "slug": "big-sedona-smiles",
    "name": "Sedona Smiles",
    "category": "dental",
@@ -8026,7 +8026,7 @@
    ]
   },
   {
-   "code": "G298",
+   "code": "G00298",
    "slug": "big-scottsdale-surgical-arts-sedona",
    "name": "Scottsdale Surgical Arts - Sedona Office",
    "category": "dental",
@@ -8049,7 +8049,7 @@
    ]
   },
   {
-   "code": "G299",
+   "code": "G00299",
    "slug": "big-vip-dentistry-az",
    "name": "VIP Family and Sedation Dentistry",
    "category": "dental",
@@ -8072,7 +8072,7 @@
    ]
   },
   {
-   "code": "G300",
+   "code": "G00300",
    "slug": "big-verde-valley-orthodontics",
    "name": "Verde Valley Orthodontics",
    "category": "dental",
@@ -8095,7 +8095,7 @@
    ]
   },
   {
-   "code": "G301",
+   "code": "G00301",
    "slug": "big-white-mountain-periodontal-care",
    "name": "White Mountain Periodontal Care",
    "category": "dental",
@@ -8118,7 +8118,7 @@
    ]
   },
   {
-   "code": "G302",
+   "code": "G00302",
    "slug": "big-dynamic-dentistry-az",
    "name": "Dynamic Dentistry AZ",
    "category": "dental",
@@ -8141,7 +8141,7 @@
    ]
   },
   {
-   "code": "G303",
+   "code": "G00303",
    "slug": "big-prescott-sleep-solutions",
    "name": "Prescott Sleep Solutions",
    "category": "dental",
@@ -8164,7 +8164,7 @@
    ]
   },
   {
-   "code": "G304",
+   "code": "G00304",
    "slug": "big-pineview-family-dental",
    "name": "PineView Family Dental",
    "category": "dental",
@@ -8187,7 +8187,7 @@
    ]
   },
   {
-   "code": "G305",
+   "code": "G00305",
    "slug": "big-distinctive-dental-care",
    "name": "Distinctive Dental Care",
    "category": "dental",
@@ -8210,7 +8210,7 @@
    ]
   },
   {
-   "code": "G306",
+   "code": "G00306",
    "slug": "big-prescott-periodontics",
    "name": "Prescott Periodontics and Implant Dentistry",
    "category": "dental",
@@ -8233,7 +8233,7 @@
    ]
   },
   {
-   "code": "G307",
+   "code": "G00307",
    "slug": "big-prickly-pear-dental",
    "name": "Prickly Pear Family Dental",
    "category": "dental",
@@ -8255,7 +8255,7 @@
    ]
   },
   {
-   "code": "G308",
+   "code": "G00308",
    "slug": "big-mangum-dental",
    "name": "Mangum Dental",
    "category": "dental",
@@ -8278,7 +8278,7 @@
    ]
   },
   {
-   "code": "G309",
+   "code": "G00309",
    "slug": "big-pro-solutions-dental",
    "name": "Pro Solutions Dental Group",
    "category": "dental",
@@ -8301,7 +8301,7 @@
    ]
   },
   {
-   "code": "G310",
+   "code": "G00310",
    "slug": "big-true-north-dentistry",
    "name": "True North Dentistry",
    "category": "dental",
@@ -8324,7 +8324,7 @@
    ]
   },
   {
-   "code": "G311",
+   "code": "G00311",
    "slug": "big-az-crown-center",
    "name": "Az Crown Center",
    "category": "dental",
@@ -8347,7 +8347,7 @@
    ]
   },
   {
-   "code": "G312",
+   "code": "G00312",
    "slug": "big-prescott-dental-center",
    "name": "Prescott Dental Center",
    "category": "dental",
@@ -8370,7 +8370,7 @@
    ]
   },
   {
-   "code": "G313",
+   "code": "G00313",
    "slug": "big-prescott-modern-dentistry",
    "name": "Prescott Modern Dentistry",
    "category": "dental",
@@ -8393,7 +8393,7 @@
    ]
   },
   {
-   "code": "G314",
+   "code": "G00314",
    "slug": "big-prescott-smile-care",
    "name": "Prescott Smile Care",
    "category": "dental",
@@ -8416,7 +8416,7 @@
    ]
   },
   {
-   "code": "G315",
+   "code": "G00315",
    "slug": "big-horizon-dental-prescott",
    "name": "Horizon Dental Group - Prescott",
    "category": "dental",
@@ -8439,7 +8439,7 @@
    ]
   },
   {
-   "code": "G316",
+   "code": "G00316",
    "slug": "big-prescott-peak-dental",
    "name": "Prescott Peak Dental",
    "category": "dental",
@@ -8462,7 +8462,7 @@
    ]
   },
   {
-   "code": "G317",
+   "code": "G00317",
    "slug": "big-prescott-dentistry",
    "name": "Prescott Dentistry",
    "category": "dental",
@@ -8485,7 +8485,7 @@
    ]
   },
   {
-   "code": "G318",
+   "code": "G00318",
    "slug": "big-davita-cottonwood",
    "name": "DaVita Cottonwood Dialysis",
    "category": "dialysis",
@@ -8508,7 +8508,7 @@
    ]
   },
   {
-   "code": "G319",
+   "code": "G00319",
    "slug": "big-fresenius-show-low",
    "name": "Fresenius Kidney Care – Show Low",
    "category": "dialysis",
@@ -8531,7 +8531,7 @@
    ]
   },
   {
-   "code": "G320",
+   "code": "G00320",
    "slug": "big-davita-prescott",
    "name": "DaVita Prescott Dialysis",
    "category": "dialysis",
@@ -8554,7 +8554,7 @@
    ]
   },
   {
-   "code": "G321",
+   "code": "G00321",
    "slug": "big-fresenius-prescott-valley-east",
    "name": "Fresenius Kidney Care Prescott Valley East",
    "category": "dialysis",
@@ -8577,7 +8577,7 @@
    ]
   },
   {
-   "code": "G322",
+   "code": "G00322",
    "slug": "big-miracle-ear",
    "name": "Miracle-Ear Hearing Aid Center - Payson",
    "category": "hearing",
@@ -8600,7 +8600,7 @@
    ]
   },
   {
-   "code": "G323",
+   "code": "G00323",
    "slug": "big-national-hearing-balance",
    "name": "National Hearing and Balance",
    "category": "hearing",
@@ -8623,7 +8623,7 @@
    ]
   },
   {
-   "code": "G324",
+   "code": "G00324",
    "slug": "big-audionova-sedona",
    "name": "AudioNova - Sedona",
    "category": "hearing",
@@ -8646,7 +8646,7 @@
    ]
   },
   {
-   "code": "G325",
+   "code": "G00325",
    "slug": "big-sedona-hearing-center",
    "name": "Sedona Hearing Center",
    "category": "hearing",
@@ -8669,7 +8669,7 @@
    ]
   },
   {
-   "code": "G326",
+   "code": "G00326",
    "slug": "big-hear-in-arizona",
    "name": "Hear in Arizona",
    "category": "hearing",
@@ -8692,7 +8692,7 @@
    ]
   },
   {
-   "code": "G327",
+   "code": "G00327",
    "slug": "big-great-american-hearing",
    "name": "The Great American Hearing Aid Company",
    "category": "hearing",
@@ -8715,7 +8715,7 @@
    ]
   },
   {
-   "code": "G328",
+   "code": "G00328",
    "slug": "big-paradise-hearing",
    "name": "Paradise Hearing - Cottonwood",
    "category": "hearing",
@@ -8738,7 +8738,7 @@
    ]
   },
   {
-   "code": "G329",
+   "code": "G00329",
    "slug": "big-miracle-ear-cottonwood",
    "name": "Miracle-Ear Hearing Aid Center - Cottonwood",
    "category": "hearing",
@@ -8761,7 +8761,7 @@
    ]
   },
   {
-   "code": "G330",
+   "code": "G00330",
    "slug": "big-miracle-ear-show-low",
    "name": "Miracle-Ear Hearing Aid Center - Show Low",
    "category": "hearing",
@@ -8784,7 +8784,7 @@
    ]
   },
   {
-   "code": "G331",
+   "code": "G00331",
    "slug": "big-audiology-inc-show-low",
    "name": "Audiology, Inc. - Show Low",
    "category": "hearing",
@@ -8807,7 +8807,7 @@
    ]
   },
   {
-   "code": "G332",
+   "code": "G00332",
    "slug": "big-hearusa-prescott",
    "name": "HearUSA - Prescott",
    "category": "hearing",
@@ -8830,7 +8830,7 @@
    ]
   },
   {
-   "code": "G333",
+   "code": "G00333",
    "slug": "big-prescott-hearing-center",
    "name": "Prescott Hearing Center",
    "category": "hearing",
@@ -8853,7 +8853,7 @@
    ]
   },
   {
-   "code": "G334",
+   "code": "G00334",
    "slug": "big-active-hearing-prescott",
    "name": "Active Hearing Center - Prescott",
    "category": "hearing",
@@ -8876,7 +8876,7 @@
    ]
   },
   {
-   "code": "G335",
+   "code": "G00335",
    "slug": "big-prescott-hearing-pv",
    "name": "Prescott Hearing Center - Prescott Valley",
    "category": "hearing",
@@ -8899,7 +8899,7 @@
    ]
   },
   {
-   "code": "G336",
+   "code": "G00336",
    "slug": "big-preferred-homecare",
    "name": "Preferred Homecare",
    "category": "home",
@@ -8922,7 +8922,7 @@
    ]
   },
   {
-   "code": "G337",
+   "code": "G00337",
    "slug": "big-accentcare",
    "name": "AccentCare Personal Care Services",
    "category": "home",
@@ -8945,7 +8945,7 @@
    ]
   },
   {
-   "code": "G338",
+   "code": "G00338",
    "slug": "big-arizona-elder-care",
    "name": "Arizona Elder Care",
    "category": "home",
@@ -8968,7 +8968,7 @@
    ]
   },
   {
-   "code": "G339",
+   "code": "G00339",
    "slug": "big-northern-arizona-home-health",
    "name": "Northern Arizona Home Health",
    "category": "home",
@@ -8991,7 +8991,7 @@
    ]
   },
   {
-   "code": "G340",
+   "code": "G00340",
    "slug": "big-centerwell-home-health",
    "name": "CenterWell Home Health — Cottonwood",
    "category": "home",
@@ -9014,7 +9014,7 @@
    ]
   },
   {
-   "code": "G341",
+   "code": "G00341",
    "slug": "big-nurses-network-cottonwood",
    "name": "Nurses Network by Quality Home Health",
    "category": "home",
@@ -9037,7 +9037,7 @@
    ]
   },
   {
-   "code": "G342",
+   "code": "G00342",
    "slug": "big-all-ways-caring-cottonwood",
    "name": "All Ways Caring HomeCare – Cottonwood",
    "category": "home",
@@ -9060,7 +9060,7 @@
    ]
   },
   {
-   "code": "G343",
+   "code": "G00343",
    "slug": "big-sentry-home-health",
    "name": "Sentry Home Health - Show Low",
    "category": "home",
@@ -9083,7 +9083,7 @@
    ]
   },
   {
-   "code": "G344",
+   "code": "G00344",
    "slug": "big-angels-care-home-health",
    "name": "Angels Care Home Health - Prescott Valley",
    "category": "home",
@@ -9106,7 +9106,7 @@
    ]
   },
   {
-   "code": "G345",
+   "code": "G00345",
    "slug": "big-nurses-network-pv",
    "name": "Nurses Network Home Health - Prescott Valley",
    "category": "home",
@@ -9129,7 +9129,7 @@
    ]
   },
   {
-   "code": "G346",
+   "code": "G00346",
    "slug": "big-all-ways-caring-pv",
    "name": "All Ways Caring HomeCare - Prescott Valley",
    "category": "home",
@@ -9152,7 +9152,7 @@
    ]
   },
   {
-   "code": "G347",
+   "code": "G00347",
    "slug": "big-synergy-homecare-pv",
    "name": "SYNERGY HomeCare - Prescott Valley",
    "category": "home",
@@ -9175,7 +9175,7 @@
    ]
   },
   {
-   "code": "G348",
+   "code": "G00348",
    "slug": "big-home-instead-prescott",
    "name": "Home Instead - Prescott",
    "category": "home",
@@ -9198,7 +9198,7 @@
    ]
   },
   {
-   "code": "G349",
+   "code": "G00349",
    "slug": "big-bayada-prescott",
    "name": "BAYADA Home Health Care - Prescott",
    "category": "home",
@@ -9221,7 +9221,7 @@
    ]
   },
   {
-   "code": "G350",
+   "code": "G00350",
    "slug": "big-centerwell-prescott",
    "name": "CenterWell Home Health - Prescott",
    "category": "home",
@@ -9244,7 +9244,7 @@
    ]
   },
   {
-   "code": "G351",
+   "code": "G00351",
    "slug": "big-comfort-keepers-payson",
    "name": "Comfort Keepers Home Care - Payson",
    "category": "home",
@@ -9267,7 +9267,7 @@
    ]
   },
   {
-   "code": "G352",
+   "code": "G00352",
    "slug": "big-synergy-homecare-payson",
    "name": "SYNERGY HomeCare of Payson",
    "category": "home",
@@ -9290,7 +9290,7 @@
    ]
   },
   {
-   "code": "G353",
+   "code": "G00353",
    "slug": "big-banner-home-care",
    "name": "Banner Home Care - Payson",
    "category": "home",
@@ -9313,7 +9313,7 @@
    ]
   },
   {
-   "code": "G354",
+   "code": "G00354",
    "slug": "big-caring-hearts-camp-verde",
    "name": "Caring Hearts In-Home Care - Camp Verde",
    "category": "home",
@@ -9336,7 +9336,7 @@
    ]
   },
   {
-   "code": "G355",
+   "code": "G00355",
    "slug": "big-angels-on-duty-camp-verde",
    "name": "Angels On Duty - Camp Verde",
    "category": "home",
@@ -9359,7 +9359,7 @@
    ]
   },
   {
-   "code": "G356",
+   "code": "G00356",
    "slug": "big-arizona-care-management",
    "name": "Arizona Care Management Solutions",
    "category": "home",
@@ -9382,7 +9382,7 @@
    ]
   },
   {
-   "code": "G357",
+   "code": "G00357",
    "slug": "big-abrio-home-care-cottonwood",
    "name": "Abrio Home Care - Cottonwood",
    "category": "home",
@@ -9405,7 +9405,7 @@
    ]
   },
   {
-   "code": "G358",
+   "code": "G00358",
    "slug": "big-arizona-elder-care-prescott",
    "name": "Arizona Elder Care - Prescott",
    "category": "home",
@@ -9428,7 +9428,7 @@
    ]
   },
   {
-   "code": "G359",
+   "code": "G00359",
    "slug": "big-visiting-angels-prescott",
    "name": "Visiting Angels Senior Home Care - Prescott",
    "category": "home",
@@ -9451,7 +9451,7 @@
    ]
   },
   {
-   "code": "G360",
+   "code": "G00360",
    "slug": "big-circle-of-life-alzheimer-homes",
    "name": "Circle of Life Alzheimer Homes",
    "category": "home",
@@ -9474,7 +9474,7 @@
    ]
   },
   {
-   "code": "G361",
+   "code": "G00361",
    "slug": "big-billet-health",
    "name": "Billet Health - Prescott Valley",
    "category": "home",
@@ -9497,7 +9497,7 @@
    ]
   },
   {
-   "code": "G362",
+   "code": "G00362",
    "slug": "big-accentcare-prescott-valley",
    "name": "AccentCare Personal Care - Prescott Valley",
    "category": "home",
@@ -9520,7 +9520,7 @@
    ]
   },
   {
-   "code": "G363",
+   "code": "G00363",
    "slug": "big-helping-hands-prescott",
    "name": "Helping Hands In-Home Care",
    "category": "home",
@@ -9543,7 +9543,7 @@
    ]
   },
   {
-   "code": "G364",
+   "code": "G00364",
    "slug": "big-alaga-healthcare",
    "name": "Alaga Healthcare",
    "category": "home",
@@ -9566,7 +9566,7 @@
    ]
   },
   {
-   "code": "G365",
+   "code": "G00365",
    "slug": "big-caring-presence",
    "name": "Caring Presence",
    "category": "home",
@@ -9589,7 +9589,7 @@
    ]
   },
   {
-   "code": "G366",
+   "code": "G00366",
    "slug": "big-abrio-home-care-pv",
    "name": "Abrio Home Care - Prescott Valley",
    "category": "home",
@@ -9612,7 +9612,7 @@
    ]
   },
   {
-   "code": "G367",
+   "code": "G00367",
    "slug": "big-cornerstone-caregiving",
    "name": "Cornerstone Caregiving - Prescott",
    "category": "home",
@@ -9635,7 +9635,7 @@
    ]
   },
   {
-   "code": "G368",
+   "code": "G00368",
    "slug": "big-choice-health-at-home-prescott",
    "name": "Choice Health at Home – Prescott",
    "category": "home",
@@ -9658,7 +9658,7 @@
    ]
   },
   {
-   "code": "G369",
+   "code": "G00369",
    "slug": "big-arcadia-home-care-prescott",
    "name": "Arcadia Home Care & Staffing – Prescott",
    "category": "home",
@@ -9681,7 +9681,7 @@
    ]
   },
   {
-   "code": "G370",
+   "code": "G00370",
    "slug": "big-amerita-prescott",
    "name": "Amerita – Prescott",
    "category": "home",
@@ -9704,7 +9704,7 @@
    ]
   },
   {
-   "code": "G371",
+   "code": "G00371",
    "slug": "big-caring-hearts-prescott-valley",
    "name": "Caring Hearts In-Home Care – Prescott Valley",
    "category": "home",
@@ -9726,7 +9726,7 @@
    "access": "call-only"
   },
   {
-   "code": "G372",
+   "code": "G00372",
    "slug": "big-adult-care-services",
    "name": "Adult Care Services",
    "category": "home",
@@ -9749,7 +9749,7 @@
    ]
   },
   {
-   "code": "G373",
+   "code": "G00373",
    "slug": "big-compassus",
    "name": "Compassus – Payson",
    "category": "hospice",
@@ -9772,7 +9772,7 @@
    ]
   },
   {
-   "code": "G374",
+   "code": "G00374",
    "slug": "big-hospice-of-payson",
    "name": "Hospice of Payson",
    "category": "hospice",
@@ -9795,7 +9795,7 @@
    ]
   },
   {
-   "code": "G375",
+   "code": "G00375",
    "slug": "big-arizona-care-hospice",
    "name": "Arizona Care Hospice",
    "category": "hospice",
@@ -9818,7 +9818,7 @@
    ]
   },
   {
-   "code": "G376",
+   "code": "G00376",
    "slug": "big-accord-hospice",
    "name": "Accord Hospice of Sedona",
    "category": "hospice",
@@ -9841,7 +9841,7 @@
    ]
   },
   {
-   "code": "G377",
+   "code": "G00377",
    "slug": "big-angels-care-hospice",
    "name": "Angels Care Hospice – Sedona",
    "category": "hospice",
@@ -9864,7 +9864,7 @@
    ]
   },
   {
-   "code": "G378",
+   "code": "G00378",
    "slug": "big-compassus-sedona",
    "name": "Compassus – Sedona",
    "category": "hospice",
@@ -9886,7 +9886,7 @@
    ]
   },
   {
-   "code": "G379",
+   "code": "G00379",
    "slug": "big-northern-arizona-hospice",
    "name": "Northern Arizona Hospice",
    "category": "hospice",
@@ -9909,7 +9909,7 @@
    ]
   },
   {
-   "code": "G380",
+   "code": "G00380",
    "slug": "big-aviant-hospice",
    "name": "Aviant Healthcare — Aviant Hospice",
    "category": "hospice",
@@ -9932,7 +9932,7 @@
    ]
   },
   {
-   "code": "G381",
+   "code": "G00381",
    "slug": "big-arizona-life-hospice",
    "name": "Arizona Life Hospice",
    "category": "hospice",
@@ -9955,7 +9955,7 @@
    ]
   },
   {
-   "code": "G382",
+   "code": "G00382",
    "slug": "big-compassus-prescott-valley",
    "name": "Compassus - Prescott Valley",
    "category": "hospice",
@@ -9978,7 +9978,7 @@
    ]
   },
   {
-   "code": "G383",
+   "code": "G00383",
    "slug": "big-haven-home-health-hospice",
    "name": "Haven Home Health and Hospice",
    "category": "hospice",
@@ -10000,7 +10000,7 @@
    ]
   },
   {
-   "code": "G384",
+   "code": "G00384",
    "slug": "big-hospice-of-yavapai-county",
    "name": "Hospice of Yavapai County",
    "category": "hospice",
@@ -10023,7 +10023,7 @@
    ]
   },
   {
-   "code": "G385",
+   "code": "G00385",
    "slug": "big-arizona-care-hospice-pv",
    "name": "Arizona Care Hospice - Prescott Valley",
    "category": "hospice",
@@ -10046,7 +10046,7 @@
    ]
   },
   {
-   "code": "G386",
+   "code": "G00386",
    "slug": "big-legacy-hospice",
    "name": "Legacy Hospice",
    "category": "hospice",
@@ -10069,7 +10069,7 @@
    ]
   },
   {
-   "code": "G387",
+   "code": "G00387",
    "slug": "big-hospice-of-the-west",
    "name": "Hospice of the West",
    "category": "hospice",
@@ -10092,7 +10092,7 @@
    ]
   },
   {
-   "code": "G388",
+   "code": "G00388",
    "slug": "big-assisteo-north-hospice",
    "name": "Assisteo North Hospice",
    "category": "hospice",
@@ -10115,7 +10115,7 @@
    ]
   },
   {
-   "code": "G389",
+   "code": "G00389",
    "slug": "big-maggies-hospice-cottonwood",
    "name": "Maggie's Hospice - Cottonwood",
    "category": "hospice",
@@ -10138,7 +10138,7 @@
    ]
   },
   {
-   "code": "G390",
+   "code": "G00390",
    "slug": "big-savior-hospice",
    "name": "Savior Hospice and Palliative Care - Show Low",
    "category": "hospice",
@@ -10161,7 +10161,7 @@
    ]
   },
   {
-   "code": "G391",
+   "code": "G00391",
    "slug": "big-maggies-hospice-prescott",
    "name": "Maggie's Hospice - Prescott",
    "category": "hospice",
@@ -10184,7 +10184,7 @@
    ]
   },
   {
-   "code": "G392",
+   "code": "G00392",
    "slug": "big-angels-care-hospice-prescott",
    "name": "Angels Care Hospice - Prescott",
    "category": "hospice",
@@ -10207,7 +10207,7 @@
    ]
   },
   {
-   "code": "G393",
+   "code": "G00393",
    "slug": "big-pines-home-health-hospice",
    "name": "The Pines Home Health & Hospice",
    "category": "hospice",
@@ -10230,7 +10230,7 @@
    ]
   },
   {
-   "code": "G394",
+   "code": "G00394",
    "slug": "big-banner-payson",
    "name": "Banner Payson Medical Center",
    "category": "hospitals",
@@ -10253,7 +10253,7 @@
    ]
   },
   {
-   "code": "G395",
+   "code": "G00395",
    "slug": "big-summit-hospital",
    "name": "Summit Healthcare Regional Medical Center",
    "category": "hospitals",
@@ -10285,7 +10285,7 @@
    ]
   },
   {
-   "code": "G396",
+   "code": "G00396",
    "slug": "big-vvmc",
    "name": "Verde Valley Medical Center",
    "category": "hospitals",
@@ -10317,7 +10317,7 @@
    ]
   },
   {
-   "code": "G397",
+   "code": "G00397",
    "slug": "big-yrmc",
    "name": "Dignity Health, Yavapai Regional Medical Center",
    "category": "hospitals",
@@ -10349,7 +10349,7 @@
    ]
   },
   {
-   "code": "G398",
+   "code": "G00398",
    "slug": "big-exceptional-community-hospital",
    "name": "Exceptional Community Hospital - Prescott",
    "category": "hospitals",
@@ -10372,7 +10372,7 @@
    ]
   },
   {
-   "code": "G399",
+   "code": "G00399",
    "slug": "big-bob-stump-va-medical",
    "name": "Bob Stump Department of Veterans Affairs Medical Center",
    "category": "hospitals",
@@ -10395,7 +10395,7 @@
    ]
   },
   {
-   "code": "G400",
+   "code": "G00400",
    "slug": "big-sedona-diagnostic-ultrasound",
    "name": "Sedona Diagnostic Ultrasound",
    "category": "imaging",
@@ -10418,7 +10418,7 @@
    ]
   },
   {
-   "code": "G401",
+   "code": "G00401",
    "slug": "big-simonmed-prescott",
    "name": "SimonMed Imaging - Prescott",
    "category": "imaging",
@@ -10441,7 +10441,7 @@
    ]
   },
   {
-   "code": "G402",
+   "code": "G00402",
    "slug": "big-simonmed-willow-creek",
    "name": "SimonMed Imaging - Prescott - Willow Creek",
    "category": "imaging",
@@ -10464,7 +10464,7 @@
    ]
   },
   {
-   "code": "G403",
+   "code": "G00403",
    "slug": "big-dignity-imaging-prescott",
    "name": "Dignity Health Imaging Center - Prescott",
    "category": "imaging",
@@ -10486,7 +10486,7 @@
    ]
   },
   {
-   "code": "G404",
+   "code": "G00404",
    "slug": "big-mobile-xray-central-az",
    "name": "Mobile X-Ray of Central Arizona",
    "category": "imaging",
@@ -10507,7 +10507,7 @@
    ]
   },
   {
-   "code": "G405",
+   "code": "G00405",
    "slug": "big-banner-payson-imaging",
    "name": "Banner Payson Imaging and Sleep Center",
    "category": "imaging",
@@ -10530,7 +10530,7 @@
    ]
   },
   {
-   "code": "G406",
+   "code": "G00406",
    "slug": "big-sonora-quest",
    "name": "Sonora Quest Laboratories",
    "category": "labs",
@@ -10553,7 +10553,7 @@
    ]
   },
   {
-   "code": "G407",
+   "code": "G00407",
    "slug": "big-sonora-quest-cottonwood",
    "name": "Sonora Quest Laboratories – Cottonwood",
    "category": "labs",
@@ -10576,7 +10576,7 @@
    ]
   },
   {
-   "code": "G408",
+   "code": "G00408",
    "slug": "big-sonora-quest-prescott",
    "name": "Sonora Quest Laboratories - Prescott",
    "category": "labs",
@@ -10599,7 +10599,7 @@
    ]
   },
   {
-   "code": "G409",
+   "code": "G00409",
    "slug": "big-patients-choice-lab",
    "name": "Patient's Choice Lab Testing & Blood Draw Services",
    "category": "labs",
@@ -10622,7 +10622,7 @@
    ]
   },
   {
-   "code": "G410",
+   "code": "G00410",
    "slug": "big-labcorp-cottonwood",
    "name": "Labcorp - Cottonwood",
    "category": "labs",
@@ -10645,7 +10645,7 @@
    ]
   },
   {
-   "code": "G411",
+   "code": "G00411",
    "slug": "big-labcorp-show-low",
    "name": "Labcorp - Show Low",
    "category": "labs",
@@ -10668,7 +10668,7 @@
    ]
   },
   {
-   "code": "G412",
+   "code": "G00412",
    "slug": "big-sonora-quest-show-low",
    "name": "Sonora Quest Laboratories - Show Low",
    "category": "labs",
@@ -10691,7 +10691,7 @@
    ]
   },
   {
-   "code": "G413",
+   "code": "G00413",
    "slug": "big-sonora-quest-prescott-valley",
    "name": "Sonora Quest Laboratories - Prescott Valley",
    "category": "labs",
@@ -10714,7 +10714,7 @@
    ]
   },
   {
-   "code": "G414",
+   "code": "G00414",
    "slug": "big-labcorp-prescott",
    "name": "Labcorp - Prescott",
    "category": "labs",
@@ -10737,7 +10737,7 @@
    ]
   },
   {
-   "code": "G415",
+   "code": "G00415",
    "slug": "big-labcorp-prescott-valley",
    "name": "Labcorp - Prescott Valley",
    "category": "labs",
@@ -10760,7 +10760,7 @@
    ]
   },
   {
-   "code": "G416",
+   "code": "G00416",
    "slug": "big-all-med-equipment",
    "name": "All-Med Equipment & Services",
    "category": "equipment",
@@ -10783,7 +10783,7 @@
    ]
   },
   {
-   "code": "G417",
+   "code": "G00417",
    "slug": "big-preferred-homecare-show-low",
    "name": "Preferred Homecare – Show Low",
    "category": "equipment",
@@ -10806,7 +10806,7 @@
    ]
   },
   {
-   "code": "G418",
+   "code": "G00418",
    "slug": "big-hanger-clinic",
    "name": "Hanger Clinic – Show Low",
    "category": "equipment",
@@ -10829,7 +10829,7 @@
    ]
   },
   {
-   "code": "G419",
+   "code": "G00419",
    "slug": "big-rotech",
    "name": "Rotech - Payson",
    "category": "equipment",
@@ -10852,7 +10852,7 @@
    ]
   },
   {
-   "code": "G420",
+   "code": "G00420",
    "slug": "big-lincare",
    "name": "Lincare - Payson",
    "category": "equipment",
@@ -10875,7 +10875,7 @@
    ]
   },
   {
-   "code": "G421",
+   "code": "G00421",
    "slug": "big-arizona-respiratory",
    "name": "Arizona Respiratory & Medical Supply Services",
    "category": "equipment",
@@ -10897,7 +10897,7 @@
    ]
   },
   {
-   "code": "G422",
+   "code": "G00422",
    "slug": "big-preferred-homecare-cottonwood",
    "name": "Preferred Homecare - Cottonwood",
    "category": "equipment",
@@ -10920,7 +10920,7 @@
    ]
   },
   {
-   "code": "G423",
+   "code": "G00423",
    "slug": "big-alpha-oxy-med",
    "name": "Alpha Oxy-Med",
    "category": "equipment",
@@ -10943,7 +10943,7 @@
    ]
   },
   {
-   "code": "G424",
+   "code": "G00424",
    "slug": "big-rotech-prescott",
    "name": "Rotech - Prescott",
    "category": "equipment",
@@ -10966,7 +10966,7 @@
    ]
   },
   {
-   "code": "G425",
+   "code": "G00425",
    "slug": "big-comfort-mobility",
    "name": "Comfort Mobility & Medical Supplies",
    "category": "equipment",
@@ -10989,7 +10989,7 @@
    ]
   },
   {
-   "code": "G426",
+   "code": "G00426",
    "slug": "big-medical-loan-closet",
    "name": "Medical Loan Closet (Catholic Charities)",
    "category": "equipment",
@@ -11012,7 +11012,7 @@
    ]
   },
   {
-   "code": "G427",
+   "code": "G00427",
    "slug": "big-hme-specialists",
    "name": "HME Specialists",
    "category": "equipment",
@@ -11035,7 +11035,7 @@
    ]
   },
   {
-   "code": "G428",
+   "code": "G00428",
    "slug": "big-lincare-prescott-valley",
    "name": "Lincare - Prescott Valley",
    "category": "equipment",
@@ -11058,7 +11058,7 @@
    ]
   },
   {
-   "code": "G429",
+   "code": "G00429",
    "slug": "big-banner-clinic-main",
    "name": "Banner Health Clinic – Family Medicine",
    "category": "medical",
@@ -11081,7 +11081,7 @@
    ]
   },
   {
-   "code": "G430",
+   "code": "G00430",
    "slug": "big-banner-clinic-specialty",
    "name": "Banner Health Clinic – Surgery & Cardiology",
    "category": "medical",
@@ -11104,7 +11104,7 @@
    ]
   },
   {
-   "code": "G431",
+   "code": "G00431",
    "slug": "big-banner-orthopedics",
    "name": "Banner Health Clinic – Orthopedics",
    "category": "medical",
@@ -11127,7 +11127,7 @@
    ]
   },
   {
-   "code": "G432",
+   "code": "G00432",
    "slug": "big-abcs-pediatrics",
    "name": "ABC's Pediatrics",
    "category": "medical",
@@ -11150,7 +11150,7 @@
    ]
   },
   {
-   "code": "G433",
+   "code": "G00433",
    "slug": "big-payson-dermatology",
    "name": "Payson Dermatology",
    "category": "medical",
@@ -11173,7 +11173,7 @@
    ]
   },
   {
-   "code": "G434",
+   "code": "G00434",
    "slug": "big-ponderosa-family-care",
    "name": "Ponderosa Family Care",
    "category": "medical",
@@ -11196,7 +11196,7 @@
    ]
   },
   {
-   "code": "G435",
+   "code": "G00435",
    "slug": "big-high-country-family-care",
    "name": "High Country Family Care",
    "category": "medical",
@@ -11218,7 +11218,7 @@
    ]
   },
   {
-   "code": "G436",
+   "code": "G00436",
    "slug": "big-peak-health-medical",
    "name": "Peak Health Medical Group",
    "category": "medical",
@@ -11241,7 +11241,7 @@
    ]
   },
   {
-   "code": "G437",
+   "code": "G00437",
    "slug": "big-elk-ridge-health",
    "name": "Elk Ridge Community Health",
    "category": "medical",
@@ -11264,7 +11264,7 @@
    ]
   },
   {
-   "code": "G438",
+   "code": "G00438",
    "slug": "big-integrated-medical-services",
    "name": "Integrated Medical Services",
    "category": "medical",
@@ -11287,7 +11287,7 @@
    ]
   },
   {
-   "code": "G439",
+   "code": "G00439",
    "slug": "big-peak-dermatology",
    "name": "Peak Dermatology",
    "category": "medical",
@@ -11310,7 +11310,7 @@
    ]
   },
   {
-   "code": "G440",
+   "code": "G00440",
    "slug": "big-eagle-springs-family",
    "name": "Eagle Springs Family Medicine",
    "category": "medical",
@@ -11332,7 +11332,7 @@
    ]
   },
   {
-   "code": "G441",
+   "code": "G00441",
    "slug": "big-waechter-obgyn",
    "name": "Edward Waechter, OB-GYN",
    "category": "medical",
@@ -11354,7 +11354,7 @@
    ]
   },
   {
-   "code": "G442",
+   "code": "G00442",
    "slug": "big-arizona-heart-institute",
    "name": "Arizona Heart Institute",
    "category": "medical",
@@ -11376,7 +11376,7 @@
    ]
   },
   {
-   "code": "G443",
+   "code": "G00443",
    "slug": "big-banner-pine",
    "name": "Banner Health Clinic – Pine",
    "category": "medical",
@@ -11399,7 +11399,7 @@
    ]
   },
   {
-   "code": "G444",
+   "code": "G00444",
    "slug": "big-nah-camp-verde",
    "name": "Northern Arizona Healthcare Medical Group – Camp Verde",
    "category": "medical",
@@ -11422,7 +11422,7 @@
    ]
   },
   {
-   "code": "G445",
+   "code": "G00445",
    "slug": "big-ronald-parfitt",
    "name": "Ronald Parfitt, MD",
    "category": "medical",
@@ -11443,7 +11443,7 @@
    ]
   },
   {
-   "code": "G446",
+   "code": "G00446",
    "slug": "big-nah-village-oak-creek",
    "name": "Northern Arizona Healthcare Medical Group – Village of Oak Creek",
    "category": "medical",
@@ -11466,7 +11466,7 @@
    ]
   },
   {
-   "code": "G447",
+   "code": "G00447",
    "slug": "big-village-clinic-sedona",
    "name": "Village Clinic",
    "category": "medical",
@@ -11489,7 +11489,7 @@
    ]
   },
   {
-   "code": "G448",
+   "code": "G00448",
    "slug": "big-west-sedona-family-practice",
    "name": "West Sedona Family Practice",
    "category": "medical",
@@ -11510,7 +11510,7 @@
    ]
   },
   {
-   "code": "G449",
+   "code": "G00449",
    "slug": "big-jochim-family-practice",
    "name": "Jochim Family Practice",
    "category": "medical",
@@ -11533,7 +11533,7 @@
    ]
   },
   {
-   "code": "G450",
+   "code": "G00450",
    "slug": "big-nah-cottonwood",
    "name": "Northern Arizona Healthcare Medical Group – Cottonwood",
    "category": "medical",
@@ -11556,7 +11556,7 @@
    ]
   },
   {
-   "code": "G451",
+   "code": "G00451",
    "slug": "big-optima-medical-cottonwood",
    "name": "Optima Medical – Cottonwood",
    "category": "medical",
@@ -11579,7 +11579,7 @@
    ]
   },
   {
-   "code": "G452",
+   "code": "G00452",
    "slug": "big-mingus-medical-care",
    "name": "Mingus Medical Care",
    "category": "medical",
@@ -11602,7 +11602,7 @@
    ]
   },
   {
-   "code": "G453",
+   "code": "G00453",
    "slug": "big-summit-cardiovascular-show-low",
    "name": "Summit Healthcare Cardiovascular Clinic",
    "category": "medical",
@@ -11625,7 +11625,7 @@
    ]
   },
   {
-   "code": "G454",
+   "code": "G00454",
    "slug": "big-show-low-family-clinic",
    "name": "Show Low Family Clinic",
    "category": "medical",
@@ -11648,7 +11648,7 @@
    ]
   },
   {
-   "code": "G455",
+   "code": "G00455",
    "slug": "big-elk-ridge-show-low",
    "name": "Elk Ridge Community Health – Show Low",
    "category": "medical",
@@ -11671,7 +11671,7 @@
    ]
   },
   {
-   "code": "G456",
+   "code": "G00456",
    "slug": "big-med-tlc-show-low",
    "name": "MED TLC",
    "category": "medical",
@@ -11694,7 +11694,7 @@
    ]
   },
   {
-   "code": "G457",
+   "code": "G00457",
    "slug": "big-dignity-primary-care-prescott",
    "name": "Dignity Health, Yavapai Regional Medical Group - Occupational Medicine and Primary Care",
    "category": "medical",
@@ -11717,7 +11717,7 @@
    ]
   },
   {
-   "code": "G458",
+   "code": "G00458",
    "slug": "big-dignity-pediatrics-prescott",
    "name": "Dignity Health, Yavapai Regional Medical Group - Pediatrics",
    "category": "medical",
@@ -11739,7 +11739,7 @@
    ]
   },
   {
-   "code": "G459",
+   "code": "G00459",
    "slug": "big-dignity-orthopedics-prescott",
    "name": "Dignity Health, Yavapai Regional Medical Group - Orthopedic Surgery",
    "category": "medical",
@@ -11762,7 +11762,7 @@
    ]
   },
   {
-   "code": "G460",
+   "code": "G00460",
    "slug": "big-optima-medical-prescott",
    "name": "Optima Medical - Prescott",
    "category": "medical",
@@ -11784,7 +11784,7 @@
    ]
   },
   {
-   "code": "G461",
+   "code": "G00461",
    "slug": "big-priority-family-medical",
    "name": "Priority Family Medical Clinic",
    "category": "medical",
@@ -11807,7 +11807,7 @@
    ]
   },
   {
-   "code": "G462",
+   "code": "G00462",
    "slug": "big-dignity-primary-care-pv",
    "name": "Dignity Health, Yavapai Regional Medical Group - Primary Care - Prescott Valley",
    "category": "medical",
@@ -11829,7 +11829,7 @@
    ]
   },
   {
-   "code": "G463",
+   "code": "G00463",
    "slug": "big-yavapai-family-medical",
    "name": "Yavapai Family Medical",
    "category": "medical",
@@ -11852,7 +11852,7 @@
    ]
   },
   {
-   "code": "G464",
+   "code": "G00464",
    "slug": "big-optima-medical-pv",
    "name": "Optima Medical - Prescott Valley",
    "category": "medical",
@@ -11875,7 +11875,7 @@
    ]
   },
   {
-   "code": "G465",
+   "code": "G00465",
    "slug": "big-family-first-primary-care",
    "name": "Family First Primary Care (Family 1st Convenient Care)",
    "category": "medical",
@@ -11898,7 +11898,7 @@
    ]
   },
   {
-   "code": "G466",
+   "code": "G00466",
    "slug": "big-hometown-healthcare-pv",
    "name": "Hometown Healthcare",
    "category": "medical",
@@ -11921,7 +11921,7 @@
    ]
   },
   {
-   "code": "G467",
+   "code": "G00467",
    "slug": "big-mingus-mountain-primary-care",
    "name": "Mingus Mountain Primary Care",
    "category": "medical",
@@ -11943,7 +11943,7 @@
    ]
   },
   {
-   "code": "G468",
+   "code": "G00468",
    "slug": "big-gabbert-medical",
    "name": "Gabbert Medical",
    "category": "medical",
@@ -11966,7 +11966,7 @@
    ]
   },
   {
-   "code": "G469",
+   "code": "G00469",
    "slug": "big-payson-christian-clinic",
    "name": "Payson Christian Clinic",
    "category": "medical",
@@ -11989,7 +11989,7 @@
    ]
   },
   {
-   "code": "G470",
+   "code": "G00470",
    "slug": "big-yavapai-apache-health",
    "name": "Yavapai-Apache Nation Health Center",
    "category": "medical",
@@ -12012,7 +12012,7 @@
    ]
   },
   {
-   "code": "G471",
+   "code": "G00471",
    "slug": "big-zia-wellness",
    "name": "Zia Wellness",
    "category": "medical",
@@ -12035,7 +12035,7 @@
    ]
   },
   {
-   "code": "G472",
+   "code": "G00472",
    "slug": "big-community-health-center-yavapai",
    "name": "Community Health Center of Yavapai - Cottonwood",
    "category": "medical",
@@ -12058,7 +12058,7 @@
    ]
   },
   {
-   "code": "G473",
+   "code": "G00473",
    "slug": "big-alpha-medical-cottonwood",
    "name": "Alpha Medical",
    "category": "medical",
@@ -12081,7 +12081,7 @@
    ]
   },
   {
-   "code": "G474",
+   "code": "G00474",
    "slug": "big-nah-pulmonary-cottonwood",
    "name": "Northern Arizona Healthcare Cottonwood Pulmonary Clinic",
    "category": "medical",
@@ -12104,7 +12104,7 @@
    ]
   },
   {
-   "code": "G475",
+   "code": "G00475",
    "slug": "big-nah-ent-cottonwood",
    "name": "Northern Arizona Healthcare Cottonwood ENT Clinic",
    "category": "medical",
@@ -12127,7 +12127,7 @@
    ]
   },
   {
-   "code": "G476",
+   "code": "G00476",
    "slug": "big-sedona-integrative-medical",
    "name": "Sedona Integrative Medical Clinic",
    "category": "medical",
@@ -12150,7 +12150,7 @@
    ]
   },
   {
-   "code": "G477",
+   "code": "G00477",
    "slug": "big-southwest-kidney-cottonwood",
    "name": "Southwest Kidney Institute - Cottonwood",
    "category": "medical",
@@ -12173,7 +12173,7 @@
    ]
   },
   {
-   "code": "G478",
+   "code": "G00478",
    "slug": "big-sedona-regenerative-medicine",
    "name": "Sedona Regenerative Medicine",
    "category": "medical",
@@ -12196,7 +12196,7 @@
    ]
   },
   {
-   "code": "G479",
+   "code": "G00479",
    "slug": "big-revive-iv-cottonwood",
    "name": "Revive IV Therapy & Med Spa",
    "category": "medical",
@@ -12219,7 +12219,7 @@
    ]
   },
   {
-   "code": "G480",
+   "code": "G00480",
    "slug": "big-cottonwood-va-clinic",
    "name": "Cottonwood VA Clinic",
    "category": "medical",
@@ -12242,7 +12242,7 @@
    ]
   },
   {
-   "code": "G481",
+   "code": "G00481",
    "slug": "big-northland-cares",
    "name": "Northland Cares - Cottonwood Clinic",
    "category": "medical",
@@ -12265,7 +12265,7 @@
    ]
   },
   {
-   "code": "G482",
+   "code": "G00482",
    "slug": "big-compass-health-clinic",
    "name": "Compass Health Clinic LLC",
    "category": "medical",
@@ -12288,7 +12288,7 @@
    ]
   },
   {
-   "code": "G483",
+   "code": "G00483",
    "slug": "big-show-low-va-clinic",
    "name": "Show Low VA Clinic",
    "category": "medical",
@@ -12311,7 +12311,7 @@
    ]
   },
   {
-   "code": "G484",
+   "code": "G00484",
    "slug": "big-arizona-kidney-show-low",
    "name": "Arizona Kidney Disease & Hypertension Centers - Show Low",
    "category": "medical",
@@ -12334,7 +12334,7 @@
    ]
   },
   {
-   "code": "G485",
+   "code": "G00485",
    "slug": "big-navajo-county-health",
    "name": "Navajo County Health Department - Show Low Office",
    "category": "medical",
@@ -12357,7 +12357,7 @@
    ]
   },
   {
-   "code": "G486",
+   "code": "G00486",
    "slug": "big-premier-mountain-adult-medicine",
    "name": "Premier Mountain Adult Medicine",
    "category": "medical",
@@ -12380,7 +12380,7 @@
    ]
   },
   {
-   "code": "G487",
+   "code": "G00487",
    "slug": "big-now-mens-health",
    "name": "NOW Men's Health",
    "category": "medical",
@@ -12403,7 +12403,7 @@
    ]
   },
   {
-   "code": "G488",
+   "code": "G00488",
    "slug": "big-city-of-hope-prescott",
    "name": "City of Hope Cancer Center - Prescott",
    "category": "medical",
@@ -12426,7 +12426,7 @@
    ]
   },
   {
-   "code": "G489",
+   "code": "G00489",
    "slug": "big-arizona-dermatology-group",
    "name": "Arizona Dermatology Group - Prescott",
    "category": "medical",
@@ -12449,7 +12449,7 @@
    ]
   },
   {
-   "code": "G490",
+   "code": "G00490",
    "slug": "big-prescott-medical-dermatology",
    "name": "Prescott Medical and Dermatology Group",
    "category": "medical",
@@ -12472,7 +12472,7 @@
    ]
   },
   {
-   "code": "G491",
+   "code": "G00491",
    "slug": "big-chcy-prescott",
    "name": "Community Health Center of Yavapai - Prescott",
    "category": "medical",
@@ -12495,7 +12495,7 @@
    ]
   },
   {
-   "code": "G492",
+   "code": "G00492",
    "slug": "big-now-primary-care",
    "name": "NOW Primary Care",
    "category": "medical",
@@ -12518,7 +12518,7 @@
    ]
   },
   {
-   "code": "G493",
+   "code": "G00493",
    "slug": "big-dignity-physiatry-prescott",
    "name": "Dignity Health, Yavapai Regional Medical Group - Physiatry & Interventional Pain Management",
    "category": "medical",
@@ -12541,7 +12541,7 @@
    ]
   },
   {
-   "code": "G494",
+   "code": "G00494",
    "slug": "big-family-healthcare-clinic-pv",
    "name": "Family Healthcare Clinic",
    "category": "medical",
@@ -12563,7 +12563,7 @@
    ]
   },
   {
-   "code": "G495",
+   "code": "G00495",
    "slug": "big-beginnings-birth",
    "name": "Beginnings Birth & Wellness Center",
    "category": "medical",
@@ -12586,7 +12586,7 @@
    ]
   },
   {
-   "code": "G496",
+   "code": "G00496",
    "slug": "big-granite-orthopaedics",
    "name": "Granite Orthopaedics",
    "category": "medical",
@@ -12609,7 +12609,7 @@
    ]
   },
   {
-   "code": "G497",
+   "code": "G00497",
    "slug": "big-orthopaedic-specialists-central-az",
    "name": "Orthopaedic Specialists of Central Arizona",
    "category": "medical",
@@ -12632,7 +12632,7 @@
    ]
   },
   {
-   "code": "G498",
+   "code": "G00498",
    "slug": "big-granite-orthopaedics-pv",
    "name": "Granite Orthopaedics - Prescott Valley",
    "category": "medical",
@@ -12655,7 +12655,7 @@
    ]
   },
   {
-   "code": "G499",
+   "code": "G00499",
    "slug": "big-southwest-kidney-pv",
    "name": "Southwest Kidney Institute - Prescott Valley",
    "category": "medical",
@@ -12678,7 +12678,7 @@
    ]
   },
   {
-   "code": "G500",
+   "code": "G00500",
    "slug": "big-vein-center-yrmc",
    "name": "The Vein Center at Dignity Health Yavapai Regional Medical Center",
    "category": "medical",
@@ -12701,7 +12701,7 @@
    ]
   },
   {
-   "code": "G501",
+   "code": "G00501",
    "slug": "big-innate-wellness",
    "name": "Innate Wellness & Medical Center",
    "category": "medical",
@@ -12724,7 +12724,7 @@
    ]
   },
   {
-   "code": "G502",
+   "code": "G00502",
    "slug": "big-nimbus-health-prescott",
    "name": "Nimbus Health Prescott",
    "category": "medical",
@@ -12747,7 +12747,7 @@
    ]
   },
   {
-   "code": "G503",
+   "code": "G00503",
    "slug": "big-sirius-health-wellness",
    "name": "SIRIUS Health & Wellness",
    "category": "medical",
@@ -12769,7 +12769,7 @@
    ]
   },
   {
-   "code": "G504",
+   "code": "G00504",
    "slug": "big-natureneuro-clinic",
    "name": "natureneuro clinic",
    "category": "medical",
@@ -12792,7 +12792,7 @@
    ]
   },
   {
-   "code": "G505",
+   "code": "G00505",
    "slug": "big-advantage-primary-health",
    "name": "Advantage Primary Health",
    "category": "medical",
@@ -12815,7 +12815,7 @@
    ]
   },
   {
-   "code": "G506",
+   "code": "G00506",
    "slug": "big-apurva-advanced-medical-care",
    "name": "Apurva Advanced Medical Care",
    "category": "medical",
@@ -12838,7 +12838,7 @@
    ]
   },
   {
-   "code": "G507",
+   "code": "G00507",
    "slug": "big-southwest-behavioral",
    "name": "Southwest Behavioral & Health Services – Aero Outpatient",
    "category": "mental",
@@ -12861,7 +12861,7 @@
    ]
   },
   {
-   "code": "G508",
+   "code": "G00508",
    "slug": "big-mogollon-treatment",
    "name": "Mogollon Treatment Center",
    "category": "mental",
@@ -12883,7 +12883,7 @@
    ]
   },
   {
-   "code": "G509",
+   "code": "G00509",
    "slug": "big-mogollon-residential",
    "name": "Mogollon Residential",
    "category": "mental",
@@ -12906,7 +12906,7 @@
    ]
   },
   {
-   "code": "G510",
+   "code": "G00510",
    "slug": "big-psych-assist",
    "name": "Psych Assist",
    "category": "mental",
@@ -12929,7 +12929,7 @@
    ]
   },
   {
-   "code": "G511",
+   "code": "G00511",
    "slug": "big-community-bridges",
    "name": "Community Bridges",
    "category": "mental",
@@ -12952,7 +12952,7 @@
    ]
   },
   {
-   "code": "G512",
+   "code": "G00512",
    "slug": "big-uturn-for-christ",
    "name": "U-Turn For Christ",
    "category": "mental",
@@ -12975,7 +12975,7 @@
    ]
   },
   {
-   "code": "G513",
+   "code": "G00513",
    "slug": "big-polara-camp-verde",
    "name": "Polara Health – Camp Verde Clinic",
    "category": "mental",
@@ -12997,7 +12997,7 @@
    ]
   },
   {
-   "code": "G514",
+   "code": "G00514",
    "slug": "big-possibilities-counseling",
    "name": "Possibilities Counseling Center",
    "category": "mental",
@@ -13020,7 +13020,7 @@
    ]
   },
   {
-   "code": "G515",
+   "code": "G00515",
    "slug": "big-oak-creek-psychiatric",
    "name": "Oak Creek Psychiatric Nurse Practitioner",
    "category": "mental",
@@ -13043,7 +13043,7 @@
    ]
   },
   {
-   "code": "G516",
+   "code": "G00516",
    "slug": "big-revitalize-ketamine",
    "name": "Revitalize Ketamine Clinic",
    "category": "mental",
@@ -13066,7 +13066,7 @@
    ]
   },
   {
-   "code": "G517",
+   "code": "G00517",
    "slug": "big-spectrum-cottonwood",
    "name": "Spectrum Healthcare Group – Cottonwood",
    "category": "mental",
@@ -13088,7 +13088,7 @@
    ]
   },
   {
-   "code": "G518",
+   "code": "G00518",
    "slug": "big-polara-cottonwood",
    "name": "Polara Health – Cottonwood Clinic",
    "category": "mental",
@@ -13111,7 +13111,7 @@
    ]
   },
   {
-   "code": "G519",
+   "code": "G00519",
    "slug": "big-copper-mountain-counseling",
    "name": "Copper Mountain Counseling & Consulting",
    "category": "mental",
@@ -13134,7 +13134,7 @@
    ]
   },
   {
-   "code": "G520",
+   "code": "G00520",
    "slug": "big-changepoint-show-low",
    "name": "ChangePoint Integrated Health – Show Low Outpatient Clinic",
    "category": "mental",
@@ -13157,7 +13157,7 @@
    ]
   },
   {
-   "code": "G521",
+   "code": "G00521",
    "slug": "big-community-medical-services-show-low",
    "name": "Community Medical Services – Show Low",
    "category": "mental",
@@ -13180,7 +13180,7 @@
    ]
   },
   {
-   "code": "G522",
+   "code": "G00522",
    "slug": "big-nazcare-show-low",
    "name": "NAZCARE – Discovery Wellness Center",
    "category": "mental",
@@ -13203,7 +13203,7 @@
    ]
   },
   {
-   "code": "G523",
+   "code": "G00523",
    "slug": "big-polara-prescott",
    "name": "Polara Health - Prescott",
    "category": "mental",
@@ -13244,7 +13244,7 @@
    ]
   },
   {
-   "code": "G524",
+   "code": "G00524",
    "slug": "big-sunstone-counseling",
    "name": "Sunstone Counseling and Coaching Services",
    "category": "mental",
@@ -13267,7 +13267,7 @@
    ]
   },
   {
-   "code": "G525",
+   "code": "G00525",
    "slug": "big-polara-crisis-unit",
    "name": "Polara Health - Crisis Stabilization Unit",
    "category": "mental",
@@ -13290,7 +13290,7 @@
    ]
   },
   {
-   "code": "G526",
+   "code": "G00526",
    "slug": "big-polara-windhaven",
    "name": "Polara Health - Windhaven Center",
    "category": "mental",
@@ -13313,7 +13313,7 @@
    ]
   },
   {
-   "code": "G527",
+   "code": "G00527",
    "slug": "big-southwest-behavioral-pv",
    "name": "Southwest Behavioral & Health Services - Prescott Valley Outpatient",
    "category": "mental",
@@ -13335,7 +13335,7 @@
    ]
   },
   {
-   "code": "G528",
+   "code": "G00528",
    "slug": "big-pronghorn-psychiatry",
    "name": "Pronghorn Psychiatry (StoneRidge Centers)",
    "category": "mental",
@@ -13358,7 +13358,7 @@
    ]
   },
   {
-   "code": "G529",
+   "code": "G00529",
    "slug": "big-eros-counseling",
    "name": "EROS Couples & Relationship Therapy",
    "category": "mental",
@@ -13381,7 +13381,7 @@
    ]
   },
   {
-   "code": "G530",
+   "code": "G00530",
    "slug": "big-red-mountain-sedona",
    "name": "Red Mountain Sedona",
    "category": "mental",
@@ -13404,7 +13404,7 @@
    ]
   },
   {
-   "code": "G531",
+   "code": "G00531",
    "slug": "big-alternative-to-meds-sedona",
    "name": "Alternative to Meds Center (ATMC)",
    "category": "mental",
@@ -13427,7 +13427,7 @@
    ]
   },
   {
-   "code": "G532",
+   "code": "G00532",
    "slug": "big-tribe-wellness",
    "name": "Tribe Wellness Group",
    "category": "mental",
@@ -13450,7 +13450,7 @@
    ]
   },
   {
-   "code": "G533",
+   "code": "G00533",
    "slug": "big-nazcare-serenity-circle",
    "name": "NAZCARE - Serenity Circle Wellness Center",
    "category": "mental",
@@ -13473,7 +13473,7 @@
    ]
   },
   {
-   "code": "G534",
+   "code": "G00534",
    "slug": "big-recovery-clinic-cottonwood",
    "name": "Recovery Clinic at Northern Arizona Healthcare - Cottonwood",
    "category": "mental",
@@ -13496,7 +13496,7 @@
    ]
   },
   {
-   "code": "G535",
+   "code": "G00535",
    "slug": "big-tamara-garden-counseling",
    "name": "Tamara Garden Counseling",
    "category": "mental",
@@ -13519,7 +13519,7 @@
    ]
   },
   {
-   "code": "G536",
+   "code": "G00536",
    "slug": "big-juniper-campbell",
    "name": "Juniper Campbell",
    "category": "mental",
@@ -13542,7 +13542,7 @@
    ]
   },
   {
-   "code": "G537",
+   "code": "G00537",
    "slug": "big-patricia-cavanagh",
    "name": "Patricia Cavanagh",
    "category": "mental",
@@ -13565,7 +13565,7 @@
    ]
   },
   {
-   "code": "G538",
+   "code": "G00538",
    "slug": "big-sedona-integrative-therapy",
    "name": "Sedona Integrative Therapy",
    "category": "mental",
@@ -13588,7 +13588,7 @@
    ]
   },
   {
-   "code": "G539",
+   "code": "G00539",
    "slug": "big-marigold-counseling",
    "name": "Marigold Counseling Co.",
    "category": "mental",
@@ -13611,7 +13611,7 @@
    ]
   },
   {
-   "code": "G540",
+   "code": "G00540",
    "slug": "big-white-mountain-counseling",
    "name": "White Mountain Counseling",
    "category": "mental",
@@ -13634,7 +13634,7 @@
    ]
   },
   {
-   "code": "G541",
+   "code": "G00541",
    "slug": "big-elevate-mental-health",
    "name": "Elevate Mental Health - Show Low",
    "category": "mental",
@@ -13657,7 +13657,7 @@
    ]
   },
   {
-   "code": "G542",
+   "code": "G00542",
    "slug": "big-ponderosa-counseling",
    "name": "Ponderosa Counseling",
    "category": "mental",
@@ -13680,7 +13680,7 @@
    ]
   },
   {
-   "code": "G543",
+   "code": "G00543",
    "slug": "big-colibri-counseling",
    "name": "Colibri Counseling & Consulting, PLLC",
    "category": "mental",
@@ -13703,7 +13703,7 @@
    ]
   },
   {
-   "code": "G544",
+   "code": "G00544",
    "slug": "big-regency-recovery",
    "name": "Regency Recovery and Wellness Center",
    "category": "mental",
@@ -13726,7 +13726,7 @@
    ]
   },
   {
-   "code": "G545",
+   "code": "G00545",
    "slug": "big-nazcare-new-hope",
    "name": "NAZCARE - New Hope Wellness Center",
    "category": "mental",
@@ -13749,7 +13749,7 @@
    ]
   },
   {
-   "code": "G546",
+   "code": "G00546",
    "slug": "big-silver-sands-recovery",
    "name": "Silver Sands Recovery",
    "category": "mental",
@@ -13772,7 +13772,7 @@
    ]
   },
   {
-   "code": "G547",
+   "code": "G00547",
    "slug": "big-royal-life-seaglass",
    "name": "Royal Life Centers at Seaglass",
    "category": "mental",
@@ -13795,7 +13795,7 @@
    ]
   },
   {
-   "code": "G548",
+   "code": "G00548",
    "slug": "big-viewpoint-dual-recovery",
    "name": "Viewpoint Dual Recovery Center",
    "category": "mental",
@@ -13818,7 +13818,7 @@
    ]
   },
   {
-   "code": "G549",
+   "code": "G00549",
    "slug": "big-holdfast-recovery",
    "name": "Holdfast Recovery",
    "category": "mental",
@@ -13841,7 +13841,7 @@
    ]
   },
   {
-   "code": "G550",
+   "code": "G00550",
    "slug": "big-recovery-in-the-pines",
    "name": "Recovery in the Pines",
    "category": "mental",
@@ -13864,7 +13864,7 @@
    ]
   },
   {
-   "code": "G551",
+   "code": "G00551",
    "slug": "big-royal-life-detox",
    "name": "Royal Life Detox",
    "category": "mental",
@@ -13887,7 +13887,7 @@
    ]
   },
   {
-   "code": "G552",
+   "code": "G00552",
    "slug": "big-horizons-healing-center",
    "name": "Horizons Healing Center",
    "category": "mental",
@@ -13910,7 +13910,7 @@
    ]
   },
   {
-   "code": "G553",
+   "code": "G00553",
    "slug": "big-northern-arizona-trauma-institute",
    "name": "Northern Arizona Trauma Institute",
    "category": "mental",
@@ -13933,7 +13933,7 @@
    ]
   },
   {
-   "code": "G554",
+   "code": "G00554",
    "slug": "big-resilient-brain-prescott",
    "name": "Resilient Brain Prescott (Angela Seesholtz Counseling and Neurofeedback)",
    "category": "mental",
@@ -13956,7 +13956,7 @@
    ]
   },
   {
-   "code": "G555",
+   "code": "G00555",
    "slug": "big-howe-psychology",
    "name": "Dr. Howe Psychology Prescott",
    "category": "mental",
@@ -13979,7 +13979,7 @@
    ]
   },
   {
-   "code": "G556",
+   "code": "G00556",
    "slug": "big-now-mental-health",
    "name": "NOW Mental Health",
    "category": "mental",
@@ -14002,7 +14002,7 @@
    ]
   },
   {
-   "code": "G557",
+   "code": "G00557",
    "slug": "big-thundermaker-wellness",
    "name": "Thundermaker Wellness",
    "category": "mental",
@@ -14025,7 +14025,7 @@
    ]
   },
   {
-   "code": "G558",
+   "code": "G00558",
    "slug": "big-prescott-vet-center",
    "name": "Prescott Vet Center",
    "category": "mental",
@@ -14048,7 +14048,7 @@
    ]
   },
   {
-   "code": "G559",
+   "code": "G00559",
    "slug": "big-joinery-therapy",
    "name": "Joinery Therapy",
    "category": "mental",
@@ -14071,7 +14071,7 @@
    ]
   },
   {
-   "code": "G560",
+   "code": "G00560",
    "slug": "big-prescott-counseling",
    "name": "Prescott Counseling",
    "category": "mental",
@@ -14094,7 +14094,7 @@
    ]
   },
   {
-   "code": "G561",
+   "code": "G00561",
    "slug": "big-mcloughlin-counseling",
    "name": "McLoughlin Counseling Group",
    "category": "mental",
@@ -14117,7 +14117,7 @@
    ]
   },
   {
-   "code": "G562",
+   "code": "G00562",
    "slug": "big-bilbray-counseling",
    "name": "Bilbray Counseling Services",
    "category": "mental",
@@ -14140,7 +14140,7 @@
    ]
   },
   {
-   "code": "G563",
+   "code": "G00563",
    "slug": "big-sun-integrated-care",
    "name": "Sun Integrated Care",
    "category": "mental",
@@ -14163,7 +14163,7 @@
    ]
   },
   {
-   "code": "G564",
+   "code": "G00564",
    "slug": "big-susan-drysdale",
    "name": "Susan Drysdale, PhD",
    "category": "mental",
@@ -14186,7 +14186,7 @@
    ]
   },
   {
-   "code": "G565",
+   "code": "G00565",
    "slug": "big-mountain-view-mhpc",
    "name": "Mountain View Mental Health and Primary Care",
    "category": "mental",
@@ -14209,7 +14209,7 @@
    ]
   },
   {
-   "code": "G566",
+   "code": "G00566",
    "slug": "big-wholemind-healing",
    "name": "WholeMind Healing Pathways",
    "category": "mental",
@@ -14232,7 +14232,7 @@
    ]
   },
   {
-   "code": "G567",
+   "code": "G00567",
    "slug": "big-peace-love-happiness-counseling",
    "name": "Peace, Love & Happiness Counseling of Arizona",
    "category": "mental",
@@ -14255,7 +14255,7 @@
    ]
   },
   {
-   "code": "G568",
+   "code": "G00568",
    "slug": "big-streamline-professional-counseling",
    "name": "Streamline Professional Counseling",
    "category": "mental",
@@ -14278,7 +14278,7 @@
    ]
   },
   {
-   "code": "G569",
+   "code": "G00569",
    "slug": "big-psychiatric-services-prescott",
    "name": "Psychiatric Services Of Prescott",
    "category": "mental",
@@ -14301,7 +14301,7 @@
    ]
   },
   {
-   "code": "G570",
+   "code": "G00570",
    "slug": "big-haven-camp-verde",
    "name": "Haven of Camp Verde",
    "category": "nursing",
@@ -14324,7 +14324,7 @@
    ]
   },
   {
-   "code": "G571",
+   "code": "G00571",
    "slug": "big-payson-care-center",
    "name": "Payson Care Center",
    "category": "nursing",
@@ -14347,7 +14347,7 @@
    ]
   },
   {
-   "code": "G572",
+   "code": "G00572",
    "slug": "big-rim-country-health",
    "name": "Rim Country Health & Rehabilitation",
    "category": "nursing",
@@ -14370,7 +14370,7 @@
    ]
   },
   {
-   "code": "G573",
+   "code": "G00573",
    "slug": "big-ingecare-camp-verde",
    "name": "IngeCare Assisted Living",
    "category": "nursing",
@@ -14393,7 +14393,7 @@
    ]
   },
   {
-   "code": "G574",
+   "code": "G00574",
    "slug": "big-haven-cottonwood",
    "name": "Haven Health Cottonwood",
    "category": "nursing",
@@ -14416,7 +14416,7 @@
    ]
   },
   {
-   "code": "G575",
+   "code": "G00575",
    "slug": "big-best-of-europe",
    "name": "Best of Europe Adult Care Home",
    "category": "nursing",
@@ -14438,7 +14438,7 @@
    ]
   },
   {
-   "code": "G576",
+   "code": "G00576",
    "slug": "big-prescott-village-nursing",
    "name": "Prescott Village Nursing & Rehabilitation",
    "category": "nursing",
@@ -14461,7 +14461,7 @@
    ]
   },
   {
-   "code": "G577",
+   "code": "G00577",
    "slug": "big-granite-creek-rehab",
    "name": "Granite Creek Health and Rehabilitation Center",
    "category": "nursing",
@@ -14484,7 +14484,7 @@
    ]
   },
   {
-   "code": "G578",
+   "code": "G00578",
    "slug": "big-haven-health-prescott",
    "name": "Haven Health Prescott",
    "category": "nursing",
@@ -14507,7 +14507,7 @@
    ]
   },
   {
-   "code": "G579",
+   "code": "G00579",
    "slug": "big-margaret-morris-center",
    "name": "Margaret T. Morris Center",
    "category": "nursing",
@@ -14530,7 +14530,7 @@
    ]
   },
   {
-   "code": "G580",
+   "code": "G00580",
    "slug": "big-mountain-view-manor",
    "name": "Mountain View Manor",
    "category": "nursing",
@@ -14553,7 +14553,7 @@
    ]
   },
   {
-   "code": "G581",
+   "code": "G00581",
    "slug": "big-icare-adult-day-center",
    "name": "iCARE Adult Day Center",
    "category": "nursing",
@@ -14576,7 +14576,7 @@
    ]
   },
   {
-   "code": "G582",
+   "code": "G00582",
    "slug": "big-prescott-valley-nursing",
    "name": "Prescott Valley Nursing & Rehabilitation",
    "category": "nursing",
@@ -14599,7 +14599,7 @@
    ]
   },
   {
-   "code": "G583",
+   "code": "G00583",
    "slug": "big-banner-physical-therapy",
    "name": "Banner Physical Therapy",
    "category": "physical",
@@ -14622,7 +14622,7 @@
    ]
   },
   {
-   "code": "G584",
+   "code": "G00584",
    "slug": "big-payson-physical-therapy",
    "name": "Payson Physical Therapy",
    "category": "physical",
@@ -14645,7 +14645,7 @@
    ]
   },
   {
-   "code": "G585",
+   "code": "G00585",
    "slug": "big-central-arizona-pt",
    "name": "Central Arizona Sports and Physical Therapy",
    "category": "physical",
@@ -14667,7 +14667,7 @@
    ]
   },
   {
-   "code": "G586",
+   "code": "G00586",
    "slug": "big-diamond-d-rehab",
    "name": "Diamond D Rehab, Fitness and Wellness",
    "category": "physical",
@@ -14690,7 +14690,7 @@
    ]
   },
   {
-   "code": "G587",
+   "code": "G00587",
    "slug": "big-sedona-physical-therapy",
    "name": "Sedona Physical Therapy / Lebec Physical Therapy",
    "category": "physical",
@@ -14713,7 +14713,7 @@
    ]
   },
   {
-   "code": "G588",
+   "code": "G00588",
    "slug": "big-matsuoka-mfr",
    "name": "Matsuoka MFR Physical Therapy",
    "category": "physical",
@@ -14735,7 +14735,7 @@
    ]
   },
   {
-   "code": "G589",
+   "code": "G00589",
    "slug": "big-arete-rehab",
    "name": "Arete Rehab",
    "category": "physical",
@@ -14758,7 +14758,7 @@
    ]
   },
   {
-   "code": "G590",
+   "code": "G00590",
    "slug": "big-function-room",
    "name": "The Function Room PT",
    "category": "physical",
@@ -14781,7 +14781,7 @@
    ]
   },
   {
-   "code": "G591",
+   "code": "G00591",
    "slug": "big-precision-physical-therapy",
    "name": "Precision Physical Therapy",
    "category": "physical",
@@ -14803,7 +14803,7 @@
    ]
   },
   {
-   "code": "G592",
+   "code": "G00592",
    "slug": "big-alpha-omega-pt",
    "name": "Alpha and Omega Physical Therapy",
    "category": "physical",
@@ -14826,7 +14826,7 @@
    ]
   },
   {
-   "code": "G593",
+   "code": "G00593",
    "slug": "big-white-mountain-pt",
    "name": "White Mountain Physical Therapy",
    "category": "physical",
@@ -14849,7 +14849,7 @@
    ]
   },
   {
-   "code": "G594",
+   "code": "G00594",
    "slug": "big-backways-physical-therapy",
    "name": "Backway's Physical Therapy",
    "category": "physical",
@@ -14872,7 +14872,7 @@
    ]
   },
   {
-   "code": "G595",
+   "code": "G00595",
    "slug": "big-permar-physical-therapy",
    "name": "Permar Physical Therapy",
    "category": "physical",
@@ -14895,7 +14895,7 @@
    ]
   },
   {
-   "code": "G596",
+   "code": "G00596",
    "slug": "big-center-for-physical-excellence",
    "name": "Center for Physical Excellence",
    "category": "physical",
@@ -14918,7 +14918,7 @@
    ]
   },
   {
-   "code": "G597",
+   "code": "G00597",
    "slug": "big-canyon-physical-therapy",
    "name": "Canyon Physical Therapy & Aquatic Rehabilitation",
    "category": "physical",
@@ -14941,7 +14941,7 @@
    ]
   },
   {
-   "code": "G598",
+   "code": "G00598",
    "slug": "big-entirecare-camp-verde",
    "name": "EntireCare Rehab & Sports Medicine - Camp Verde",
    "category": "physical",
@@ -14964,7 +14964,7 @@
    ]
   },
   {
-   "code": "G599",
+   "code": "G00599",
    "slug": "big-therapy-on-the-rocks",
    "name": "Therapy on the Rocks - Myofascial Release Treatment Center",
    "category": "physical",
@@ -14987,7 +14987,7 @@
    ]
   },
   {
-   "code": "G600",
+   "code": "G00600",
    "slug": "big-entirecare-sedona",
    "name": "EntireCare Rehab & Sports Medicine - Sedona",
    "category": "physical",
@@ -15019,7 +15019,7 @@
    ]
   },
   {
-   "code": "G601",
+   "code": "G00601",
    "slug": "big-hendryx-physical-therapy",
    "name": "Sedona Physical Therapy - Jody Hendryx, PT (Manzanita Drive)",
    "category": "physical",
@@ -15042,7 +15042,7 @@
    ]
   },
   {
-   "code": "G602",
+   "code": "G00602",
    "slug": "big-praypt-sedona",
    "name": "PrayPT (Prayerful Physical Therapy & Epigenetics)",
    "category": "physical",
@@ -15065,7 +15065,7 @@
    ]
   },
   {
-   "code": "G603",
+   "code": "G00603",
    "slug": "big-p3-physical-therapy",
    "name": "P3 Physical Therapy & Performance",
    "category": "physical",
@@ -15088,7 +15088,7 @@
    ]
   },
   {
-   "code": "G604",
+   "code": "G00604",
    "slug": "big-entirecare-cottonwood",
    "name": "EntireCare Rehab & Sports Medicine - Cottonwood",
    "category": "physical",
@@ -15111,7 +15111,7 @@
    ]
   },
   {
-   "code": "G605",
+   "code": "G00605",
    "slug": "big-prohealth-chiropractic-show-low",
    "name": "PROHEALTH Chiropractic & Rehab Center",
    "category": "physical",
@@ -15133,7 +15133,7 @@
    ]
   },
   {
-   "code": "G606",
+   "code": "G00606",
    "slug": "big-azopt-prescott",
    "name": "AzOPT - Arizona Orthopedic Physical Therapy, Prescott",
    "category": "physical",
@@ -15156,7 +15156,7 @@
    ]
   },
   {
-   "code": "G607",
+   "code": "G00607",
    "slug": "big-peterson-physical-therapy",
    "name": "Peterson Physical Therapy",
    "category": "physical",
@@ -15179,7 +15179,7 @@
    ]
   },
   {
-   "code": "G608",
+   "code": "G00608",
    "slug": "big-chain-reaction-pt",
    "name": "Chain Reaction Physical Therapy",
    "category": "physical",
@@ -15202,7 +15202,7 @@
    ]
   },
   {
-   "code": "G609",
+   "code": "G00609",
    "slug": "big-encompass-physical-therapy",
    "name": "Encompass Physical Therapy",
    "category": "physical",
@@ -15225,7 +15225,7 @@
    ]
   },
   {
-   "code": "G610",
+   "code": "G00610",
    "slug": "big-mckinney-physical-therapy",
    "name": "McKinney Physical Therapy",
    "category": "physical",
@@ -15248,7 +15248,7 @@
    ]
   },
   {
-   "code": "G611",
+   "code": "G00611",
    "slug": "big-desert-peak-physical-therapy",
    "name": "Desert Peak Physical Therapy, PLLC",
    "category": "physical",
@@ -15271,7 +15271,7 @@
    ]
   },
   {
-   "code": "G612",
+   "code": "G00612",
    "slug": "big-banner-sameday",
    "name": "Banner Same-Day Care",
    "category": "urgent",
@@ -15302,7 +15302,7 @@
    ]
   },
   {
-   "code": "G613",
+   "code": "G00613",
    "slug": "big-payson-walkin",
    "name": "Payson Walk-In Clinic",
    "category": "urgent",
@@ -15324,7 +15324,7 @@
    ]
   },
   {
-   "code": "G614",
+   "code": "G00614",
    "slug": "big-nextcare",
    "name": "NextCare Urgent Care",
    "category": "urgent",
@@ -15365,7 +15365,7 @@
    ]
   },
   {
-   "code": "G615",
+   "code": "G00615",
    "slug": "big-nextcare-sedona",
    "name": "NextCare Urgent Care - Sedona",
    "category": "urgent",
@@ -15388,7 +15388,7 @@
    ]
   },
   {
-   "code": "G616",
+   "code": "G00616",
    "slug": "big-nextcare-prescott",
    "name": "NextCare Urgent Care - Prescott",
    "category": "urgent",
@@ -15411,7 +15411,7 @@
    ]
   },
   {
-   "code": "G617",
+   "code": "G00617",
    "slug": "big-payson-eye-care",
    "name": "Payson Eye Care Center",
    "category": "vision",
@@ -15434,7 +15434,7 @@
    ]
   },
   {
-   "code": "G618",
+   "code": "G00618",
    "slug": "big-risser-thomas-eye",
    "name": "Risser Thomas Eye Clinic",
    "category": "vision",
@@ -15457,7 +15457,7 @@
    ]
   },
   {
-   "code": "G619",
+   "code": "G00619",
    "slug": "big-alpine-optical",
    "name": "Alpine Optical",
    "category": "vision",
@@ -15479,7 +15479,7 @@
    ]
   },
   {
-   "code": "G620",
+   "code": "G00620",
    "slug": "big-walmart-vision",
    "name": "Walmart Vision & Glasses",
    "category": "vision",
@@ -15502,7 +15502,7 @@
    ]
   },
   {
-   "code": "G621",
+   "code": "G00621",
    "slug": "big-camp-verde-eye-care",
    "name": "Camp Verde Eye Care",
    "category": "vision",
@@ -15524,7 +15524,7 @@
    ]
   },
   {
-   "code": "G622",
+   "code": "G00622",
    "slug": "big-sedona-eye-care",
    "name": "Sedona Eye Care",
    "category": "vision",
@@ -15547,7 +15547,7 @@
    ]
   },
   {
-   "code": "G623",
+   "code": "G00623",
    "slug": "big-barnet-dulaney-sedona",
    "name": "Barnet Dulaney Perkins Eye Center – Sedona Surgery Center",
    "category": "vision",
@@ -15570,7 +15570,7 @@
    ]
   },
   {
-   "code": "G624",
+   "code": "G00624",
    "slug": "big-eye-boutique-sedona",
    "name": "Eye Boutique of Sedona",
    "category": "vision",
@@ -15593,7 +15593,7 @@
    ]
   },
   {
-   "code": "G625",
+   "code": "G00625",
    "slug": "big-southwestern-eye-cottonwood",
    "name": "Southwestern Eye Center – Cottonwood",
    "category": "vision",
@@ -15616,7 +15616,7 @@
    ]
   },
   {
-   "code": "G626",
+   "code": "G00626",
    "slug": "big-fornara-eye-center",
    "name": "Fornara Eye Center",
    "category": "vision",
@@ -15639,7 +15639,7 @@
    ]
   },
   {
-   "code": "G627",
+   "code": "G00627",
    "slug": "big-vue-optical",
    "name": "Vue Optical",
    "category": "vision",
@@ -15661,7 +15661,7 @@
    ]
   },
   {
-   "code": "G628",
+   "code": "G00628",
    "slug": "big-walmart-vision-cottonwood",
    "name": "Walmart Vision & Glasses – Cottonwood",
    "category": "vision",
@@ -15683,7 +15683,7 @@
    ]
   },
   {
-   "code": "G629",
+   "code": "G00629",
    "slug": "big-barnet-dulaney-show-low",
    "name": "Barnet Dulaney Perkins Eye Center – Show Low",
    "category": "vision",
@@ -15706,7 +15706,7 @@
    ]
   },
   {
-   "code": "G630",
+   "code": "G00630",
    "slug": "big-joshua-lewis-od",
    "name": "Joshua Lewis, OD",
    "category": "vision",
@@ -15728,7 +15728,7 @@
    ]
   },
   {
-   "code": "G631",
+   "code": "G00631",
    "slug": "big-walmart-vision-show-low",
    "name": "Walmart Vision & Glasses – Show Low",
    "category": "vision",
@@ -15751,7 +15751,7 @@
    ]
   },
   {
-   "code": "G632",
+   "code": "G00632",
    "slug": "big-rummel-eye-care",
    "name": "Rummel Eye Care",
    "category": "vision",
@@ -15774,7 +15774,7 @@
    ]
   },
   {
-   "code": "G633",
+   "code": "G00633",
    "slug": "big-premier-eye-center",
    "name": "Premier Eye Center",
    "category": "vision",
@@ -15797,7 +15797,7 @@
    ]
   },
   {
-   "code": "G634",
+   "code": "G00634",
    "slug": "big-geiler-eyecare",
    "name": "Geiler Eyecare",
    "category": "vision",
@@ -15820,7 +15820,7 @@
    ]
   },
   {
-   "code": "G635",
+   "code": "G00635",
    "slug": "big-associated-retina-consultants",
    "name": "Associated Retina Consultants - Prescott",
    "category": "vision",
@@ -15843,7 +15843,7 @@
    ]
   },
   {
-   "code": "G636",
+   "code": "G00636",
    "slug": "big-prescott-valley-eye-care",
    "name": "Prescott Valley Eye Care",
    "category": "vision",
@@ -15866,7 +15866,7 @@
    ]
   },
   {
-   "code": "G637",
+   "code": "G00637",
    "slug": "big-yavapai-eye-care",
    "name": "Yavapai Eye Care",
    "category": "vision",
@@ -15889,7 +15889,7 @@
    ]
   },
   {
-   "code": "G638",
+   "code": "G00638",
    "slug": "big-nationwide-vision-pv",
    "name": "Nationwide Vision - Prescott Valley",
    "category": "vision",
@@ -15912,7 +15912,7 @@
    ]
   },
   {
-   "code": "G639",
+   "code": "G00639",
    "slug": "big-rummel-eye-care-pv",
    "name": "Rummel Eye Care - Prescott Valley",
    "category": "vision",
@@ -15934,7 +15934,7 @@
    ]
   },
   {
-   "code": "G640",
+   "code": "G00640",
    "slug": "big-kokopelli-eye-care",
    "name": "Kokopelli Eye Care Surgery Center",
    "category": "vision",
@@ -15956,7 +15956,7 @@
    ]
   },
   {
-   "code": "G641",
+   "code": "G00641",
    "slug": "big-retinal-consultants-prescott",
    "name": "Retinal Consultants of Arizona - Prescott",
    "category": "vision",
@@ -15979,7 +15979,7 @@
    ]
   },
   {
-   "code": "G642",
+   "code": "G00642",
    "slug": "big-eye-clinic-cottonwood",
    "name": "The Eye Clinic - Dr. Farshid Paydar",
    "category": "vision",
@@ -16002,7 +16002,7 @@
    ]
   },
   {
-   "code": "G643",
+   "code": "G00643",
    "slug": "big-mm-eye-institute",
    "name": "M&M Eye Institute",
    "category": "vision",
@@ -16025,7 +16025,7 @@
    ]
   },
   {
-   "code": "G644",
+   "code": "G00644",
    "slug": "big-nationwide-vision-show-low",
    "name": "Nationwide Vision - Show Low",
    "category": "vision",
@@ -16048,7 +16048,7 @@
    ]
   },
   {
-   "code": "G645",
+   "code": "G00645",
    "slug": "big-yavapai-advanced-vision",
    "name": "Yavapai Advanced Vision Center",
    "category": "vision",
@@ -16070,7 +16070,7 @@
    ]
   },
   {
-   "code": "G646",
+   "code": "G00646",
    "slug": "big-williams-eye-care",
    "name": "Williams Eye Care Group",
    "category": "vision",
@@ -16093,7 +16093,7 @@
    ]
   },
   {
-   "code": "G647",
+   "code": "G00647",
    "slug": "big-triton-eye-care",
    "name": "Triton Eye Care",
    "category": "vision",
@@ -16116,7 +16116,7 @@
    ]
   },
   {
-   "code": "G648",
+   "code": "G00648",
    "slug": "big-willer-optometry",
    "name": "Willer Optometry",
    "category": "vision",
@@ -16139,7 +16139,7 @@
    ]
   },
   {
-   "code": "G649",
+   "code": "G00649",
    "slug": "big-walmart-vision-prescott",
    "name": "Walmart Vision & Glasses - Prescott",
    "category": "vision",
@@ -16162,7 +16162,7 @@
    ]
   },
   {
-   "code": "G650",
+   "code": "G00650",
    "slug": "big-mm-eye-prescott-valley",
    "name": "M&M Eye Institute - Prescott Valley",
    "category": "vision",
@@ -16185,7 +16185,7 @@
    ]
   },
   {
-   "code": "G651",
+   "code": "G00651",
    "slug": "big-mohave-eye-prescott",
    "name": "Mohave Eye Center - Prescott",
    "category": "vision",
@@ -16208,7 +16208,7 @@
    ]
   },
   {
-   "code": "G652",
+   "code": "G00652",
    "slug": "big-starbucks-payson",
    "name": "Starbucks",
    "category": "empire",
@@ -16239,7 +16239,7 @@
    ]
   },
   {
-   "code": "G653",
+   "code": "G00653",
    "slug": "big-mcdonalds-payson",
    "name": "McDonald's",
    "category": "empire",
@@ -16260,7 +16260,7 @@
    ]
   },
   {
-   "code": "G654",
+   "code": "G00654",
    "slug": "big-burger-king-payson",
    "name": "Burger King",
    "category": "empire",
@@ -16281,7 +16281,7 @@
    ]
   },
   {
-   "code": "G655",
+   "code": "G00655",
    "slug": "big-wendys-payson",
    "name": "Wendy's",
    "category": "empire",
@@ -16302,7 +16302,7 @@
    ]
   },
   {
-   "code": "G656",
+   "code": "G00656",
    "slug": "big-taco-bell-payson",
    "name": "Taco Bell",
    "category": "empire",
@@ -16323,7 +16323,7 @@
    ]
   },
   {
-   "code": "G657",
+   "code": "G00657",
    "slug": "big-subway-payson",
    "name": "Subway",
    "category": "empire",
@@ -16353,7 +16353,7 @@
    ]
   },
   {
-   "code": "G658",
+   "code": "G00658",
    "slug": "big-dairy-queen-payson",
    "name": "Dairy Queen",
    "category": "empire",
@@ -16374,7 +16374,7 @@
    ]
   },
   {
-   "code": "G659",
+   "code": "G00659",
    "slug": "big-jack-in-the-box-payson",
    "name": "Jack in the Box",
    "category": "empire",
@@ -16395,7 +16395,7 @@
    ]
   },
   {
-   "code": "G660",
+   "code": "G00660",
    "slug": "big-arbys-payson",
    "name": "Arby's",
    "category": "empire",
@@ -16416,7 +16416,7 @@
    ]
   },
   {
-   "code": "G661",
+   "code": "G00661",
    "slug": "big-jimmy-johns-payson",
    "name": "Jimmy John's",
    "category": "empire",
@@ -16437,7 +16437,7 @@
    ]
   },
   {
-   "code": "G662",
+   "code": "G00662",
    "slug": "big-chipotle-mexican-grill-payson",
    "name": "Chipotle Mexican Grill",
    "category": "empire",
@@ -16458,7 +16458,7 @@
    ]
   },
   {
-   "code": "G663",
+   "code": "G00663",
    "slug": "big-culvers-payson",
    "name": "Culver's",
    "category": "empire",
@@ -16479,7 +16479,7 @@
    ]
   },
   {
-   "code": "G664",
+   "code": "G00664",
    "slug": "big-dominos-pizza-payson",
    "name": "Domino's Pizza",
    "category": "empire",
@@ -16500,7 +16500,7 @@
    ]
   },
   {
-   "code": "G665",
+   "code": "G00665",
    "slug": "big-pizza-hut-payson",
    "name": "Pizza Hut",
    "category": "empire",
@@ -16521,7 +16521,7 @@
    ]
   },
   {
-   "code": "G666",
+   "code": "G00666",
    "slug": "big-dennys-payson",
    "name": "Denny's",
    "category": "empire",
@@ -16542,7 +16542,7 @@
    ]
   },
   {
-   "code": "G667",
+   "code": "G00667",
    "slug": "big-chilis-grill-bar-payson",
    "name": "Chili's Grill & Bar",
    "category": "empire",
@@ -16563,7 +16563,7 @@
    ]
   },
   {
-   "code": "G668",
+   "code": "G00668",
    "slug": "big-bashas-payson",
    "name": "Bashas'",
    "category": "empire",
@@ -16584,7 +16584,7 @@
    ]
   },
   {
-   "code": "G669",
+   "code": "G00669",
    "slug": "big-walgreens-payson",
    "name": "Walgreens",
    "category": "empire",
@@ -16605,7 +16605,7 @@
    ]
   },
   {
-   "code": "G670",
+   "code": "G00670",
    "slug": "big-dollar-general-payson",
    "name": "Dollar General",
    "category": "empire",
@@ -16626,7 +16626,7 @@
    ]
   },
   {
-   "code": "G671",
+   "code": "G00671",
    "slug": "big-dollar-tree-payson",
    "name": "Dollar Tree",
    "category": "empire",
@@ -16647,7 +16647,7 @@
    ]
   },
   {
-   "code": "G672",
+   "code": "G00672",
    "slug": "big-harbor-freight-tools-payson",
    "name": "Harbor Freight Tools",
    "category": "empire",
@@ -16668,7 +16668,7 @@
    ]
   },
   {
-   "code": "G673",
+   "code": "G00673",
    "slug": "big-petsmart-payson",
    "name": "PetSmart",
    "category": "empire",
@@ -16689,7 +16689,7 @@
    ]
   },
   {
-   "code": "G674",
+   "code": "G00674",
    "slug": "big-bealls-outlet-payson",
    "name": "Bealls Outlet",
    "category": "empire",
@@ -16710,7 +16710,7 @@
    ]
   },
   {
-   "code": "G675",
+   "code": "G00675",
    "slug": "big-circle-k-payson",
    "name": "Circle K",
    "category": "empire",
@@ -16731,7 +16731,7 @@
    ]
   },
   {
-   "code": "G676",
+   "code": "G00676",
    "slug": "big-speedway-payson",
    "name": "Speedway",
    "category": "empire",
@@ -16760,7 +16760,7 @@
    ]
   },
   {
-   "code": "G677",
+   "code": "G00677",
    "slug": "big-maverik-payson",
    "name": "Maverik",
    "category": "empire",
@@ -16781,7 +16781,7 @@
    ]
   },
   {
-   "code": "G678",
+   "code": "G00678",
    "slug": "big-chevron-payson",
    "name": "Chevron",
    "category": "empire",
@@ -16802,7 +16802,7 @@
    ]
   },
   {
-   "code": "G679",
+   "code": "G00679",
    "slug": "big-verizon-payson",
    "name": "Verizon",
    "category": "empire",
@@ -16823,7 +16823,7 @@
    ]
   },
   {
-   "code": "G680",
+   "code": "G00680",
    "slug": "big-t-mobile-payson",
    "name": "T-Mobile",
    "category": "empire",
@@ -16844,7 +16844,7 @@
    ]
   },
   {
-   "code": "G681",
+   "code": "G00681",
    "slug": "big-cricket-wireless-payson",
    "name": "Cricket Wireless",
    "category": "empire",
@@ -16865,7 +16865,7 @@
    ]
   },
   {
-   "code": "G682",
+   "code": "G00682",
    "slug": "big-big-o-tires-payson",
    "name": "Big O Tires",
    "category": "empire",
@@ -16886,7 +16886,7 @@
    ]
   },
   {
-   "code": "G683",
+   "code": "G00683",
    "slug": "big-napa-auto-parts-payson",
    "name": "NAPA Auto Parts",
    "category": "empire",
@@ -16916,7 +16916,7 @@
    ]
   },
   {
-   "code": "G684",
+   "code": "G00684",
    "slug": "big-firestone-complete-auto-care-payson",
    "name": "Firestone Complete Auto Care",
    "category": "empire",
@@ -16937,7 +16937,7 @@
    ]
   },
   {
-   "code": "G685",
+   "code": "G00685",
    "slug": "big-lapperts-icecream-pine",
    "name": "Lappert's Icecream",
    "category": "empire",
@@ -16959,7 +16959,7 @@
    ]
   },
   {
-   "code": "G686",
+   "code": "G00686",
    "slug": "big-hot-stuff-pizza-pine",
    "name": "Hot Stuff Pizza",
    "category": "empire",
@@ -16981,7 +16981,7 @@
    ]
   },
   {
-   "code": "G687",
+   "code": "G00687",
    "slug": "big-texaco-pine",
    "name": "Texaco",
    "category": "empire",
@@ -17003,7 +17003,7 @@
    ]
   },
   {
-   "code": "G688",
+   "code": "G00688",
    "slug": "big-chevron-pine",
    "name": "Chevron",
    "category": "empire",
@@ -17025,7 +17025,7 @@
    ]
   },
   {
-   "code": "G689",
+   "code": "G00689",
    "slug": "big-starbucks-camp-verde",
    "name": "Starbucks",
    "category": "empire",
@@ -17047,7 +17047,7 @@
    ]
   },
   {
-   "code": "G690",
+   "code": "G00690",
    "slug": "big-dutch-bros-coffee-camp-verde",
    "name": "Dutch Bros Coffee",
    "category": "empire",
@@ -17068,7 +17068,7 @@
    ]
   },
   {
-   "code": "G691",
+   "code": "G00691",
    "slug": "big-mcdonalds-camp-verde",
    "name": "McDonald's",
    "category": "empire",
@@ -17090,7 +17090,7 @@
    ]
   },
   {
-   "code": "G692",
+   "code": "G00692",
    "slug": "big-burger-king-camp-verde",
    "name": "Burger King",
    "category": "empire",
@@ -17111,7 +17111,7 @@
    ]
   },
   {
-   "code": "G693",
+   "code": "G00693",
    "slug": "big-wendys-camp-verde",
    "name": "Wendy's",
    "category": "empire",
@@ -17132,7 +17132,7 @@
    ]
   },
   {
-   "code": "G694",
+   "code": "G00694",
    "slug": "big-taco-bell-camp-verde",
    "name": "Taco Bell",
    "category": "empire",
@@ -17153,7 +17153,7 @@
    ]
   },
   {
-   "code": "G695",
+   "code": "G00695",
    "slug": "big-subway-camp-verde",
    "name": "Subway",
    "category": "empire",
@@ -17174,7 +17174,7 @@
    ]
   },
   {
-   "code": "G696",
+   "code": "G00696",
    "slug": "big-sonic-drive-in-camp-verde",
    "name": "Sonic Drive-In",
    "category": "empire",
@@ -17195,7 +17195,7 @@
    ]
   },
   {
-   "code": "G697",
+   "code": "G00697",
    "slug": "big-dairy-queen-grill-chill-camp-verde",
    "name": "Dairy Queen Grill & Chill",
    "category": "empire",
@@ -17216,7 +17216,7 @@
    ]
   },
   {
-   "code": "G698",
+   "code": "G00698",
    "slug": "big-little-caesars-pizza-camp-verde",
    "name": "Little Caesars Pizza",
    "category": "empire",
@@ -17237,7 +17237,7 @@
    ]
   },
   {
-   "code": "G699",
+   "code": "G00699",
    "slug": "big-dominos-pizza-camp-verde",
    "name": "Domino's Pizza",
    "category": "empire",
@@ -17258,7 +17258,7 @@
    ]
   },
   {
-   "code": "G700",
+   "code": "G00700",
    "slug": "big-dennys-camp-verde",
    "name": "Denny's",
    "category": "empire",
@@ -17279,7 +17279,7 @@
    ]
   },
   {
-   "code": "G701",
+   "code": "G00701",
    "slug": "big-bashas-camp-verde",
    "name": "Bashas'",
    "category": "empire",
@@ -17300,7 +17300,7 @@
    ]
   },
   {
-   "code": "G702",
+   "code": "G00702",
    "slug": "big-dollar-general-camp-verde",
    "name": "Dollar General",
    "category": "empire",
@@ -17329,7 +17329,7 @@
    ]
   },
   {
-   "code": "G703",
+   "code": "G00703",
    "slug": "big-tractor-supply-co-camp-verde",
    "name": "Tractor Supply Co.",
    "category": "empire",
@@ -17350,7 +17350,7 @@
    ]
   },
   {
-   "code": "G704",
+   "code": "G00704",
    "slug": "big-napa-auto-parts-camp-verde",
    "name": "NAPA Auto Parts",
    "category": "empire",
@@ -17371,7 +17371,7 @@
    ]
   },
   {
-   "code": "G705",
+   "code": "G00705",
    "slug": "big-oreilly-auto-parts-camp-verde",
    "name": "O'Reilly Auto Parts",
    "category": "empire",
@@ -17392,7 +17392,7 @@
    ]
   },
   {
-   "code": "G706",
+   "code": "G00706",
    "slug": "big-starbucks-sedona",
    "name": "Starbucks",
    "category": "empire",
@@ -17421,7 +17421,7 @@
    ]
   },
   {
-   "code": "G707",
+   "code": "G00707",
    "slug": "big-mcdonalds-sedona",
    "name": "McDonald's",
    "category": "empire",
@@ -17442,7 +17442,7 @@
    ]
   },
   {
-   "code": "G708",
+   "code": "G00708",
    "slug": "big-subway-sedona",
    "name": "Subway",
    "category": "empire",
@@ -17472,7 +17472,7 @@
    ]
   },
   {
-   "code": "G709",
+   "code": "G00709",
    "slug": "big-chipotle-mexican-grill-sedona",
    "name": "Chipotle Mexican Grill",
    "category": "empire",
@@ -17493,7 +17493,7 @@
    ]
   },
   {
-   "code": "G710",
+   "code": "G00710",
    "slug": "big-dominos-pizza-sedona",
    "name": "Domino's Pizza",
    "category": "empire",
@@ -17514,7 +17514,7 @@
    ]
   },
   {
-   "code": "G711",
+   "code": "G00711",
    "slug": "big-starbucks-show-low",
    "name": "Starbucks",
    "category": "empire",
@@ -17552,7 +17552,7 @@
    ]
   },
   {
-   "code": "G712",
+   "code": "G00712",
    "slug": "big-mcdonalds-show-low",
    "name": "McDonald's",
    "category": "empire",
@@ -17581,7 +17581,7 @@
    ]
   },
   {
-   "code": "G713",
+   "code": "G00713",
    "slug": "big-burger-king-show-low",
    "name": "Burger King",
    "category": "empire",
@@ -17610,7 +17610,7 @@
    ]
   },
   {
-   "code": "G714",
+   "code": "G00714",
    "slug": "big-wendys-show-low",
    "name": "Wendy's",
    "category": "empire",
@@ -17631,7 +17631,7 @@
    ]
   },
   {
-   "code": "G715",
+   "code": "G00715",
    "slug": "big-taco-bell-show-low",
    "name": "Taco Bell",
    "category": "empire",
@@ -17660,7 +17660,7 @@
    ]
   },
   {
-   "code": "G716",
+   "code": "G00716",
    "slug": "big-subway-show-low",
    "name": "Subway",
    "category": "empire",
@@ -17697,7 +17697,7 @@
    ]
   },
   {
-   "code": "G717",
+   "code": "G00717",
    "slug": "big-sonic-drive-in-show-low",
    "name": "Sonic Drive-In",
    "category": "empire",
@@ -17718,7 +17718,7 @@
    ]
   },
   {
-   "code": "G718",
+   "code": "G00718",
    "slug": "big-dairy-queen-show-low",
    "name": "Dairy Queen",
    "category": "empire",
@@ -17739,7 +17739,7 @@
    ]
   },
   {
-   "code": "G719",
+   "code": "G00719",
    "slug": "big-jack-in-the-box-show-low",
    "name": "Jack in the Box",
    "category": "empire",
@@ -17760,7 +17760,7 @@
    ]
   },
   {
-   "code": "G720",
+   "code": "G00720",
    "slug": "big-kfc-show-low",
    "name": "KFC",
    "category": "empire",
@@ -17789,7 +17789,7 @@
    ]
   },
   {
-   "code": "G721",
+   "code": "G00721",
    "slug": "big-carls-jr-show-low",
    "name": "Carl's Jr.",
    "category": "empire",
@@ -17810,7 +17810,7 @@
    ]
   },
   {
-   "code": "G722",
+   "code": "G00722",
    "slug": "big-arbys-show-low",
    "name": "Arby's",
    "category": "empire",
@@ -17831,7 +17831,7 @@
    ]
   },
   {
-   "code": "G723",
+   "code": "G00723",
    "slug": "big-culvers-show-low",
    "name": "Culver's",
    "category": "empire",
@@ -17852,7 +17852,7 @@
    ]
   },
   {
-   "code": "G724",
+   "code": "G00724",
    "slug": "big-firehouse-subs-show-low",
    "name": "Firehouse Subs",
    "category": "empire",
@@ -17873,7 +17873,7 @@
    ]
   },
   {
-   "code": "G725",
+   "code": "G00725",
    "slug": "big-panda-express-show-low",
    "name": "Panda Express",
    "category": "empire",
@@ -17894,7 +17894,7 @@
    ]
   },
   {
-   "code": "G726",
+   "code": "G00726",
    "slug": "big-dominos-pizza-show-low",
    "name": "Domino's Pizza",
    "category": "empire",
@@ -17923,7 +17923,7 @@
    ]
   },
   {
-   "code": "G727",
+   "code": "G00727",
    "slug": "big-pizza-hut-show-low",
    "name": "Pizza Hut",
    "category": "empire",
@@ -17944,7 +17944,7 @@
    ]
   },
   {
-   "code": "G728",
+   "code": "G00728",
    "slug": "big-little-caesars-show-low",
    "name": "Little Caesars",
    "category": "empire",
@@ -17973,7 +17973,7 @@
    ]
   },
   {
-   "code": "G729",
+   "code": "G00729",
    "slug": "big-papa-johns-show-low",
    "name": "Papa John's",
    "category": "empire",
@@ -17994,7 +17994,7 @@
    ]
   },
   {
-   "code": "G730",
+   "code": "G00730",
    "slug": "big-dennys-show-low",
    "name": "Denny's",
    "category": "empire",
@@ -18015,7 +18015,7 @@
    ]
   },
   {
-   "code": "G731",
+   "code": "G00731",
    "slug": "big-dollar-general-show-low",
    "name": "Dollar General",
    "category": "empire",
@@ -18052,7 +18052,7 @@
    ]
   },
   {
-   "code": "G732",
+   "code": "G00732",
    "slug": "big-dollar-tree-show-low",
    "name": "Dollar Tree",
    "category": "empire",
@@ -18073,7 +18073,7 @@
    ]
   },
   {
-   "code": "G733",
+   "code": "G00733",
    "slug": "big-family-dollar-show-low",
    "name": "Family Dollar",
    "category": "empire",
@@ -18111,7 +18111,7 @@
    ]
   },
   {
-   "code": "G734",
+   "code": "G00734",
    "slug": "big-harbor-freight-tools-show-low",
    "name": "Harbor Freight Tools",
    "category": "empire",
@@ -18132,7 +18132,7 @@
    ]
   },
   {
-   "code": "G735",
+   "code": "G00735",
    "slug": "big-c-a-l-ranch-stores-show-low",
    "name": "C-A-L Ranch Stores",
    "category": "empire",
@@ -18153,7 +18153,7 @@
    ]
   },
   {
-   "code": "G736",
+   "code": "G00736",
    "slug": "big-ace-hardware-show-low",
    "name": "Ace Hardware",
    "category": "empire",
@@ -18182,7 +18182,7 @@
    ]
   },
   {
-   "code": "G737",
+   "code": "G00737",
    "slug": "big-t-j-maxx-show-low",
    "name": "T.J. Maxx",
    "category": "empire",
@@ -18203,7 +18203,7 @@
    ]
   },
   {
-   "code": "G738",
+   "code": "G00738",
    "slug": "big-boot-barn-show-low",
    "name": "Boot Barn",
    "category": "empire",
@@ -18224,7 +18224,7 @@
    ]
   },
   {
-   "code": "G739",
+   "code": "G00739",
    "slug": "big-planet-fitness-show-low",
    "name": "Planet Fitness",
    "category": "empire",
@@ -18245,7 +18245,7 @@
    ]
   },
   {
-   "code": "G740",
+   "code": "G00740",
    "slug": "big-supercuts-show-low",
    "name": "Supercuts",
    "category": "empire",
@@ -18266,7 +18266,7 @@
    ]
   },
   {
-   "code": "G741",
+   "code": "G00741",
    "slug": "big-circle-k-show-low",
    "name": "Circle K",
    "category": "empire",
@@ -18303,7 +18303,7 @@
    ]
   },
   {
-   "code": "G742",
+   "code": "G00742",
    "slug": "big-speedway-show-low",
    "name": "Speedway",
    "category": "empire",
@@ -18324,7 +18324,7 @@
    ]
   },
   {
-   "code": "G743",
+   "code": "G00743",
    "slug": "big-maverik-show-low",
    "name": "Maverik",
    "category": "empire",
@@ -18345,7 +18345,7 @@
    ]
   },
   {
-   "code": "G744",
+   "code": "G00744",
    "slug": "big-chevron-show-low",
    "name": "Chevron",
    "category": "empire",
@@ -18366,7 +18366,7 @@
    ]
   },
   {
-   "code": "G745",
+   "code": "G00745",
    "slug": "big-verizon-show-low",
    "name": "Verizon",
    "category": "empire",
@@ -18395,7 +18395,7 @@
    ]
   },
   {
-   "code": "G746",
+   "code": "G00746",
    "slug": "big-cricket-wireless-show-low",
    "name": "Cricket Wireless",
    "category": "empire",
@@ -18424,7 +18424,7 @@
    ]
   },
   {
-   "code": "G747",
+   "code": "G00747",
    "slug": "big-discount-tire-show-low",
    "name": "Discount Tire",
    "category": "empire",
@@ -18445,7 +18445,7 @@
    ]
   },
   {
-   "code": "G748",
+   "code": "G00748",
    "slug": "big-big-o-tires-show-low",
    "name": "Big O Tires",
    "category": "empire",
@@ -18474,7 +18474,7 @@
    ]
   },
   {
-   "code": "G749",
+   "code": "G00749",
    "slug": "big-jiffy-lube-show-low",
    "name": "Jiffy Lube",
    "category": "empire",
@@ -18495,7 +18495,7 @@
    ]
   },
   {
-   "code": "G750",
+   "code": "G00750",
    "slug": "big-napa-auto-parts-show-low",
    "name": "NAPA Auto Parts",
    "category": "empire",
@@ -18516,7 +18516,7 @@
    ]
   },
   {
-   "code": "G751",
+   "code": "G00751",
    "slug": "big-autozone-show-low",
    "name": "AutoZone",
    "category": "empire",
@@ -18545,7 +18545,7 @@
    ]
   },
   {
-   "code": "G752",
+   "code": "G00752",
    "slug": "big-oreilly-auto-parts-show-low",
    "name": "O'Reilly Auto Parts",
    "category": "empire",
@@ -18574,7 +18574,7 @@
    ]
   },
   {
-   "code": "G753",
+   "code": "G00753",
    "slug": "big-starbucks-prescott",
    "name": "Starbucks",
    "category": "empire",
@@ -18621,7 +18621,7 @@
    ]
   },
   {
-   "code": "G754",
+   "code": "G00754",
    "slug": "big-family-dollar-camp-verde",
    "name": "Family Dollar",
    "category": "empire",
@@ -18642,7 +18642,7 @@
    ]
   },
   {
-   "code": "G755",
+   "code": "G00755",
    "slug": "big-circle-k-camp-verde",
    "name": "Circle K",
    "category": "empire",
@@ -18663,7 +18663,7 @@
    ]
   },
   {
-   "code": "G756",
+   "code": "G00756",
    "slug": "big-maverik-camp-verde",
    "name": "Maverik",
    "category": "empire",
@@ -18684,7 +18684,7 @@
    ]
   },
   {
-   "code": "G757",
+   "code": "G00757",
    "slug": "big-chevron-camp-verde",
    "name": "Chevron",
    "category": "empire",
@@ -18713,7 +18713,7 @@
    ]
   },
   {
-   "code": "G758",
+   "code": "G00758",
    "slug": "big-shell-camp-verde",
    "name": "Shell",
    "category": "empire",
@@ -18734,7 +18734,7 @@
    ]
   },
   {
-   "code": "G759",
+   "code": "G00759",
    "slug": "big-autozone-camp-verde",
    "name": "AutoZone",
    "category": "empire",
@@ -18755,7 +18755,7 @@
    ]
   },
   {
-   "code": "G760",
+   "code": "G00760",
    "slug": "big-bashas-sedona",
    "name": "Bashas'",
    "category": "empire",
@@ -18776,7 +18776,7 @@
    ]
   },
   {
-   "code": "G761",
+   "code": "G00761",
    "slug": "big-petsmart-sedona",
    "name": "PetSmart",
    "category": "empire",
@@ -18797,7 +18797,7 @@
    ]
   },
   {
-   "code": "G762",
+   "code": "G00762",
    "slug": "big-circle-k-sedona",
    "name": "Circle K",
    "category": "empire",
@@ -18818,7 +18818,7 @@
    ]
   },
   {
-   "code": "G763",
+   "code": "G00763",
    "slug": "big-speedway-sedona",
    "name": "Speedway",
    "category": "empire",
@@ -18848,7 +18848,7 @@
    ]
   },
   {
-   "code": "G764",
+   "code": "G00764",
    "slug": "big-chevron-sedona",
    "name": "Chevron",
    "category": "empire",
@@ -18870,7 +18870,7 @@
    ]
   },
   {
-   "code": "G765",
+   "code": "G00765",
    "slug": "big-verizon-sedona",
    "name": "Verizon",
    "category": "empire",
@@ -18900,7 +18900,7 @@
    ]
   },
   {
-   "code": "G766",
+   "code": "G00766",
    "slug": "big-t-mobile-sedona",
    "name": "T-Mobile",
    "category": "empire",
@@ -18921,7 +18921,7 @@
    ]
   },
   {
-   "code": "G767",
+   "code": "G00767",
    "slug": "big-big-o-tires-sedona",
    "name": "Big O Tires",
    "category": "empire",
@@ -18942,7 +18942,7 @@
    ]
   },
   {
-   "code": "G768",
+   "code": "G00768",
    "slug": "big-oreilly-sedona",
    "name": "O'Reilly Auto Parts",
    "category": "empire",
@@ -18963,7 +18963,7 @@
    ]
   },
   {
-   "code": "G769",
+   "code": "G00769",
    "slug": "big-dutch-bros-prescott",
    "name": "Dutch Bros Coffee",
    "category": "empire",
@@ -18992,7 +18992,7 @@
    ]
   },
   {
-   "code": "G770",
+   "code": "G00770",
    "slug": "big-dunkin-prescott",
    "name": "Dunkin'",
    "category": "empire",
@@ -19021,7 +19021,7 @@
    ]
   },
   {
-   "code": "G771",
+   "code": "G00771",
    "slug": "big-black-rock-prescott",
    "name": "Black Rock Coffee Bar",
    "category": "empire",
@@ -19042,7 +19042,7 @@
    ]
   },
   {
-   "code": "G772",
+   "code": "G00772",
    "slug": "big-scooters-prescott",
    "name": "Scooter's Coffee",
    "category": "empire",
@@ -19063,7 +19063,7 @@
    ]
   },
   {
-   "code": "G773",
+   "code": "G00773",
    "slug": "big-mcdonalds-prescott",
    "name": "McDonald's",
    "category": "empire",
@@ -19100,7 +19100,7 @@
    ]
   },
   {
-   "code": "G774",
+   "code": "G00774",
    "slug": "big-burger-king-prescott",
    "name": "Burger King",
    "category": "empire",
@@ -19121,7 +19121,7 @@
    ]
   },
   {
-   "code": "G775",
+   "code": "G00775",
    "slug": "big-wendys-prescott",
    "name": "Wendy's",
    "category": "empire",
@@ -19150,7 +19150,7 @@
    ]
   },
   {
-   "code": "G776",
+   "code": "G00776",
    "slug": "big-taco-bell-prescott",
    "name": "Taco Bell",
    "category": "empire",
@@ -19187,7 +19187,7 @@
    ]
   },
   {
-   "code": "G777",
+   "code": "G00777",
    "slug": "big-subway-prescott",
    "name": "Subway",
    "category": "empire",
@@ -19232,7 +19232,7 @@
    ]
   },
   {
-   "code": "G778",
+   "code": "G00778",
    "slug": "big-sonic-prescott",
    "name": "Sonic Drive-In",
    "category": "empire",
@@ -19253,7 +19253,7 @@
    ]
   },
   {
-   "code": "G779",
+   "code": "G00779",
    "slug": "big-dairy-queen-prescott",
    "name": "Dairy Queen",
    "category": "empire",
@@ -19282,7 +19282,7 @@
    ]
   },
   {
-   "code": "G780",
+   "code": "G00780",
    "slug": "big-jack-in-the-box-prescott",
    "name": "Jack in the Box",
    "category": "empire",
@@ -19303,7 +19303,7 @@
    ]
   },
   {
-   "code": "G781",
+   "code": "G00781",
    "slug": "big-arbys-prescott",
    "name": "Arby's",
    "category": "empire",
@@ -19332,7 +19332,7 @@
    ]
   },
   {
-   "code": "G782",
+   "code": "G00782",
    "slug": "big-jimmy-johns-prescott",
    "name": "Jimmy John's",
    "category": "empire",
@@ -19353,7 +19353,7 @@
    ]
   },
   {
-   "code": "G783",
+   "code": "G00783",
    "slug": "big-chipotle-prescott",
    "name": "Chipotle Mexican Grill",
    "category": "empire",
@@ -19382,7 +19382,7 @@
    ]
   },
   {
-   "code": "G784",
+   "code": "G00784",
    "slug": "big-culvers-prescott",
    "name": "Culver's",
    "category": "empire",
@@ -19411,7 +19411,7 @@
    ]
   },
   {
-   "code": "G785",
+   "code": "G00785",
    "slug": "big-carls-jr-prescott",
    "name": "Carl's Jr.",
    "category": "empire",
@@ -19441,7 +19441,7 @@
    ]
   },
   {
-   "code": "G786",
+   "code": "G00786",
    "slug": "big-dominos-prescott",
    "name": "Domino's Pizza",
    "category": "empire",
@@ -19478,7 +19478,7 @@
    ]
   },
   {
-   "code": "G787",
+   "code": "G00787",
    "slug": "big-pizza-hut-prescott",
    "name": "Pizza Hut",
    "category": "empire",
@@ -19507,7 +19507,7 @@
    ]
   },
   {
-   "code": "G788",
+   "code": "G00788",
    "slug": "big-little-caesars-prescott",
    "name": "Little Caesars",
    "category": "empire",
@@ -19536,7 +19536,7 @@
    ]
   },
   {
-   "code": "G789",
+   "code": "G00789",
    "slug": "big-papa-johns-prescott",
    "name": "Papa John's",
    "category": "empire",
@@ -19565,7 +19565,7 @@
    ]
   },
   {
-   "code": "G790",
+   "code": "G00790",
    "slug": "big-dennys-prescott",
    "name": "Denny's",
    "category": "empire",
@@ -19594,7 +19594,7 @@
    ]
   },
   {
-   "code": "G791",
+   "code": "G00791",
    "slug": "big-chilis-prescott",
    "name": "Chili's Grill & Bar",
    "category": "empire",
@@ -19615,7 +19615,7 @@
    ]
   },
   {
-   "code": "G792",
+   "code": "G00792",
    "slug": "big-applebees-prescott",
    "name": "Applebee's",
    "category": "empire",
@@ -19636,7 +19636,7 @@
    ]
   },
   {
-   "code": "G793",
+   "code": "G00793",
    "slug": "big-safeway-prescott",
    "name": "Safeway",
    "category": "empire",
@@ -19673,7 +19673,7 @@
    ]
   },
   {
-   "code": "G794",
+   "code": "G00794",
    "slug": "big-frys-prescott",
    "name": "Fry's",
    "category": "empire",
@@ -19702,7 +19702,7 @@
    ]
   },
   {
-   "code": "G795",
+   "code": "G00795",
    "slug": "big-walmart-prescott",
    "name": "Walmart",
    "category": "empire",
@@ -19731,7 +19731,7 @@
    ]
   },
   {
-   "code": "G796",
+   "code": "G00796",
    "slug": "big-dollar-general-prescott",
    "name": "Dollar General",
    "category": "empire",
@@ -19760,7 +19760,7 @@
    ]
   },
   {
-   "code": "G797",
+   "code": "G00797",
    "slug": "big-dollar-tree-prescott",
    "name": "Dollar Tree",
    "category": "empire",
@@ -19797,7 +19797,7 @@
    ]
   },
   {
-   "code": "G798",
+   "code": "G00798",
    "slug": "big-family-dollar-prescott",
    "name": "Family Dollar",
    "category": "empire",
@@ -19826,7 +19826,7 @@
    ]
   },
   {
-   "code": "G799",
+   "code": "G00799",
    "slug": "big-harbor-freight-prescott",
    "name": "Harbor Freight Tools",
    "category": "empire",
@@ -19847,7 +19847,7 @@
    ]
   },
   {
-   "code": "G800",
+   "code": "G00800",
    "slug": "big-tractor-supply-prescott",
    "name": "Tractor Supply Co.",
    "category": "empire",
@@ -19876,7 +19876,7 @@
    ]
   },
   {
-   "code": "G801",
+   "code": "G00801",
    "slug": "big-petsmart-prescott",
    "name": "PetSmart",
    "category": "empire",
@@ -19897,7 +19897,7 @@
    ]
   },
   {
-   "code": "G802",
+   "code": "G00802",
    "slug": "big-petco-prescott",
    "name": "Petco",
    "category": "empire",
@@ -19918,7 +19918,7 @@
    ]
   },
   {
-   "code": "G803",
+   "code": "G00803",
    "slug": "big-bealls-outlet-prescott",
    "name": "Bealls Outlet",
    "category": "empire",
@@ -19939,7 +19939,7 @@
    ]
   },
   {
-   "code": "G804",
+   "code": "G00804",
    "slug": "big-circle-k-prescott",
    "name": "Circle K",
    "category": "empire",
@@ -19968,7 +19968,7 @@
    ]
   },
   {
-   "code": "G805",
+   "code": "G00805",
    "slug": "big-chevron-prescott",
    "name": "Chevron",
    "category": "empire",
@@ -20005,7 +20005,7 @@
    ]
   },
   {
-   "code": "G806",
+   "code": "G00806",
    "slug": "big-shell-prescott",
    "name": "Shell",
    "category": "empire",
@@ -20050,7 +20050,7 @@
    ]
   },
   {
-   "code": "G807",
+   "code": "G00807",
    "slug": "big-texaco-prescott",
    "name": "Texaco",
    "category": "empire",
@@ -20071,7 +20071,7 @@
    ]
   },
   {
-   "code": "G808",
+   "code": "G00808",
    "slug": "big-verizon-prescott",
    "name": "Verizon",
    "category": "empire",
@@ -20116,7 +20116,7 @@
    ]
   },
   {
-   "code": "G809",
+   "code": "G00809",
    "slug": "big-t-mobile-prescott",
    "name": "T-Mobile",
    "category": "empire",
@@ -20153,7 +20153,7 @@
    ]
   },
   {
-   "code": "G810",
+   "code": "G00810",
    "slug": "big-at-t-prescott",
    "name": "AT&T",
    "category": "empire",
@@ -20190,7 +20190,7 @@
    ]
   },
   {
-   "code": "G811",
+   "code": "G00811",
    "slug": "big-cricket-wireless-prescott",
    "name": "Cricket Wireless",
    "category": "empire",
@@ -20211,7 +20211,7 @@
    ]
   },
   {
-   "code": "G812",
+   "code": "G00812",
    "slug": "big-tj-maxx-prescott",
    "name": "T.J. Maxx",
    "category": "empire",
@@ -20232,7 +20232,7 @@
    ]
   },
   {
-   "code": "G813",
+   "code": "G00813",
    "slug": "big-ross-prescott",
    "name": "Ross Dress for Less",
    "category": "empire",
@@ -20261,7 +20261,7 @@
    ]
   },
   {
-   "code": "G814",
+   "code": "G00814",
    "slug": "big-lowes-prescott",
    "name": "Lowe's",
    "category": "empire",
@@ -20282,7 +20282,7 @@
    ]
   },
   {
-   "code": "G815",
+   "code": "G00815",
    "slug": "big-home-depot-prescott",
    "name": "The Home Depot",
    "category": "empire",
@@ -20311,7 +20311,7 @@
    ]
   },
   {
-   "code": "G816",
+   "code": "G00816",
    "slug": "big-discount-tire-prescott",
    "name": "Discount Tire",
    "category": "empire",
@@ -20340,7 +20340,7 @@
    ]
   },
   {
-   "code": "G817",
+   "code": "G00817",
    "slug": "big-big-o-tires-prescott",
    "name": "Big O Tires",
    "category": "empire",
@@ -20369,7 +20369,7 @@
    ]
   },
   {
-   "code": "G818",
+   "code": "G00818",
    "slug": "big-jiffy-lube-prescott",
    "name": "Jiffy Lube",
    "category": "empire",
@@ -20390,7 +20390,7 @@
    ]
   },
   {
-   "code": "G819",
+   "code": "G00819",
    "slug": "big-napa-prescott",
    "name": "NAPA Auto Parts",
    "category": "empire",
@@ -20419,7 +20419,7 @@
    ]
   },
   {
-   "code": "G820",
+   "code": "G00820",
    "slug": "big-autozone-prescott",
    "name": "AutoZone",
    "category": "empire",
@@ -20448,7 +20448,7 @@
    ]
   },
   {
-   "code": "G821",
+   "code": "G00821",
    "slug": "big-oreilly-prescott",
    "name": "O'Reilly Auto Parts",
    "category": "empire",
@@ -20485,7 +20485,7 @@
    ]
   },
   {
-   "code": "G822",
+   "code": "G00822",
    "slug": "big-firestone-prescott",
    "name": "Firestone Complete Auto Care",
    "category": "empire",
