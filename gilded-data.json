@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09",
- "count": 823,
+ "generated": "2026-12-13",
+ "count": 825,
  "categories": [
   {
    "id": "pharmacy",
@@ -1178,6 +1178,66 @@
    "why": "The Hearth sends guests there for a farm breakfast under the Rim — burritos, cinnamon rolls, and goats, all before the Pine wine night."
   },
   {
+   "slug": "la-sierra-mexican-restaurant",
+   "name": "La Sierra Mexican Restaurant",
+   "category": "feasts",
+   "town": "Payson",
+   "date": "2026-12-13",
+   "lastChecked": "December 13, 2026",
+   "featured": "Sunday, December 13, 2026",
+   "edition": "Vol. 2612, No. 13",
+   "img": "la-sierra-mexican-restaurant.jpg",
+   "alt": "Engraving of a cozy medieval Mexican restaurant feast",
+   "caption": "A chimichanga feast fit for a jarl, served warm on the Beeline road.",
+   "teaser": "A colorful Payson Mexican restaurant serving chimichangas, fajitas, and pollo a la crema on the Beeline Highway.",
+   "blurb": [
+    "A colorful, cozy Mexican eatery on the Beeline Highway serving lunch and dinner, with chimichangas, fajitas, tacos al gobernador, and the pollo a la crema that travelers cross the Hold to taste again. A little enchantment rides the kitchen — the margaritas arrive cold as a Flurry-kissed goblet, and the salsa lands on the table before you have settled your cloak. Try the Lunch Special Chimichanga with green sauce first."
+   ],
+   "offerings": "Chimichangas, fajitas, tacos al gobernador, pollo a la crema, margaritas",
+   "address": "800 N Beeline Hwy, Payson, AZ",
+   "phone": "(928) 468-6711",
+   "hours": "Sunday and Saturday 10:00 AM–9:00 PM, Monday–Friday 11:00 AM–9:00 PM",
+   "price": "Moderate ($$)",
+   "website": "https://lasierramexicanrestaurant.site/",
+   "review": {
+    "text": "Hands down this is the best Mexican food that we’ve had so far in Arizona.",
+    "source": "Guest review quoted on the restaurant’s listing page",
+    "url": "https://lasierramexicanrestaurant.site/"
+   },
+   "goodToKnow": "Happy hour runs 2:00–5:00 PM on weekdays, and vegan and gluten-free choices stand on the menu.",
+   "why": "Great Praise is Great! — hearty plates, warm colors, and a peach margarita the road-weary praise by name; the Hearth sends guests here when the day calls for a feast, not a snack."
+  },
+  {
+   "slug": "wildflower-bread-company",
+   "name": "Wildflower Bread Company",
+   "category": "feasts",
+   "town": "Sedona",
+   "date": "2026-12-12",
+   "lastChecked": "December 12, 2026",
+   "featured": "Saturday, December 12, 2026",
+   "edition": "Vol. 2612, No. 12",
+   "img": "wildflower-bread-company.jpg",
+   "alt": "Engraving of a baker carrying a tray of fresh loaves inside a timber-and-stone bakery",
+   "caption": "Fresh loaves and bread bowls at Wildflower, with the red rocks out the window.",
+   "teaser": "An Arizona-born bakery café at the Shops at Piñon Pointe, right where Highway 89A meets the road to the red rocks. The breads are baked in-h",
+   "blurb": [
+    "An Arizona-born bakery café at the Shops at Piñon Pointe, right where Highway 89A meets the road to the red rocks. The breads are baked in-house every day — artisan loaves, pastries and the famous sourdough bread bowls — and the counter serves generous sandwiches, composed salads and breakfast plates like the lemon ricotta pancakes that travelers write home about. Eat on the patio with the red rocks standing over your shoulder."
+   ],
+   "offerings": "",
+   "address": "101 N State Route 89A, Sedona (the Shops at Piñon Pointe, by the Y) · Open daily 8:00 AM–8:00 PM · (928) 204-2223 · Moderate prices · Good to know: breakfast runs to 10:30 AM on weekdays and 2:00 PM on weekends, and the patio seats fill fast on parade-bright Saturdays.",
+   "phone": "",
+   "hours": "101 N State Route 89A, Sedona (the Shops at Piñon Pointe, by the Y) · Open daily 8:00 AM–8:00 PM · (928) 204-2223 · Moderate prices · Good to know: breakfast runs to 10:30 AM on weekdays and 2:00 PM on weekends, and the patio seats fill fast on parade-bright Saturdays.",
+   "price": "Moderate ($$)",
+   "website": "https://wildflowerbread.com/location/the-shops-at-pinon-pointe/",
+   "review": {
+    "text": "highly recommend the lemon ricotta pancakes!",
+    "source": "Google review",
+    "url": "https://wildflowerbread.com/location/the-shops-at-pinon-pointe/"
+   },
+   "goodToKnow": "101 N State Route 89A, Sedona (the Shops at Piñon Pointe, by the Y) · Open daily 8:00 AM–8:00 PM · (928) 204-2223 · Moderate prices · Good to know: breakfast runs to 10:30 AM on weekdays and 2:00 PM on weekends, and the patio seats fill fast on parade-bright Saturdays.",
+   "why": "Bread worth the drive down the canyon — send guests for a soup bread bowl and a patio seat under the red rocks."
+  },
+  {
    "slug": "big-holidayinnexpress",
    "name": "Holiday Inn Express",
    "category": "inns",
@@ -1993,30 +2053,29 @@
    "category": "meadhalls",
    "town": "Sedona",
    "date": "2026-12-10",
-   "lastChecked": "December 11, 2026",
+   "lastChecked": "December 10, 2026",
    "featured": "Thursday, December 10, 2026",
    "edition": "Vol. 2612, No. 10",
    "img": "sedona-beer-company.jpg",
    "alt": "Engraving of a medieval brewhouse with a copper kettle, barrels, and folk raising foaming mugs",
    "caption": "The brewhouse at work — small batches, foaming mugs, and the Motherclucker on the way.",
-   "teaser": "A Uptown Sedona brewhouse pouring its own small-batch beers under the red rocks — the Desert Trip Hazy IPA leads the board.",
+   "teaser": "A Uptown Sedona brewhouse pouring its own beers from a 5-barrel brewery — the Desert Trip Hazy IPA and the Haterade Sour lead a rotating boa",
    "blurb": [
-    "A Uptown Sedona brewhouse pouring its own beers from a 5-barrel brewery — the Desert Trip Hazy IPA and the Haterade Sour lead a rotating board that changes like a bard's set list. The signature pour is the Desert Trip, and the plate to chase it with is the Motherclucker Chicken Sandwich, famous among travelers."
+    "A Uptown Sedona brewhouse pouring its own beers from a 5-barrel brewery — the Desert Trip Hazy IPA and the Haterade Sour lead a rotating board that changes like a bard’s set list, as if a little brewing-charm kept every small batch bright. The signature pour is the Desert Trip, and the plate to chase it with is the Motherclucker Chicken Sandwich, famous among travelers."
    ],
-   "offerings": "House-brewed beers on a rotating board, led by the Desert Trip Hazy IPA and the Haterade Sour, with pub plates including the Motherclucker Chicken Sandwich",
-   "signature": "The Desert Trip Hazy IPA, and the Motherclucker Chicken Sandwich",
-   "address": "465 Jordan Rd, Sedona, AZ 86336",
-   "phone": "(928) 224-9002",
-   "hours": "Mon and Thu–Sun 12:00–8:00 PM; closed Tue and Wed",
-   "price": "Moderate prices ($$)",
+   "offerings": "",
+   "address": "465 Jordan Rd., Sedona, AZ 86336. Open Monday and Thursday–Sunday, 12:00–8:00 PM; closed Tuesdays and Wednesdays. Phone (928) 224-9002. Price range $$. Good to know: plan around the Tuesday–Wednesday closing — a Turdas visit, like today, is the right call.",
+   "phone": "",
+   "hours": "465 Jordan Rd., Sedona, AZ 86336. Open Monday and Thursday–Sunday, 12:00–8:00 PM; closed Tuesdays and Wednesdays. Phone (928) 224-9002. Price range $$. Good to know: plan around the Tuesday–Wednesday closing — a Turdas visit, like today, is the right call.",
+   "price": "Moderate ($$)",
    "website": "http://sedonabeerco.com/",
    "review": {
     "text": "This is an awesome brewery with great beer choices and wonderful service.",
     "source": "TripAdvisor (review by Debi, Nov 2024)",
     "url": "https://www.tripadvisor.in/Restaurant_Review-g31352-d15049532-Reviews-Sedona_Beer_Company-Sedona_Arizona.html"
    },
-   "goodToKnow": "Closed Tuesdays and Wednesdays — a Thursday visit, like its Scroll day, is the right call.",
-   "why": "Because every mead hall worth its salt brews its own — and this one pours small-batch ales under the red rocks, an hour's ride from the Hearth and worth every mile."
+   "goodToKnow": "465 Jordan Rd., Sedona, AZ 86336. Open Monday and Thursday–Sunday, 12:00–8:00 PM; closed Tuesdays and Wednesdays. Phone (928) 224-9002. Price range $$. Good to know: plan around the Tuesday–Wednesday closing — a Turdas visit, like today, is the right call.",
+   "why": "Because every mead hall worth its salt brews its own — and this one pours small-batch ales under the red rocks, an hour’s ride from the Hearth and worth every mile."
   },
   {
    "slug": "rim-country-recreation-rentals",
@@ -4940,23 +4999,22 @@
    "img": "prescott-true-value-hardware.jpg",
    "alt": "Engraving of a medieval hardware shop with a smith sharpening a knife at a grindstone and folk carrying planks and tools",
    "caption": "The smiths at their counter — sharpening, mending, and sending every project home whole.",
-   "teaser": "Prescott's locally owned hardware haven since 1981 — tools, paint, and power gear, plus sharpening, screen repair, and rekeying at the service counter.",
+   "teaser": "A locally owned, full-service hardware and housewares store on Miller Valley Road, standing since 1981 — stocked for everything from a small",
    "blurb": [
-    "A locally owned, full-service hardware and housewares store on Miller Valley Road, standing since 1981 — stocked for everything from a small household chore to a full house renovation: tools, paint, plumbing, electrical, lawn and garden, and power gear from DeWalt, Makita, Bosch, Stihl, and Echo. The signature stop is the service counter: get a knife, scissors, or chain saw sharpened, a screen repaired, or a lock rekeyed while you shop — and do not miss the kitchen, gift, and gourmet department hiding inside a hardware store."
+    "A locally owned, full-service hardware and housewares store on Miller Valley Road, standing since 1981 — stocked for everything from a small household chore to a full house renovation: tools, paint, plumbing, electrical, lawn and garden, and power gear from DeWalt, Makita, Bosch, Stihl, and Echo. The signature stop is the service counter: get a knife, scissors, or chain saw sharpened, a screen repaired, or a lock rekeyed while you shop — and do not miss the kitchen, gift, and gourmet department hiding inside a hardware store, by the Nine."
    ],
-   "offerings": "Tools, paint, plumbing, electrical, lawn and garden, power equipment (DeWalt, Makita, Bosch, Stihl, Echo), kitchen, gift and gourmet department, Napoleon and Traeger grills and smokers",
-   "signature": "The service counter — knife, scissor and chain saw sharpening, screen repair, and lock rekeying while you shop",
-   "address": "846 Miller Valley Rd, Prescott, AZ 86301",
-   "phone": "(928) 445-6422",
-   "hours": "Mon–Sat 8:00 AM–6:00 PM, Sun 9:00 AM–5:00 PM",
-   "price": "Moderate prices ($$)",
+   "offerings": "",
+   "address": "846 Miller Valley Rd., Prescott, AZ 86301. Open Monday–Saturday 8:00 AM–6:00 PM, Sunday 9:00 AM–5:00 PM. Phone (928) 445-6422. Price range $$. Good to know: sharpening, screen repair, glass cutting, lock rekeying, and propane all stand on site — bring the broken thing with you.",
+   "phone": "",
+   "hours": "846 Miller Valley Rd., Prescott, AZ 86301. Open Monday–Saturday 8:00 AM–6:00 PM, Sunday 9:00 AM–5:00 PM. Phone (928) 445-6422. Price range $$. Good to know: sharpening, screen repair, glass cutting, lock rekeying, and propane all stand on site — bring the broken thing with you.",
+   "price": "Moderate ($$)",
    "website": "https://www.prescotttruevalue.com/",
    "review": {
     "text": "Wow, amazing store! They have everything you need and more! The prices are great and their staff is knowledgeable.",
-    "source": "a Google review (review by nicole, quoted on the store's own homepage)",
+    "source": "Google review (review by nicole, quoted on the store’s own homepage)",
     "url": "https://www.prescotttruevalue.com/"
    },
-   "goodToKnow": "Sharpening, screen repair, glass cutting, lock rekeying, and propane all stand on site — bring the broken thing with you.",
+   "goodToKnow": "846 Miller Valley Rd., Prescott, AZ 86301. Open Monday–Saturday 8:00 AM–6:00 PM, Sunday 9:00 AM–5:00 PM. Phone (928) 445-6422. Price range $$. Good to know: sharpening, screen repair, glass cutting, lock rekeying, and propane all stand on site — bring the broken thing with you.",
    "why": "Because a broken hinge, a dull knife, or a torn screen should not eat a Rim Country day — these smiths will find you the right part, tell you how to use it, and sharpen what you brought in."
   },
   {
