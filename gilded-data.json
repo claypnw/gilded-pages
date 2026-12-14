@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13",
- "count": 825,
+ "generated": "2026-12-09",
+ "count": 830,
  "categories": [
   {
    "id": "pharmacy",
@@ -1183,59 +1183,29 @@
    "category": "feasts",
    "town": "Payson",
    "date": "2026-12-13",
-   "lastChecked": "December 13, 2026",
+   "lastChecked": "December 14, 2026",
    "featured": "Sunday, December 13, 2026",
    "edition": "Vol. 2612, No. 13",
    "img": "la-sierra-mexican-restaurant.jpg",
    "alt": "Engraving of a cozy medieval Mexican restaurant feast",
    "caption": "A chimichanga feast fit for a jarl, served warm on the Beeline road.",
-   "teaser": "A colorful Payson Mexican restaurant serving chimichangas, fajitas, and pollo a la crema on the Beeline Highway.",
+   "teaser": "A colorful, cozy Mexican eatery on the Beeline Highway — chimichangas, fajitas, and the pollo a la crema travelers cross the Hold to taste again.",
    "blurb": [
     "A colorful, cozy Mexican eatery on the Beeline Highway serving lunch and dinner, with chimichangas, fajitas, tacos al gobernador, and the pollo a la crema that travelers cross the Hold to taste again. A little enchantment rides the kitchen — the margaritas arrive cold as a Flurry-kissed goblet, and the salsa lands on the table before you have settled your cloak. Try the Lunch Special Chimichanga with green sauce first."
    ],
-   "offerings": "Chimichangas, fajitas, tacos al gobernador, pollo a la crema, margaritas",
-   "address": "800 N Beeline Hwy, Payson, AZ",
+   "offerings": "Chimichangas, fajitas, tacos al gobernador, pollo a la crema, and a weekday happy hour, with vegan and gluten-free choices on the menu",
+   "address": "800 N Beeline Hwy, Payson",
    "phone": "(928) 468-6711",
    "hours": "Sunday and Saturday 10:00 AM–9:00 PM, Monday–Friday 11:00 AM–9:00 PM",
-   "price": "Moderate ($$)",
+   "price": "Moderate prices",
    "website": "https://lasierramexicanrestaurant.site/",
    "review": {
-    "text": "Hands down this is the best Mexican food that we’ve had so far in Arizona.",
-    "source": "Guest review quoted on the restaurant’s listing page",
+    "text": "Hands down this is the best Mexican food that we've had so far in Arizona.",
+    "source": "Guest review quoted on the restaurant's listing page",
     "url": "https://lasierramexicanrestaurant.site/"
    },
    "goodToKnow": "Happy hour runs 2:00–5:00 PM on weekdays, and vegan and gluten-free choices stand on the menu.",
-   "why": "Great Praise is Great! — hearty plates, warm colors, and a peach margarita the road-weary praise by name; the Hearth sends guests here when the day calls for a feast, not a snack."
-  },
-  {
-   "slug": "wildflower-bread-company",
-   "name": "Wildflower Bread Company",
-   "category": "feasts",
-   "town": "Sedona",
-   "date": "2026-12-12",
-   "lastChecked": "December 12, 2026",
-   "featured": "Saturday, December 12, 2026",
-   "edition": "Vol. 2612, No. 12",
-   "img": "wildflower-bread-company.jpg",
-   "alt": "Engraving of a baker carrying a tray of fresh loaves inside a timber-and-stone bakery",
-   "caption": "Fresh loaves and bread bowls at Wildflower, with the red rocks out the window.",
-   "teaser": "An Arizona-born bakery café at the Shops at Piñon Pointe, right where Highway 89A meets the road to the red rocks. The breads are baked in-h",
-   "blurb": [
-    "An Arizona-born bakery café at the Shops at Piñon Pointe, right where Highway 89A meets the road to the red rocks. The breads are baked in-house every day — artisan loaves, pastries and the famous sourdough bread bowls — and the counter serves generous sandwiches, composed salads and breakfast plates like the lemon ricotta pancakes that travelers write home about. Eat on the patio with the red rocks standing over your shoulder."
-   ],
-   "offerings": "",
-   "address": "101 N State Route 89A, Sedona (the Shops at Piñon Pointe, by the Y) · Open daily 8:00 AM–8:00 PM · (928) 204-2223 · Moderate prices · Good to know: breakfast runs to 10:30 AM on weekdays and 2:00 PM on weekends, and the patio seats fill fast on parade-bright Saturdays.",
-   "phone": "",
-   "hours": "101 N State Route 89A, Sedona (the Shops at Piñon Pointe, by the Y) · Open daily 8:00 AM–8:00 PM · (928) 204-2223 · Moderate prices · Good to know: breakfast runs to 10:30 AM on weekdays and 2:00 PM on weekends, and the patio seats fill fast on parade-bright Saturdays.",
-   "price": "Moderate ($$)",
-   "website": "https://wildflowerbread.com/location/the-shops-at-pinon-pointe/",
-   "review": {
-    "text": "highly recommend the lemon ricotta pancakes!",
-    "source": "Google review",
-    "url": "https://wildflowerbread.com/location/the-shops-at-pinon-pointe/"
-   },
-   "goodToKnow": "101 N State Route 89A, Sedona (the Shops at Piñon Pointe, by the Y) · Open daily 8:00 AM–8:00 PM · (928) 204-2223 · Moderate prices · Good to know: breakfast runs to 10:30 AM on weekdays and 2:00 PM on weekends, and the patio seats fill fast on parade-bright Saturdays.",
-   "why": "Bread worth the drive down the canyon — send guests for a soup bread bowl and a patio seat under the red rocks."
+   "why": "Hearty plates, warm colors, and a peach margarita the road-weary praise by name — the Hearth sends guests here when the day calls for a feast, not a snack."
   },
   {
    "slug": "big-holidayinnexpress",
@@ -2053,29 +2023,29 @@
    "category": "meadhalls",
    "town": "Sedona",
    "date": "2026-12-10",
-   "lastChecked": "December 10, 2026",
+   "lastChecked": "December 14, 2026",
    "featured": "Thursday, December 10, 2026",
    "edition": "Vol. 2612, No. 10",
    "img": "sedona-beer-company.jpg",
    "alt": "Engraving of a medieval brewhouse with a copper kettle, barrels, and folk raising foaming mugs",
    "caption": "The brewhouse at work — small batches, foaming mugs, and the Motherclucker on the way.",
-   "teaser": "A Uptown Sedona brewhouse pouring its own beers from a 5-barrel brewery — the Desert Trip Hazy IPA and the Haterade Sour lead a rotating boa",
+   "teaser": "A Uptown Sedona brewhouse pouring its own beers from a 5-barrel brewery, under the red rocks.",
    "blurb": [
-    "A Uptown Sedona brewhouse pouring its own beers from a 5-barrel brewery — the Desert Trip Hazy IPA and the Haterade Sour lead a rotating board that changes like a bard’s set list, as if a little brewing-charm kept every small batch bright. The signature pour is the Desert Trip, and the plate to chase it with is the Motherclucker Chicken Sandwich, famous among travelers."
+    "A Uptown Sedona brewhouse pouring its own beers from a 5-barrel brewery — the Desert Trip Hazy IPA and the Haterade Sour lead a rotating board that changes like a bard's set list, as if a little brewing-charm kept every small batch bright. The signature pour is the Desert Trip, and the plate to chase it with is the Motherclucker Chicken Sandwich, famous among travelers."
    ],
-   "offerings": "",
-   "address": "465 Jordan Rd., Sedona, AZ 86336. Open Monday and Thursday–Sunday, 12:00–8:00 PM; closed Tuesdays and Wednesdays. Phone (928) 224-9002. Price range $$. Good to know: plan around the Tuesday–Wednesday closing — a Turdas visit, like today, is the right call.",
-   "phone": "",
-   "hours": "465 Jordan Rd., Sedona, AZ 86336. Open Monday and Thursday–Sunday, 12:00–8:00 PM; closed Tuesdays and Wednesdays. Phone (928) 224-9002. Price range $$. Good to know: plan around the Tuesday–Wednesday closing — a Turdas visit, like today, is the right call.",
-   "price": "Moderate ($$)",
+   "offerings": "Small-batch beers brewed on site, led by the Desert Trip Hazy IPA and the Haterade Sour, with a kitchen menu built for beer",
+   "address": "465 Jordan Rd., Sedona, AZ 86336",
+   "phone": "(928) 224-9002",
+   "hours": "Monday and Thursday–Sunday, 12:00–8:00 PM; closed Tuesdays and Wednesdays",
+   "price": "$$",
    "website": "http://sedonabeerco.com/",
    "review": {
     "text": "This is an awesome brewery with great beer choices and wonderful service.",
     "source": "TripAdvisor (review by Debi, Nov 2024)",
     "url": "https://www.tripadvisor.in/Restaurant_Review-g31352-d15049532-Reviews-Sedona_Beer_Company-Sedona_Arizona.html"
    },
-   "goodToKnow": "465 Jordan Rd., Sedona, AZ 86336. Open Monday and Thursday–Sunday, 12:00–8:00 PM; closed Tuesdays and Wednesdays. Phone (928) 224-9002. Price range $$. Good to know: plan around the Tuesday–Wednesday closing — a Turdas visit, like today, is the right call.",
-   "why": "Because every mead hall worth its salt brews its own — and this one pours small-batch ales under the red rocks, an hour’s ride from the Hearth and worth every mile."
+   "goodToKnow": "Plan around the Tuesday–Wednesday closing.",
+   "why": "Because every mead hall worth its salt brews its own — and this one pours small-batch ales under the red rocks, an hour's ride from the Hearth and worth every mile."
   },
   {
    "slug": "rim-country-recreation-rentals",
@@ -2799,6 +2769,36 @@
    },
    "goodToKnow": "it opens only Thursday through Saturday, so a long weekend stay is your window — call ahead on a special trip.",
    "why": "A true Rim Country treasure hunt minutes from the Hearth — real antiques, Western pieces, and local honey in a shop that richly rewards slow browsing."
+  },
+  {
+   "slug": "stepping-stones-thrift-store",
+   "name": "Stepping Stones Thrift Store",
+   "category": "relics",
+   "town": "Prescott Valley",
+   "date": "2026-12-14",
+   "lastChecked": "December 14, 2026",
+   "featured": "Monday, December 14, 2026",
+   "edition": "Vol. 2612, No. 14",
+   "img": "stepping-stones-thrift-store.jpg",
+   "alt": "Engraving of a vast, tidy medieval thrift hall with shoppers browsing long aisles",
+   "caption": "A treasure hall in Prescott Valley, kept tidy as a library — the hunt starts Tuesday at 9:00 AM.",
+   "teaser": "A warehouse-sized thrift store run by Stepping Stones Agencies, with a book section sorted like a real bookstore.",
+   "blurb": [
+    "A warehouse-sized thrift store at 2651 North Industrial Way, run by Stepping Stones Agencies, with clothing, furniture, home goods, electronics, antiques, and a book section sorted by genre and author like a real bookstore. Every purchase supports the agency's 24-hour helpline, safe shelter, and advocacy services for families in West Yavapai County. Give yourself time — shoppers regularly run out of it before they have seen every aisle."
+   ],
+   "offerings": "Clothing, furniture, home goods and decor, electronics, antiques, and books sorted by genre and author",
+   "address": "2651 N Industrial Way, Prescott Valley",
+   "phone": "(928) 499-3206",
+   "hours": "Tuesday–Saturday 9:00 AM–5:00 PM; closed Sunday and Monday",
+   "price": "Inexpensive prices",
+   "website": "https://steppingstonesaz.org/thrift/",
+   "review": {
+    "text": "one of the most organized thrift stores out there, with clean merchandise and tidy aisles",
+    "source": "We3Travel, summing up shoppers' reviews",
+    "url": "https://we3travel.com/this-gigantic-arizona-thrift-store-hides-brag-worthy-deals-in-every-single-aisle-auto-6490217c/"
+   },
+   "goodToKnow": "Shoppers get seven days to bring an item back with a receipt; donations are taken Tuesday–Saturday 9:00 AM–4:00 PM, and large-item donation pickups can be booked at (928) 759-0225.",
+   "why": "A treasure hunt where every dollar does double duty — the Hearth sends guests here for the hunt itself, and for the good the till does after they leave."
   },
   {
    "slug": "big-traders-corner-camp-verde",
@@ -4993,28 +4993,28 @@
    "category": "smiths",
    "town": "Prescott",
    "date": "2026-12-11",
-   "lastChecked": "December 11, 2026",
+   "lastChecked": "December 14, 2026",
    "featured": "Friday, December 11, 2026",
    "edition": "Vol. 2612, No. 11",
    "img": "prescott-true-value-hardware.jpg",
    "alt": "Engraving of a medieval hardware shop with a smith sharpening a knife at a grindstone and folk carrying planks and tools",
    "caption": "The smiths at their counter — sharpening, mending, and sending every project home whole.",
-   "teaser": "A locally owned, full-service hardware and housewares store on Miller Valley Road, standing since 1981 — stocked for everything from a small",
+   "teaser": "A locally owned, full-service hardware and housewares store on Miller Valley Road, standing since 1981.",
    "blurb": [
-    "A locally owned, full-service hardware and housewares store on Miller Valley Road, standing since 1981 — stocked for everything from a small household chore to a full house renovation: tools, paint, plumbing, electrical, lawn and garden, and power gear from DeWalt, Makita, Bosch, Stihl, and Echo. The signature stop is the service counter: get a knife, scissors, or chain saw sharpened, a screen repaired, or a lock rekeyed while you shop — and do not miss the kitchen, gift, and gourmet department hiding inside a hardware store, by the Nine."
+    "A locally owned, full-service hardware and housewares store on Miller Valley Road, standing since 1981 — stocked for everything from a small household chore to a full house renovation: tools, paint, plumbing, electrical, lawn and garden, and power gear from DeWalt, Makita, Bosch, Stihl, and Echo. The signature stop is the service counter: get a knife, scissors, or chain saw sharpened, a screen repaired, or a lock rekeyed while you shop — and do not miss the kitchen, gift, and gourmet department hiding inside a hardware store."
    ],
-   "offerings": "",
-   "address": "846 Miller Valley Rd., Prescott, AZ 86301. Open Monday–Saturday 8:00 AM–6:00 PM, Sunday 9:00 AM–5:00 PM. Phone (928) 445-6422. Price range $$. Good to know: sharpening, screen repair, glass cutting, lock rekeying, and propane all stand on site — bring the broken thing with you.",
-   "phone": "",
-   "hours": "846 Miller Valley Rd., Prescott, AZ 86301. Open Monday–Saturday 8:00 AM–6:00 PM, Sunday 9:00 AM–5:00 PM. Phone (928) 445-6422. Price range $$. Good to know: sharpening, screen repair, glass cutting, lock rekeying, and propane all stand on site — bring the broken thing with you.",
-   "price": "Moderate ($$)",
+   "offerings": "Tools, paint, plumbing, electrical, lawn and garden, and power gear, plus sharpening, screen repair, glass cutting, lock rekeying, and propane on site",
+   "address": "846 Miller Valley Rd., Prescott, AZ 86301",
+   "phone": "(928) 445-6422",
+   "hours": "Monday–Saturday 8:00 AM–6:00 PM, Sunday 9:00 AM–5:00 PM",
+   "price": "$$",
    "website": "https://www.prescotttruevalue.com/",
    "review": {
     "text": "Wow, amazing store! They have everything you need and more! The prices are great and their staff is knowledgeable.",
-    "source": "Google review (review by nicole, quoted on the store’s own homepage)",
+    "source": "Google review (review by nicole, quoted on the store's own homepage)",
     "url": "https://www.prescotttruevalue.com/"
    },
-   "goodToKnow": "846 Miller Valley Rd., Prescott, AZ 86301. Open Monday–Saturday 8:00 AM–6:00 PM, Sunday 9:00 AM–5:00 PM. Phone (928) 445-6422. Price range $$. Good to know: sharpening, screen repair, glass cutting, lock rekeying, and propane all stand on site — bring the broken thing with you.",
+   "goodToKnow": "Sharpening, screen repair, glass cutting, lock rekeying, and propane all stand on site — bring the broken thing with you.",
    "why": "Because a broken hinge, a dull knife, or a torn screen should not eat a Rim Country day — these smiths will find you the right part, tell you how to use it, and sharpen what you brought in."
   },
   {
@@ -5471,6 +5471,36 @@
    },
    "goodToKnow": "voted Best Gift Shop in Payson, free lot parking, and Saturdays get busy — go Friday for a quiet browse.",
    "why": "Because a guest can solve half a gift list and all of a sweet tooth in one warm stop on the Beeline — and carry a taste of Payson home to the Valley Dwellers."
+  },
+  {
+   "slug": "wildflower-bread-company",
+   "name": "Wildflower Bread Company",
+   "category": "sweetrolls",
+   "town": "Sedona",
+   "date": "2026-12-12",
+   "lastChecked": "December 14, 2026",
+   "featured": "Saturday, December 12, 2026",
+   "edition": "Vol. 2612, No. 12",
+   "img": "wildflower-bread-company.jpg",
+   "alt": "Engraving of a baker carrying a tray of fresh loaves inside a timber-and-stone bakery",
+   "caption": "Fresh loaves and bread bowls at Wildflower, with the red rocks out the window.",
+   "teaser": "An Arizona-born bakery café at the Shops at Piñon Pointe, where the breads are baked in-house every day.",
+   "blurb": [
+    "An Arizona-born bakery café at the Shops at Piñon Pointe, right where Highway 89A meets the road to the red rocks. The breads are baked in-house every day — artisan loaves, pastries and the famous sourdough bread bowls — and the counter serves generous sandwiches, composed salads and breakfast plates like the lemon ricotta pancakes that travelers write home about. Eat on the patio with the red rocks standing over your shoulder."
+   ],
+   "offerings": "Artisan loaves, pastries, sourdough bread bowls, sandwiches, salads, and breakfast plates, baked and served in-house daily",
+   "address": "101 N State Route 89A, Sedona (the Shops at Piñon Pointe)",
+   "phone": "(928) 204-2223",
+   "hours": "Daily 8:00 AM–8:00 PM",
+   "price": "Moderate prices",
+   "website": "https://wildflowerbread.com/location/the-shops-at-pinon-pointe/",
+   "review": {
+    "text": "highly recommend the lemon ricotta pancakes!",
+    "source": "Google review",
+    "url": null
+   },
+   "goodToKnow": "Breakfast runs to 10:30 AM on weekdays and 2:00 PM on weekends, and the patio seats fill fast on bright Saturdays.",
+   "why": "Bread worth the drive down the canyon — send guests for a soup bread bowl and a patio seat under the red rocks."
   },
   {
    "slug": "big-scrvstorage",
@@ -8691,6 +8721,26 @@
    ]
   },
   {
+   "slug": "big-southwestern-private-services",
+   "name": "Southwestern Private Services",
+   "category": "home",
+   "big": true,
+   "lastChecked": "December 14, 2026",
+   "img": "big-southwestern-private-services.webp",
+   "website": "https://southwesterncompanies.com/private-services/",
+   "alt": "Engraving of a home-care attendant visiting a cottage in a high desert town - a woman attendant in her late twenties with an oval face, olive skin, wavy chestnut hair in a low ponytail and a slender build, carrying a woven basket of linens and bread, greeted at the door by an elderly man in his seventies with a weathered angular face, fair skin, bald head with white side hair, a white moustache and a stooped average build, juniper trees outside",
+   "intro": "The Old Linden Road care-keepers - personal-care attendants, homemakers and drivers who come to thy door, in Show Low.",
+   "locations": [
+    {
+     "hold": "Show Low",
+     "address": "580 E Old Linden Rd, Show Low",
+     "phone": "(928) 537-7601",
+     "hours": "Mon-Fri 7:30 AM-4 PM",
+     "note": "Per its own site, checked this run: a personal-care agency serving eastern Arizona since 2001 - help with daily living, homemaking and rides, by the client's care plan. It is a personal-care agency, not a skilled-nursing hall."
+    }
+   ]
+  },
+  {
    "slug": "big-compassus",
    "name": "Compassus – Payson",
    "category": "hospice",
@@ -9822,6 +9872,26 @@
      "phone": "(928) 708-0202",
      "hours": "Mon-Fri 8:30 AM-5 PM",
      "note": "Per research checked this run: durable medical equipment and home respiratory care - oxygen, CPAP and BiPAP, nebulizers, ventilators, enteral feeding and mobility gear. Weekend hours were not confirmed - ring ahead. Two older Prescott halls of this same chain, on Crossings Drive and Miller Valley Road, stand permanently closed; this Florentine Road hall is the live one."
+    }
+   ]
+  },
+  {
+   "slug": "big-goodwin-medical",
+   "name": "Goodwin Street Medical Supply",
+   "category": "equipment",
+   "big": true,
+   "lastChecked": "December 14, 2026",
+   "img": "big-goodwin-medical.webp",
+   "website": "http://www.goodwinmedical.com/",
+   "alt": "Engraving of a medical supply hall in a high desert town - a man keeper in his early sixties with a wide round face, light skin, grey hair in a fringe around a bald crown, spectacles and a portly build, showing a carved wooden cane to a woman customer in her mid-fifties with a heart-shaped face, tan skin, black hair streaked with grey in a bun and an average build, shelves of wooden crutches, canes and glass vessels behind the counter",
+   "intro": "The Willow Creek Road gear-keepers - a family-owned medical supply hall since 2002, in Prescott.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "1202 Willow Creek Rd, Prescott",
+     "phone": "(928) 541-1825",
+     "hours": "Mon-Fri 9 AM-5 PM; Sat 10 AM-2 PM",
+     "note": "Per its own site, checked this run: durable medical equipment and home medical supply. Many directories still list its old hall at 406 W Goodwin St - the Willow Creek Road address is the current one on its own contact page."
     }
    ]
   },
@@ -11372,6 +11442,26 @@
    ]
   },
   {
+   "slug": "big-gila-county-public-health",
+   "name": "Gila County Public Health Department",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 14, 2026",
+   "img": "big-gila-county-public-health.webp",
+   "website": "https://www.gilacountyaz.gov/government/health_and_emergency_services/health_services/index.php",
+   "alt": "Engraving of a county public health hall in a small mountain town - a woman health keeper in her early forties with a round face, light skin, dark brown hair in a single long braid and a sturdy build, handing a small glass vial to a young father in his late twenties with a narrow face, tan skin, short black hair, clean-shaven and a lean build, timber counter, shelves of glass bottles and ledgers, pine trees through the window",
+   "intro": "The county health hall on Main Street - public health services, clinics and testing for the Payson country, kept by Gila County.",
+   "locations": [
+    {
+     "hold": "Payson",
+     "address": "110 W Main St Ste A, Payson",
+     "phone": "(928) 474-1210",
+     "hours": "Mon-Fri 8 AM-5 PM",
+     "note": "Per the county's own site, checked this run: the Payson public health office. The (928) 474-7181 number on county pages is the WIC program line, not the main office."
+    }
+   ]
+  },
+  {
    "slug": "big-southwest-behavioral",
    "name": "Southwest Behavioral & Health Services – Aero Outpatient",
    "category": "mental",
@@ -12897,6 +12987,26 @@
      "phone": "(928) 775-0045",
      "hours": "Open 24 hours - nursing care round the clock",
      "note": "Per its own site, checked live this run: a 58-bed Medicare- and Medicaid-certified skilled nursing hall - 24-hour nursing, post-surgical and injury rehabilitation (physical, occupational and speech therapy), long-term care and palliative care."
+    }
+   ]
+  },
+  {
+   "slug": "big-haven-of-show-low",
+   "name": "Haven Of Show Low",
+   "category": "nursing",
+   "big": true,
+   "lastChecked": "December 14, 2026",
+   "img": "big-haven-of-show-low.webp",
+   "website": "https://www.havenhealthaz.com/locations/show-low/",
+   "alt": "Engraving of a skilled nursing and rehabilitation hall in a high desert town - an elderly woman patient in her early eighties with a long thin face, pale skin, straight silver hair worn loose past her shoulders and a frail tall build, taking steps between two wooden rails helped by a male nurse in his mid-thirties with a broad square face, medium brown skin, curly black hair cut short, a short beard and a solid muscular build, stone walls and arched windows",
+   "intro": "The Hunt Street nursing hall - a 58-bed skilled nursing and rehabilitation keep, across from Summit Healthcare, in Show Low.",
+   "locations": [
+    {
+     "hold": "Show Low",
+     "address": "2401 East Hunt Street, Show Low",
+     "phone": "(928) 537-5333",
+     "hours": "Open 24 hours",
+     "note": "Per research checked this run: state license active through January 2027; skilled nursing, physical, occupational and speech therapy, and wound care. Haven's own site renders the street as Hunt Drive. Do not confuse with the assisted-living hall at Suite A, (928) 985-7032. Visiting hours not separately published - ring ahead."
     }
    ]
   },
