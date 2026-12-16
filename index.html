@@ -309,6 +309,8 @@
       }
       .card h3 a { color: var(--ink); text-decoration: none; }
       .card h3 a:hover { color: var(--accent-deep); text-decoration: underline; }
+      .gp-code { font-size: .6em; font-weight: 400; color: var(--ink-soft); white-space: nowrap; letter-spacing: .02em; }
+      h1 .gp-code { font-size: .42em; }
       .card .meta {
         font-family: Georgia, "Times New Roman", serif;
         font-size: 14.5px;
@@ -847,6 +849,13 @@
       if (access === "call-only") return '<p class="map-line">Call only \u2014 there is no place to drive to.</p>';
       return "";
     }
+    /* The place's number, in small letters right after its name
+       (the Admin's form, 2026-12-16). The code stands in the
+       entry's own data, from the registry; an entry with no code
+       in the record shows its name alone. */
+    function gpCode(v) {
+      return v.code ? ' <span class="gp-code">(' + esc(v.code) + ')</span>' : '';
+    }
     function gpThumb(img, alt) {
       return '<img class="thumb gp-img" src="' + gpSmall(img) + '" data-full="' + img + '" alt="' + esc(alt) + '" loading="lazy" />';
     }
@@ -891,7 +900,7 @@
       h += '<a href="#/big/' + v.slug + '" aria-label="Open the full listing for ' + esc(v.name) + '">' + gpThumb(v.img, v.alt) + '</a>';
       h += '<div class="card-body">';
       h += '<p class="meta">' + esc(c.name) + " \u00B7 Directory entry \u00B7 " + v.locations.length + (v.locations.length === 1 ? " location" : " locations") + "</p>";
-      h += '<h3><a href="#/big/' + v.slug + '">' + esc(v.name) + "</a></h3>";
+      h += '<h3><a href="#/big/' + v.slug + '">' + esc(v.name) + "</a>" + gpCode(v) + "</h3>";
       h += '<p class="teaser">' + esc(v.intro) + "</p>";
       var holdsSeen = [];
       v.locations.forEach(function (L) { if (holdsSeen.indexOf(L.hold) === -1) holdsSeen.push(L.hold); });
@@ -920,9 +929,9 @@
       h += '<a href="#cat-' + v.category + '">' + esc(cat) + '</a><span class="sep">\u203A</span>';
       h += '<span aria-current="page">' + esc(v.name) + "</span></nav>";
       h += '<p class="dir-small">The Gilded Pages of the Holds \u00B7 A Directory for the Guests of Mogollon\u2019s Hearth</p>';
-      if (webUrl(v.website)) h += '<h1 class="fell"><a href="' + webUrl(v.website) + '" target="_blank" rel="noopener">' + esc(v.name) + "</a></h1>";
+      if (webUrl(v.website)) h += '<h1 class="fell"><a href="' + webUrl(v.website) + '" target="_blank" rel="noopener">' + esc(v.name) + "</a>" + gpCode(v) + "</h1>";
       else {
-        h += '<h1 class="fell">' + esc(v.name) + "</h1>";
+        h += '<h1 class="fell">' + esc(v.name) + gpCode(v) + "</h1>";
         h += '<p class="no-web">This house keeps no webpage to visit — but the directory remembers the way. <a href="#cat-' + v.category + '">\u2190 Back to the summary</a></p>';
       }
       h += '<p class="meta-line">' + esc(cat) + " \u00B7 Directory entry \u00B7 " + v.locations.length + (v.locations.length === 1 ? " location" : " locations") + "</p>";
@@ -1054,7 +1063,7 @@
       h += '<a href="#/vendor/' + v.slug + '" aria-label="Open the full page for ' + esc(v.name) + '">' + gpThumb(v.img, v.alt) + '</a>';
       h += '<div class="card-body">';
       h += '<p class="meta">' + esc(c.name) + ' \u00B7 ' + esc(v.town) + '</p>';
-      h += '<h3><a href="#/vendor/' + v.slug + '">' + esc(v.name) + '</a></h3>';
+      h += '<h3><a href="#/vendor/' + v.slug + '">' + esc(v.name) + '</a>' + gpCode(v) + '</h3>';
       h += '<p class="teaser">' + esc(v.teaser) + '</p>';
       if (v.sweetroll) h += '<p class="sw-line"><span class="sw-label">Sweetroll Watch \u2014 </span>' + esc(v.sweetroll) + '</p>';
       h += '<p class="featured-line"><a href="' + editionURL(v) + '">' + esc(scrollCite(v)) + '</a></p>';
@@ -1227,9 +1236,9 @@
       h += '<a href="#cat-' + v.category + '">' + esc(cat) + '</a><span class="sep">\u203A</span>';
       h += '<span aria-current="page">' + esc(v.name) + '</span></nav>';
       h += '<p class="dir-small">The Gilded Pages of the Holds \u00B7 A Merchant Directory for the Guests of Mogollon\u2019s Hearth</p>';
-      if (webUrl(v.website)) h += '<h1 class="fell"><a href="' + webUrl(v.website) + '" target="_blank" rel="noopener">' + esc(v.name) + '</a></h1>';
+      if (webUrl(v.website)) h += '<h1 class="fell"><a href="' + webUrl(v.website) + '" target="_blank" rel="noopener">' + esc(v.name) + '</a>' + gpCode(v) + '</h1>';
       else {
-        h += '<h1 class="fell">' + esc(v.name) + '</h1>';
+        h += '<h1 class="fell">' + esc(v.name) + gpCode(v) + '</h1>';
         h += '<p class="no-web">This house keeps no webpage to visit — but the directory remembers the way. <a href="#cat-' + v.category + '">\u2190 Back to the summary</a></p>';
       }
       h += '<p class="meta-line">' + esc(cat) + ' \u00B7 ' + esc(v.town) + ' \u00B7 <a href="' + editionURL(v) + '">' + esc(scrollCite(v)) + '</a></p>';
