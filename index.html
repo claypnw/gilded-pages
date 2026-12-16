@@ -69,7 +69,7 @@
       a { color: var(--accent); }
       a:hover { color: var(--accent-deep); }
 
-      .wrap { max-width: none; width: 100%; margin: 0; padding: 0 20px 56px; }
+      .wrap { max-width: none; margin: 0; padding: 0 20px 56px; }
 
       /* ---------- page header band ---------- */
       .masthead {
@@ -144,16 +144,14 @@
         display: inline-block;
         font-family: "Alegreya SC", Georgia, serif;
         font-size: 15px;
-        font-weight: 700;
-        color: #fff;
-        background: #542d1b;
-        border: 2px solid #2f1a12;
-        border-radius: 9px;
-        padding: 11px 18px;
-        min-height: 50px;
+        color: var(--ink);
+        background: var(--card);
+        border: 1px solid var(--card-line);
+        border-bottom: 3px solid var(--accent);
+        padding: 6px 12px 5px;
         cursor: pointer;
       }
-      .tabs .tab-btn:hover { background: #6a3d24; color: #fff; }
+      .tabs .tab-btn:hover { background: var(--quote-bg); color: var(--accent-deep); }
 
       /* ---------- the search (added 2026-12-06, Clay's design) ---------- */
       .gp-search-panel {
@@ -204,31 +202,27 @@
         margin-top: 10px;
         font-family: "Alegreya SC", Georgia, serif;
         font-size: 15px;
-        font-weight: 700;
-        color: #fff;
-        background: #542d1b;
-        border: 2px solid #2f1a12;
-        border-radius: 9px;
-        padding: 11px 18px;
-        min-height: 50px;
+        color: var(--ink);
+        background: var(--paper);
+        border: 1px solid var(--card-line);
+        border-bottom: 3px solid var(--accent);
+        padding: 6px 12px 5px;
         cursor: pointer;
       }
-      .gp-search-clear:hover { background: #6a3d24; color: #fff; }
+      .gp-search-clear:hover { background: var(--quote-bg); color: var(--accent-deep); }
       .gp-search-allrow { margin-top: 12px; }
       .gp-search-all {
         font-family: "Alegreya SC", Georgia, serif;
         font-size: 15px;
-        font-weight: 700;
-        color: #fff;
-        background: #542d1b;
-        border: 2px solid #2f1a12;
-        border-radius: 9px;
-        padding: 11px 18px;
-        min-height: 50px;
+        color: var(--ink);
+        background: var(--paper);
+        border: 1px solid var(--card-line);
+        border-bottom: 3px solid var(--accent);
+        padding: 6px 12px 5px;
         cursor: pointer;
         margin-right: 8px;
       }
-      .gp-search-all:hover { background: #6a3d24; color: #fff; }
+      .gp-search-all:hover { background: var(--quote-bg); color: var(--accent-deep); }
 
       /* ---------- category sections ---------- */
       .cat-section { margin-top: 42px; scroll-margin-top: 18px; }
@@ -264,7 +258,7 @@
         margin: 0;
       }
 
-      .vendor-list { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 20px; width: 100%; max-width: none; }
+      .vendor-list { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 20px; }
       @media (min-width: 760px) { .vendor-list { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 1280px) { .vendor-list { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 1760px) { .vendor-list { grid-template-columns: repeat(4, 1fr); } }
@@ -398,11 +392,11 @@
         color: var(--accent-deep);
         margin: 0;
       }
-      .vendor-grid { display: grid; grid-template-columns: 1fr; gap: 26px; width: 100%; max-width: none; }
+      .vendor-grid { display: grid; grid-template-columns: 1fr; gap: 26px; }
       @media (min-width: 820px) {
         .vendor-grid { grid-template-columns: 1.15fr 1fr; gap: 34px; align-items: start; }
       }
-      figure.engraving { margin: 0 auto 26px; max-width: none; width: 100%; }
+      figure.engraving { margin: 0 auto 26px; max-width: 880px; }
       figure.engraving img {
         width: 100%;
         display: block;
@@ -679,7 +673,7 @@
         margin: 0 0 12px;
         color: var(--accent-deep);
       }
-      .trailer-grid { display: grid; grid-template-columns: 1fr; gap: 18px; width: 100%; max-width: none; }
+      .trailer-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
       @media (min-width: 760px) { .trailer-grid { grid-template-columns: repeat(3, 1fr); } }
       .trailer h4 {
         font-family: "Alegreya SC", Georgia, serif;
@@ -760,7 +754,7 @@
 </style>
 </head>
   <body>
-  <a class="mh-help-tab" href="help-gilded.html" aria-label="Help — stuck? Need a hand?"><span class="mh-help-band"><span class="mh-help-pad"></span></span><span class="mh-help-words">Stuck?<br>Need a<br>hand?</span></a>
+  <a class="mh-help-tab" href="help-gilded.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-pad"></span></span><span class="mh-help-words">help</span></a>
 
     <a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">&larr; Back</a>
     <div class="wrap" id="app"></div>
@@ -1451,7 +1445,7 @@
       }
     }
     function showDataError() {
-      app.innerHTML = '<main><p style="max-width:none;width:100%;margin:30px auto;padding:0 16px;font-size:18px">The ledger can’t be reached just now \u2014 a flash flood blocks the road ahead. Try again in a little while.</p></main>';
+      app.innerHTML = '<main><p style="max-width:1200px;margin:30px auto;padding:0 16px;font-size:18px">The ledger can’t be reached just now \u2014 a flash flood blocks the road ahead. Try again in a little while.</p></main>';
     }
     fetch("https://raw.githubusercontent.com/claypnw/gilded-pages/data/gilded-data.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
       if (!r.ok) throw new Error("the data read failed");
@@ -1519,6 +1513,6 @@
   }
 })();
 </script>
-  <a class="mh-help-footlink" href="help-gilded.html">Help — stuck? Need a hand?</a>
+  <a class="mh-help-footlink" href="help-gilded.html">help</a>
 </body>
 </html>
