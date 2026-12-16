@@ -804,7 +804,7 @@
     }
     function editionHash(v) { return "#edition-" + v.date; }
     function editionURL(v) { return ARCHIVE_URL + editionHash(v); }
-    function scrollCite(v) { return "Featured in The Payson Morning Scroll \u2014 " + v.edition + " \u00B7 " + v.featured; }
+    function scrollCite(v) { return "Featured in The Morning Scroll \u2014 " + v.edition + " \u00B7 " + v.featured; }
     function mapsURL(addr) { return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(addr); }
     function addrLink(addr) { return '<a href="' + mapsURL(addr) + '" target="_blank" rel="noopener">' + esc(addr) + '</a>'; }
 
@@ -1113,8 +1113,8 @@
       h += '<header class="masthead"><div class="rule-top"></div>';
       h += '<h1 class="dir-title fell-sc">The Gilded Pages of the Holds</h1>';
       h += '<div class="masthead-grid"><div>';
-      h += '<p class="dir-sub">A directory of the merchants featured in The Payson Morning Scroll \u2014 plus the great provisioning halls, inns, and road services of the Holds \u2014 gathered in one ledger and sorted by trade, so a guest of Mogollon\u2019s Hearth can find a feast, a forge, or a fine sweetroll without asking a single guard (because you know they\u2019re just waiting to tell you how they used to be an adventurer too, until they took an arrow to the knee!).</p>';
-      h += '<p class="featured-line">New merchants are entered in this ledger as The Payson Morning Scroll commends them, week by week. Should any word here have grown stale \u2014 a door moved, an hour changed, a price gone astray \u2014 send word to the Hearth and we shall set the record straight.</p>';
+      h += '<p class="dir-sub">A directory of the merchants featured in The Morning Scroll \u2014 plus the great provisioning halls, inns, and road services of the Holds \u2014 gathered in one ledger and sorted by trade, so a guest of Mogollon\u2019s Hearth can find a feast, a forge, or a fine sweetroll without asking a single guard (because you know they\u2019re just waiting to tell you how they used to be an adventurer too, until they took an arrow to the knee!).</p>';
+      h += '<p class="featured-line">New merchants are entered in this ledger as The Morning Scroll commends them, week by week. Should any word here have grown stale \u2014 a door moved, an hour changed, a price gone astray \u2014 send word to the Hearth and we shall set the record straight.</p>';
       h += '</div>';
       h += '</div>';
       h += '<ul class="tabs" aria-label="Jump to a trade">';
@@ -1195,10 +1195,10 @@
       h += '<h3 class="tr-title">How to use these Pages</h3>';
       h += '<div class="trailer-grid">';
       h += '<div><h4>Finding a merchant</h4><p>Merchants are enrolled by trade, not by name — feast-halls with feast-halls, smiths with smiths. Use the trade tabs at the top of this page to jump straight to a section, then open any merchant\u2019s own page for the full entry.</p></div>';
-      h += '<div><h4>On each merchant\u2019s page</h4><p>The full write-up exactly as The Payson Morning Scroll printed it, the engraver\u2019s likeness, a traveler\u2019s review in their own words, and the practical ledger: address, phone, hours, prices, website, and one good thing to know before you set out.</p></div>';
-      h += '<div><h4>Kept current</h4><p>Each time The Payson Morning Scroll features a new merchant, that merchant is enrolled here under its trade. Hours and prices are as printed on the day featured; when in doubt, call ahead — even the finest ledger cannot chase a changed closing time.</p></div>';
+      h += '<div><h4>On each merchant\u2019s page</h4><p>The full write-up exactly as The Morning Scroll printed it, the engraver\u2019s likeness, a traveler\u2019s review in their own words, and the practical ledger: address, phone, hours, prices, website, and one good thing to know before you set out.</p></div>';
+      h += '<div><h4>Kept current</h4><p>Each time The Morning Scroll features a new merchant, that merchant is enrolled here under its trade. Hours and prices are as printed on the day featured; when in doubt, call ahead — even the finest ledger cannot chase a changed closing time.</p></div>';
       h += '</div>';
-      h += '<p>The full editions live in <a href="' + ARCHIVE_URL + '">The Payson Morning Scroll archive</a> — every merchant\u2019s page links back to the very edition that honored them.</p>';
+      h += '<p>The full editions live in <a href="' + ARCHIVE_URL + '">The Morning Scroll archive</a> — every merchant\u2019s page links back to the very edition that honored them.</p>';
       h += '<p class="colophon">The Gilded Pages of the Holds \u00B7 Kept for the guests of Mogollon\u2019s Hearth \u00B7 Cured in pine smoke and copperleaf, against moth and mildew alike</p>';
       h += '</footer>';
       app.innerHTML = h;
@@ -1296,7 +1296,7 @@
       h += '</ul></div>';
       h += '<div><h4>In the Scroll</h4><ul>';
       h += '<li><a href="' + editionURL(v) + '">' + esc(scrollCite(v)) + '</a></li>';
-      h += '<li><a href="' + ARCHIVE_URL + '">The Payson Morning Scroll archive</a></li>';
+      h += '<li><a href="' + ARCHIVE_URL + '">The Morning Scroll archive</a></li>';
       h += '</ul></div>';
       h += '</div>';
       h += '<a class="back-top" href="#cat-' + v.category + '">More ' + esc(cat) + '</a>';
@@ -1319,7 +1319,7 @@
       h += '<span aria-current="page">' + esc(f.name) + '</span></nav>';
       h += '<p class="dir-small">The Gilded Pages of the Holds \u00B7 The Afterword of Pure Jest, Filed at the Very Back</p>';
       h += '<h1 class="fell">' + esc(f.name) + '</h1>';
-      h += '<p class="meta-line">Mail Order Skyrim \u00B7 ' + esc(f.trade) + ' \u00B7 Never featured in The Payson Morning Scroll</p>';
+      h += '<p class="meta-line">Mail Order Skyrim \u00B7 ' + esc(f.trade) + ' \u00B7 Never featured in The Morning Scroll</p>';
       h += '</header>';
 
       h += '<main>';
@@ -1343,7 +1343,7 @@
       h += factRow("Where to find them", esc(f.where));
       h += factRow("Hours", esc(f.hours));
       h += factRow("Coin accepted", esc(f.coin));
-      h += factRow("Standing in the Scroll", "Never featured in The Payson Morning Scroll \u2014 a figment filed under jest, kept far from the true ledger");
+      h += factRow("Standing in the Scroll", "Never featured in The Morning Scroll \u2014 a figment filed under jest, kept far from the true ledger");
       h += '</dl>';
       h += '</div>';
       h += '</div></main>';
