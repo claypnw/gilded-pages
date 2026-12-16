@@ -47,15 +47,6 @@
           --quote-bg: #2a241d;
           --shadow: rgba(0, 0, 0, 0.55);
         }
-        /* The sheet is the Scroll's parchment in every light: inside
-           the sheet the light dress stands, dark scheme or no. */
-        .wrap {
-          --paper: #f3eee3; --paper-deep: #e9dfc9; --paper-edge: #d9c9a8;
-          --card: #f7f1e4; --card-line: #8f8068; --ink: #211e19;
-          --ink-soft: #6b6257; --accent: #b54f24; --accent-deep: #542d1b;
-          --gold: #b54f24; --quote-bg: #efe6d0;
-          --shadow: rgba(33, 30, 25, 0.25);
-        }
       }
       * { box-sizing: border-box; }
       html { scroll-behavior: smooth; }
@@ -65,11 +56,12 @@
         font-family: "Source Sans 3", "Trebuchet MS", sans-serif;
         font-size: 17px;
         line-height: 1.55;
-        /* The dark ground around the sheet (the Admin's word,
-           2026-12-16): the page stands as one sheet of the Scroll's
-           own parchment on this ground — see .wrap below. */
-        background: #171008;
-        padding: 18px;
+        background:
+          radial-gradient(ellipse 60% 40% at 12% 8%, rgba(181, 79, 36, 0.14), transparent 70%),
+          radial-gradient(ellipse 50% 35% at 88% 22%, rgba(143, 128, 104, 0.14), transparent 70%),
+          radial-gradient(ellipse 70% 50% at 50% 95%, rgba(84, 45, 27, 0.10), transparent 70%),
+          linear-gradient(160deg, var(--paper) 0%, var(--paper-deep) 55%, var(--paper) 100%);
+        background-color: var(--paper);
         min-height: 100vh;
       }
       .fell { font-family: "Alegreya SC", Georgia, serif; }
@@ -77,14 +69,7 @@
       a { color: var(--accent); }
       a:hover { color: var(--accent-deep); }
 
-      /* The sheet itself: the Scroll's own parchment (scroll-parchment.jpg,
-         composed as the Scroll's builder composes its sheet), stretched
-         to the sheet's full size; the words keep their measures, set in
-         from the scorched rim. */
-      .wrap {
-        max-width: none; margin: 0; padding: 26px 38px 64px;
-        background: #e8c98c url("scroll-parchment.jpg") 0 0 / 100% 100% no-repeat;
-      }
+      .wrap { max-width: none; margin: 0; padding: 0 20px 56px; }
 
       /* ---------- page header band ---------- */
       .masthead {
@@ -159,14 +144,16 @@
         display: inline-block;
         font-family: "Alegreya SC", Georgia, serif;
         font-size: 15px;
-        color: var(--ink);
-        background: var(--card);
-        border: 1px solid var(--card-line);
-        border-bottom: 3px solid var(--accent);
-        padding: 6px 12px 5px;
+        font-weight: 700;
+        color: #fff;
+        background: #542d1b;
+        border: 2px solid #2f1a12;
+        border-radius: 9px;
+        padding: 11px 18px;
+        min-height: 50px;
         cursor: pointer;
       }
-      .tabs .tab-btn:hover { background: var(--quote-bg); color: var(--accent-deep); }
+      .tabs .tab-btn:hover { background: #6a3d24; color: #fff; }
 
       /* ---------- the search (added 2026-12-06, Clay's design) ---------- */
       .gp-search-panel {
@@ -217,27 +204,31 @@
         margin-top: 10px;
         font-family: "Alegreya SC", Georgia, serif;
         font-size: 15px;
-        color: var(--ink);
-        background: var(--paper);
-        border: 1px solid var(--card-line);
-        border-bottom: 3px solid var(--accent);
-        padding: 6px 12px 5px;
+        font-weight: 700;
+        color: #fff;
+        background: #542d1b;
+        border: 2px solid #2f1a12;
+        border-radius: 9px;
+        padding: 11px 18px;
+        min-height: 50px;
         cursor: pointer;
       }
-      .gp-search-clear:hover { background: var(--quote-bg); color: var(--accent-deep); }
+      .gp-search-clear:hover { background: #6a3d24; color: #fff; }
       .gp-search-allrow { margin-top: 12px; }
       .gp-search-all {
         font-family: "Alegreya SC", Georgia, serif;
         font-size: 15px;
-        color: var(--ink);
-        background: var(--paper);
-        border: 1px solid var(--card-line);
-        border-bottom: 3px solid var(--accent);
-        padding: 6px 12px 5px;
+        font-weight: 700;
+        color: #fff;
+        background: #542d1b;
+        border: 2px solid #2f1a12;
+        border-radius: 9px;
+        padding: 11px 18px;
+        min-height: 50px;
         cursor: pointer;
         margin-right: 8px;
       }
-      .gp-search-all:hover { background: var(--quote-bg); color: var(--accent-deep); }
+      .gp-search-all:hover { background: #6a3d24; color: #fff; }
 
       /* ---------- category sections ---------- */
       .cat-section { margin-top: 42px; scroll-margin-top: 18px; }
