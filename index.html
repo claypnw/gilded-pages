@@ -299,8 +299,8 @@
          tiny "Top" button at the very bottom, middle, that takes the reader
          back to the top of the page. */
       .card-top-wrap { text-align: center; margin-top: auto; padding-top: 8px; }
-      .gp-top-btn { font-family: inherit; font-size: 11px; letter-spacing: 0.08em; background: none; border: 1px solid var(--card-line); color: var(--ink-soft); border-radius: 999px; padding: 2px 12px; cursor: pointer; }
-      .gp-top-btn:hover, .gp-top-btn:focus { color: var(--ink); border-color: var(--ink); }
+      .gp-top-btn { font-family: inherit; font-size: 11px; letter-spacing: 0.08em; background: #542d1b; border: 2px solid #2f1a12; color: #fff; border-radius: 9px; padding: 11px 18px; min-height: 50px; font-weight: 700; cursor: pointer; }
+      .gp-top-btn:hover, .gp-top-btn:focus { color: #fff; background: #6a3d24; border-color: #2f1a12; }
       .card img.thumb.gp-img { filter: sepia(0.25) saturate(0.85) blur(6px); transition: filter 0.6s ease; }
       .card img.thumb.gp-img.gp-done { filter: sepia(0.25) saturate(0.85); }
       figure.engraving img.gp-img { filter: sepia(0.22) saturate(0.85) blur(6px); transition: filter 0.6s ease; }
@@ -737,8 +737,7 @@
   <style>
   /* THE HELP TAB (the standing drawing): the one Band-Aid mark of
      help — tan plaster, brown edge, dotted, turned -20 degrees,
-     with the word help written on the bandage itself. The whole
-     bandage is the button: a tap anywhere on it opens help. */
+     pale pad, over the words in the dark chip. */
   .mh-help-tab{
     position:fixed;right:0;top:36%;width:44px;z-index:45;
     text-align:center;text-decoration:none;
@@ -751,16 +750,25 @@
     background-size:8px 8px;background-position:center;
     transform:rotate(-20deg);box-shadow:0 1px 3px rgba(0,0,0,.55);
   }
-  .mh-help-onband{
-    display:block;position:absolute;left:50%;top:50%;
-    transform:translate(-50%,-52%);
-    font-size:10px;font-weight:bold;letter-spacing:.3px;line-height:1;
-    color:#4a2a0e;white-space:nowrap;
+  .mh-help-pad{
+    display:block;position:absolute;left:50%;top:50%;width:13px;height:10px;
+    margin:-5px 0 0 -7px;background:#f0d7ae;border-radius:2px;
+  }
+  .mh-help-words{
+    display:block;margin-top:7px;padding:3px 1px;font-size:12.5px;line-height:1.25;
+    color:#ffe9b0;background:#2e2013;border:1px solid #6b5320;border-radius:7px;
+  }
+  .mh-help-footlink{display:none}
+  @media (max-width:784px){
+    .mh-help-tab{display:none}
+    .mh-help-footlink{
+      display:block;text-align:center;font-size:16px;color:#ffe9b0;margin:12px 0 2px;
+    }
   }
 </style>
 </head>
   <body>
-  <a class="mh-help-tab" href="help-gilded.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-onband">help</span></span></a>
+  <a class="mh-help-tab" href="help-gilded.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-pad"></span></span><span class="mh-help-words">help</span></a>
 
     <a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">&larr; Back</a>
     <div class="wrap" id="app"></div>
@@ -1526,5 +1534,6 @@
   }
 })();
 </script>
+  <a class="mh-help-footlink" href="help-gilded.html">help</a>
 </body>
 </html>
