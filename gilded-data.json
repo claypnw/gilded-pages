@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-09",
- "count": 828,
+ "count": 836,
  "categories": [
   {
    "id": "pharmacy",
@@ -2046,6 +2046,36 @@
    },
    "goodToKnow": "Plan around the Tuesday–Wednesday closing.",
    "why": "Because every mead hall worth its salt brews its own — and this one pours small-batch ales under the red rocks, an hour’s ride from the Hearth and worth every mile."
+  },
+  {
+   "slug": "midtown-yard",
+   "name": "Midtown Yard",
+   "category": "meadhalls",
+   "town": "Star Valley",
+   "date": "2026-12-16",
+   "lastChecked": "December 16, 2026",
+   "featured": "Wednesday, December 16, 2026",
+   "edition": "Vol. 2612, No. 16",
+   "img": "midtown-yard.jpg",
+   "alt": "Engraving of a merry timber-and-stone mead hall grill, with guests eating wings and tri-tip at long wooden tables",
+   "caption": "Midtown Yard in Star Valley, as our court engraver imagines its mead-hall welcome.",
+   "teaser": "A lively bar and grill on Highway 260 in Star Valley, serving double smash burgers, chicken wings, and a smoked tri-tip sandwich — with karaoke, trivia, and live music most weekends.",
+   "blurb": [
+    "A lively bar and grill on Highway 260 in Star Valley, serving double smash burgers, chicken wings praised as the best in town, a smoked tri-tip sandwich, and house-made chips — with karaoke, trivia, and live music most weekends. A little hearth-magic keeps the tri-tip smoking low and slow over cherry wood while the bards tune up, so the meat is tender and the songs start on time. Try the wings first, then the tri-tip sandwich on its grilled hoagie roll."
+   ],
+   "offerings": "Smash burgers, chicken wings, smoked tri-tip sandwich, house-made chips, karaoke, trivia, and live music",
+   "address": "3870 E. AZ Hwy 260, Star Valley, AZ 85541",
+   "phone": "(928) 363-4074",
+   "hours": "Mon–Thu and Sun 11:00 AM–10:00 PM, Fri–Sat 11:00 AM–2:00 AM",
+   "price": "Moderate prices",
+   "website": "http://www.midtownyardstarvalley.com/",
+   "review": {
+    "text": "great atmosphere good food friendly staff all around a fun place",
+    "source": "a Restaurantji review",
+    "url": "https://www.restaurantji.com/az/payson/midtown-yard-/"
+   },
+   "goodToKnow": "Thursday is the free karaoke party, 7:00 to 10:00 PM — come for supper and stay for the singing.",
+   "why": "Great Praise is Great! — the Hearth sends guests here for wings, tri-tip, and a mead-hall night of music and karaoke, all in one warm room."
   },
   {
    "slug": "rim-country-recreation-rentals",
@@ -7651,6 +7681,26 @@
    ]
   },
   {
+   "slug": "big-around-the-mountain-pediatric-dentistry",
+   "name": "Around the Mountain Pediatric Dentistry",
+   "category": "dental",
+   "big": true,
+   "lastChecked": "December 16, 2026",
+   "img": "big-around-the-mountain-pediatric-dentistry.webp",
+   "website": "https://www.aroundthemountaindental.com/",
+   "alt": "Engraving of a children's dental hall in a small Arizona town with red hills behind - a woman dentist in her mid-thirties with a narrow oval face, fair skin, straight auburn hair in a high ponytail and a petite build, showing a carved wooden tooth model to a young boy patient of about seven with a round face, tan skin, short messy dark brown hair and a small build, seated in a sturdy wooden chair, shelves of glass bottles and brass instruments behind",
+   "intro": "The Alamos Drive tooth-healers for the young - a children's dental hall in Cottonwood, from a house founded in Flagstaff in 2009.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "10 N Alamos Dr, Cottonwood",
+     "phone": "(928) 634-6641",
+     "hours": "Mon-Thu 8 AM-12 PM and 1-5 PM; Fri 8 AM-3 PM; Sat-Sun closed",
+     "note": "Per its own site, checked this run: pediatric dentistry for children, founded in Flagstaff in 2009 by Dr. Jessica L. Robertson; the Cottonwood hall stands at this address and phone on the practice's own site, and the federal provider record agrees. An older provider record names this practice Cottonwood Children's Dentistry at the same address and phone - that is this hall's earlier name, not a second practice. One directory lists a different phone, (928) 975-5808, that no official source supports - do not use it."
+    }
+   ]
+  },
+  {
    "slug": "big-davita-cottonwood",
    "name": "DaVita Cottonwood Dialysis",
    "category": "dialysis",
@@ -8767,6 +8817,26 @@
      "phone": "(928) 642-4683",
      "hours": "Hours not confirmed",
      "note": "Per research checked this run: Cardinal Home Care, LLC, founded in 2005 in Fountain Hills, expanded in 2019 to serve Prescott and Prescott Valley; care is given in clients' own homes, so no Prescott street address stands — the number above is its Prescott / Prescott Valley office line, printed on its own site. Non-medical home care only: personal care, housekeeping, transportation, and companionship for elders, with 24-hour and live-in assistance available; it is not skilled home health. Its only published address is a mailing box in Fountain Hills, which is not a Prescott office."
+    }
+   ]
+  },
+  {
+   "slug": "big-southwestern-private-services",
+   "name": "Southwestern Private Services",
+   "category": "home",
+   "big": true,
+   "lastChecked": "December 14, 2026",
+   "img": "big-southwestern-private-services.webp",
+   "website": "https://southwesterncompanies.com/private-services/",
+   "alt": "Engraving of a home-care attendant visiting a cottage in a high desert town - a woman attendant in her late twenties with an oval face, olive skin, wavy chestnut hair in a low ponytail and a slender build, carrying a woven basket of linens and bread, greeted at the door by an elderly man in his seventies with a weathered angular face, fair skin, bald head with white side hair, a white moustache and a stooped average build, juniper trees outside",
+   "intro": "The Old Linden Road care-keepers - personal-care attendants, homemakers and drivers who come to thy door, in Show Low.",
+   "locations": [
+    {
+     "hold": "Show Low",
+     "address": "580 E Old Linden Rd, Show Low",
+     "phone": "(928) 537-7601",
+     "hours": "Mon-Fri 7:30 AM-4 PM",
+     "note": "Per its own site, checked this run: a personal-care agency serving eastern Arizona since 2001 - help with daily living, homemaking and rides, by the client's care plan. It is a personal-care agency, not a skilled-nursing hall."
     }
    ]
   },
@@ -9902,6 +9972,26 @@
      "phone": "(928) 708-0202",
      "hours": "Mon-Fri 8:30 AM-5 PM",
      "note": "Per research checked this run: durable medical equipment and home respiratory care - oxygen, CPAP and BiPAP, nebulizers, ventilators, enteral feeding and mobility gear. Weekend hours were not confirmed - ring ahead. Two older Prescott halls of this same chain, on Crossings Drive and Miller Valley Road, stand permanently closed; this Florentine Road hall is the live one."
+    }
+   ]
+  },
+  {
+   "slug": "big-goodwin-medical",
+   "name": "Goodwin Street Medical Supply",
+   "category": "equipment",
+   "big": true,
+   "lastChecked": "December 14, 2026",
+   "img": "big-goodwin-medical.webp",
+   "website": "http://www.goodwinmedical.com/",
+   "alt": "Engraving of a medical supply hall in a high desert town - a man keeper in his early sixties with a wide round face, light skin, grey hair in a fringe around a bald crown, spectacles and a portly build, showing a carved wooden cane to a woman customer in her mid-fifties with a heart-shaped face, tan skin, black hair streaked with grey in a bun and an average build, shelves of wooden crutches, canes and glass vessels behind the counter",
+   "intro": "The Willow Creek Road gear-keepers - a family-owned medical supply hall since 2002, in Prescott.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "1202 Willow Creek Rd, Prescott",
+     "phone": "(928) 541-1825",
+     "hours": "Mon-Fri 9 AM-5 PM; Sat 10 AM-2 PM",
+     "note": "Per its own site, checked this run: durable medical equipment and home medical supply. Many directories still list its old hall at 406 W Goodwin St - the Willow Creek Road address is the current one on its own contact page."
     }
    ]
   },
@@ -11452,6 +11542,66 @@
    ]
   },
   {
+   "slug": "big-gila-county-public-health",
+   "name": "Gila County Public Health Department",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 14, 2026",
+   "img": "big-gila-county-public-health.webp",
+   "website": "https://www.gilacountyaz.gov/government/health_and_emergency_services/health_services/index.php",
+   "alt": "Engraving of a county public health hall in a small mountain town - a woman health keeper in her early forties with a round face, light skin, dark brown hair in a single long braid and a sturdy build, handing a small glass vial to a young father in his late twenties with a narrow face, tan skin, short black hair, clean-shaven and a lean build, timber counter, shelves of glass bottles and ledgers, pine trees through the window",
+   "intro": "The county health hall on Main Street - public health services, clinics and testing for the Payson country, kept by Gila County.",
+   "locations": [
+    {
+     "hold": "Payson",
+     "address": "110 W Main St Ste A, Payson",
+     "phone": "(928) 474-1210",
+     "hours": "Mon-Fri 8 AM-5 PM",
+     "note": "Per the county's own site, checked this run: the Payson public health office. The (928) 474-7181 number on county pages is the WIC program line, not the main office."
+    }
+   ]
+  },
+  {
+   "slug": "big-vitalife-longevity-medicine",
+   "name": "VitaLife Longevity Medicine",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 16, 2026",
+   "img": "big-vitalife-longevity-medicine.webp",
+   "website": "https://vitalifelongevitymed.com/",
+   "alt": "Engraving of a small medical clinic hall in a high desert town - a woman healer in her early forties with a broad square face, medium olive skin, thick black hair in a loose braid over one shoulder and a strong medium build, holding an open ledger and speaking with an elderly man patient in his late sixties with a long weathered face, light skin, thinning white hair combed back, a trimmed grey beard and a lean tall build, stone walls, shelves of herb bundles and glass vials, juniper trees outside the door",
+   "intro": "The White Mountain Road healers of the long road - a direct primary care and longevity clinic in Show Low.",
+   "locations": [
+    {
+     "hold": "Show Low",
+     "address": "4461 S White Mountain Rd Ste D4, Show Low",
+     "phone": "(928) 270-2515",
+     "hours": "Mon-Fri 8 AM-12 PM and 1-5 PM",
+     "note": "Per its own site, checked this run: direct primary care and longevity medicine, founded by Courtney Contreras, PA-C; Dr. Jacob Oldham, MD also stands on the practice's site. The phone above takes calls and texts, per the site."
+    }
+   ]
+  },
+  {
+   "slug": "big-grace-direct-primary-care",
+   "name": "GRACE Direct Primary Care",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 16, 2026",
+   "img": "big-grace-direct-primary-care.webp",
+   "website": "https://choosegrace.life/",
+   "alt": "Engraving of a small family medical office with granite boulders and pine forest at the window - a woman healer in her late forties with a heart-shaped face, warm brown skin, curly silver-streaked dark hair cut to the shoulders and a sturdy average build, taking the pulse of a woman patient in her fifties with a diamond-shaped face, pale skin, long straight blonde hair in a low braid and a slender build, wooden examination table, brass scales and shelves of ledgers and bottles behind",
+   "intro": "The Commerce Center Circle healers - a direct primary care hall for grown folk, in Prescott.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "1955 Commerce Center Cir Ste D, Prescott",
+     "phone": "(928) 277-1099",
+     "hours": "Mon-Thu 8 AM-4:30 PM; Fri 8 AM-12:30 PM",
+     "note": "Per its own site, checked this run: direct primary care for adults 18 and over, kept by Tammy Frost, PA-C; occasional Saturday and evening hours by appointment. Its site's fine print also carries a stray (623) number that stands nowhere in its contact pages - the number above is the one its own contact block and the Prescott Chamber print."
+    }
+   ]
+  },
+  {
    "slug": "big-southwest-behavioral",
    "name": "Southwest Behavioral & Health Services – Aero Outpatient",
    "category": "mental",
@@ -12977,6 +13127,26 @@
      "phone": "(928) 775-0045",
      "hours": "Open 24 hours - nursing care round the clock",
      "note": "Per its own site, checked live this run: a 58-bed Medicare- and Medicaid-certified skilled nursing hall - 24-hour nursing, post-surgical and injury rehabilitation (physical, occupational and speech therapy), long-term care and palliative care."
+    }
+   ]
+  },
+  {
+   "slug": "big-haven-of-show-low",
+   "name": "Haven Of Show Low",
+   "category": "nursing",
+   "big": true,
+   "lastChecked": "December 14, 2026",
+   "img": "big-haven-of-show-low.webp",
+   "website": "https://www.havenhealthaz.com/locations/show-low/",
+   "alt": "Engraving of a skilled nursing and rehabilitation hall in a high desert town - an elderly woman patient in her early eighties with a long thin face, pale skin, straight silver hair worn loose past her shoulders and a frail tall build, taking steps between two wooden rails helped by a male nurse in his mid-thirties with a broad square face, medium brown skin, curly black hair cut short, a short beard and a solid muscular build, stone walls and arched windows",
+   "intro": "The Hunt Street nursing hall - a 58-bed skilled nursing and rehabilitation keep, across from Summit Healthcare, in Show Low.",
+   "locations": [
+    {
+     "hold": "Show Low",
+     "address": "2401 East Hunt Street, Show Low",
+     "phone": "(928) 537-5333",
+     "hours": "Open 24 hours",
+     "note": "Per research checked this run: state license active through January 2027; skilled nursing, physical, occupational and speech therapy, and wound care. Haven's own site renders the street as Hunt Drive. Do not confuse with the assisted-living hall at Suite A, (928) 985-7032. Visiting hours not separately published - ring ahead."
     }
    ]
   },
