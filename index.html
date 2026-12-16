@@ -69,7 +69,7 @@
       a { color: var(--accent); }
       a:hover { color: var(--accent-deep); }
 
-      .wrap { max-width: none; margin: 0; padding: 0 20px 56px; }
+      .wrap { max-width: none; width: 100%; margin: 0; padding: 0 20px 56px; }
 
       /* ---------- page header band ---------- */
       .masthead {
@@ -264,7 +264,7 @@
         margin: 0;
       }
 
-      .vendor-list { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 20px; }
+      .vendor-list { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 20px; width: 100%; max-width: none; }
       @media (min-width: 760px) { .vendor-list { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 1280px) { .vendor-list { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 1760px) { .vendor-list { grid-template-columns: repeat(4, 1fr); } }
@@ -398,11 +398,11 @@
         color: var(--accent-deep);
         margin: 0;
       }
-      .vendor-grid { display: grid; grid-template-columns: 1fr; gap: 26px; }
+      .vendor-grid { display: grid; grid-template-columns: 1fr; gap: 26px; width: 100%; max-width: none; }
       @media (min-width: 820px) {
         .vendor-grid { grid-template-columns: 1.15fr 1fr; gap: 34px; align-items: start; }
       }
-      figure.engraving { margin: 0 auto 26px; max-width: 880px; }
+      figure.engraving { margin: 0 auto 26px; max-width: none; width: 100%; }
       figure.engraving img {
         width: 100%;
         display: block;
@@ -679,7 +679,7 @@
         margin: 0 0 12px;
         color: var(--accent-deep);
       }
-      .trailer-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+      .trailer-grid { display: grid; grid-template-columns: 1fr; gap: 18px; width: 100%; max-width: none; }
       @media (min-width: 760px) { .trailer-grid { grid-template-columns: repeat(3, 1fr); } }
       .trailer h4 {
         font-family: "Alegreya SC", Georgia, serif;
@@ -1451,7 +1451,7 @@
       }
     }
     function showDataError() {
-      app.innerHTML = '<main><p style="max-width:1200px;margin:30px auto;padding:0 16px;font-size:18px">The ledger can’t be reached just now \u2014 a flash flood blocks the road ahead. Try again in a little while.</p></main>';
+      app.innerHTML = '<main><p style="max-width:none;width:100%;margin:30px auto;padding:0 16px;font-size:18px">The ledger can’t be reached just now \u2014 a flash flood blocks the road ahead. Try again in a little while.</p></main>';
     }
     fetch("https://raw.githubusercontent.com/claypnw/gilded-pages/data/gilded-data.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
       if (!r.ok) throw new Error("the data read failed");
