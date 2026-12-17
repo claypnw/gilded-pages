@@ -81,6 +81,13 @@
       .wrap {
         max-width: none; width: 100%; margin: 0; padding: 26px 38px 64px;
         background: #e8c98c url("scroll-parchment.jpg") 0 0 / 100% auto repeat-y;
+        /* The words inside the sheet take the sheet's own ink in
+           every light: the dark scheme turns the root ink pale, and
+           words that only inherit the body's color would stand pale
+           on the parchment (the Admin's find, 2026-12-17). The dark
+           scheme's own block above resets .wrap's --ink to the dark
+           ink, so this line reads dark in both schemes. */
+        color: var(--ink);
       }
 
       /* ---------- page header band ---------- */
