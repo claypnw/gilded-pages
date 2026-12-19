@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-09",
- "count": 836,
+ "count": 843,
  "categories": [
   {
    "id": "pharmacy",
@@ -3303,7 +3303,7 @@
    "name": "Barn Door Books",
    "category": "relics",
    "big": true,
-   "lastChecked": "December 6, 2026",
+   "lastChecked": "December 19, 2026",
    "img": "big-barn-door-books-payson.webp",
    "alt": "Engraving of a used and rare bookstore at a western village, shelves of old books and magazines and a few antiques",
    "intro": "A used and rare bookstore that also stocks antiques — old books and magazines, including old and rare volumes.",
@@ -7739,6 +7739,25 @@
    ]
   },
   {
+   "slug": "big-red-rock-dental",
+   "name": "Red Rock Dental",
+   "category": "dental",
+   "big": true,
+   "lastChecked": "December 19, 2026",
+   "img": "big-red-rock-dental.webp",
+   "alt": "Engraving of a dental healer's hall beneath red rock cliffs — a tall thin elderly woman healer in her seventies with a silver-grey bun, long narrow face and high cheekbones, checking the teeth of a seated young man in his twenties with a short dark beard, curly black hair and a broad build, by lantern light",
+   "intro": "The tooth-healers of the red rocks — general dentistry on the west Sedona road, in the same building as Westervelt Family Dentistry.",
+   "locations": [
+    {
+     "hold": "Sedona",
+     "address": "1120 W State Route 89A, Sedona",
+     "phone": "(928) 282-1282",
+     "hours": "Mon–Fri 8 AM–5 PM ?",
+     "note": "General dentistry. Hours rest on a single place record and may not be right — ring ahead. No first-party word stands that this hall is open and distinct from Westervelt Family Dentistry in the same building: Westervelt's own site claims Suite A-3 at this address for itself, and no suite for this practice stands settled in public view. The inventory number (888) 217-4023 is a call-tracking number; the local number printed here is the one that stands in place records. Its old site, redrockdental.net, did not load in this run's link check, so no website is printed."
+    }
+   ]
+  },
+  {
    "slug": "big-davita-cottonwood",
    "name": "DaVita Cottonwood Dialysis",
    "category": "dialysis",
@@ -8095,6 +8114,26 @@
      "phone": "(928) 899-8104",
      "hours": "Mon-Thu 9 AM-5 PM; Fri 9 AM-2 PM (directory)",
      "note": "Per its own site, checked live this run: hearing tests, hearing-aid fitting and repair, earwax care and tinnitus care under Doug Dunker, BC-HIS. Its own site publishes only the one phone number printed here for both its halls (the other hall stands in Prescott) - no separate Prescott Valley line exists on its site. Hours are from directories; its site prints none."
+    }
+   ]
+  },
+  {
+   "slug": "big-ameritone-beltone-hearing",
+   "name": "Ameritone Beltone Hearing",
+   "category": "hearing",
+   "big": true,
+   "lastChecked": "December 19, 2026",
+   "img": "big-ameritone-beltone-hearing.webp",
+   "website": "https://beltonesound.com/locations/az/cottonwood/",
+   "alt": "Engraving of a hearing-healer's stall with brass ear trumpets — a cheerful plump woman in her sixties with curly grey hair, rosy cheeks and short stature holding an ear trumpet to the ear of a tall gaunt man in his seventies with slicked-back white hair, a long face and a very slim build",
+   "intro": "The ear-healers of Main Street — hearing tests, fittings and Beltone hearing aids for Cottonwood and the Verde Valley.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "11 N Main St Ste A, Cottonwood",
+     "phone": "(928) 248-1516\n(928) 634-0051",
+     "hours": "Tue 9 AM–5 PM ?",
+     "note": "Hearing aids and hearing tests. Two phone numbers stand in public view, so both are printed, one under the other. Hours are in question: the national Beltone site and place records give Tuesday only, 9 AM–5 PM, while the local Beltone site gives Mon–Fri 8:30 AM–5 PM — the Tuesday hours are printed with a mark, so ring ahead."
     }
    ]
   },
@@ -8835,6 +8874,26 @@
      "phone": "(928) 771-2335",
      "hours": "Mon-Fri 8 AM-4:30 PM (office)",
      "note": "Per research checked this run: a private nonprofit for adults with memory loss, Alzheimer's and other dementias, Parkinson's, stroke and disabilities. This address is its main office on the Sunset Avenue campus - name its two centres when thou callest: the Margaret T. Morris Center, its 57-bed residential memory-care community at 878 Sunset Ave, Prescott, (928) 445-6633, and the Susan J. Rheem Adult Day Center, now in Prescott Valley at 3407 N Windsong Dr, (928) 775-3563, Mon-Fri 8 AM-4 PM. Its services are centre-based day care plus residential memory care, not a visiting home-health service."
+    }
+   ]
+  },
+  {
+   "slug": "big-alliance-homecare",
+   "name": "Alliance Homecare / Valley Respiratory Services",
+   "category": "home",
+   "big": true,
+   "lastChecked": "December 19, 2026",
+   "img": "big-alliance-homecare.webp",
+   "website": "https://valleyrespiratory.com/",
+   "alt": "Engraving of a home-healing visit in a humble cottage — a heavyset man in his fifties with a shaved head, thick neck, kind round face and short grey stubble carrying a bellows breathing apparatus, while a frail elderly woman in her nineties with wispy white hair in a thin braid and a tiny build sits up in a wooden bed reaching toward him",
+   "intro": "The breath-healers of Villa Drive — respiratory gear, oxygen and home medical equipment carried to thy door, under Valley Respiratory Services.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "1756 E Villa Dr Ste C-9, Cottonwood",
+     "phone": "(928) 852-0880",
+     "hours": "Mon–Thu 9 AM–5 PM ?",
+     "note": "Respiratory equipment and home medical supply. Hours rest on place listings (which also show Friday closed) and may not be right — its own site prints no Cottonwood hours, so ring ahead."
     }
    ]
   },
@@ -11559,6 +11618,26 @@
    ]
   },
   {
+   "slug": "big-medically-yours",
+   "name": "Medically Yours Medi Spa",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 19, 2026",
+   "img": "big-medically-yours.webp",
+   "website": "https://www.medicallyyourssedona.com/",
+   "alt": "Engraving of a serene spa and skin-healing hall with steaming stone baths — a middle-aged woman healer in her forties with long wavy auburn hair, a round freckled face and a sturdy build, applying a herbal poultice to a reclining slender teenage girl with straight blonde hair in a braid and a small upturned nose",
+   "intro": "The medi-spa of West Sedona — skin care, facials, Botox and fillers, laser work and whole-body wellness under a board-certified family nurse practitioner, Stacy Davidson.",
+   "locations": [
+    {
+     "hold": "Sedona",
+     "address": "3190 W State Route 89A Ste 150, Sedona",
+     "phone": "(928) 254-3676\n(928) 224-1191",
+     "hours": "Mon–Fri 10 AM–5 PM; Sat by appointment",
+     "note": "Medical spa and skin care. Its own site's footer and specials page give this address, and every outside listing agrees; its own contact blocks also give 210 Sunset Dr Ste D — another address also stands. The second phone number stands on its WebMD listing."
+    }
+   ]
+  },
+  {
    "slug": "big-southwest-behavioral",
    "name": "Southwest Behavioral & Health Services – Aero Outpatient",
    "category": "mental",
@@ -12902,6 +12981,25 @@
      "address": "3462 Smith Ave, Camp Verde",
      "hours": "Hours not confirmed — ring ahead",
      "note": "Outpatient substance-use treatment in the Nation's Community Services Building in Middle Verde (mailing address 2400 W Datsi St). No phone number stands settled: the Nation's official 2026 request for proposals gives (928) 649-7146, SAMHSA directories give (928) 649-7113, and older directories give (928) 567-3977 — so no number is printed here. Directories give intake Mon–Thu 8 AM–5 PM and Fri 8 AM–noon, not confirmed on an official source."
+    }
+   ]
+  },
+  {
+   "slug": "big-desert-foothills-counseling",
+   "name": "Desert Foothills Counseling",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 19, 2026",
+   "img": "big-desert-foothills-counseling.webp",
+   "alt": "Engraving of a mind-healer's quiet counsel room by a fireplace — a woman counselor in her thirties with long straight black hair, a broad forehead and an average build listening with hands folded, while a lanky young man in his early twenties with messy sandy hair, a thin angular face and a patchy young beard sits hunched speaking",
+   "intro": "The counselors of Villa Drive — individual, family and group counsel, grief and substance-use groups for the Verde Valley, a resource of the Hozhoni Foundation listings.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "1760 E Villa Dr Ste A, Cottonwood",
+     "phone": "(928) 646-0347",
+     "hours": "Mon–Fri 9 AM–6 PM ?",
+     "note": "Counseling and group therapy; Yavapai College and University of Arizona resource lists carry this Cottonwood clinic at these hours, which may not be right — ring ahead. Whether the Cottonwood hall stands open is in question: its own listings show Phoenix only and mark it possibly temporarily closed, and another business now claims this same Suite A. Its site, desertfoothillscounseling.com, did not load in this run's link check, so no website is printed."
     }
    ]
   },
@@ -14555,6 +14653,44 @@
      "phone": "(928) 563-4380",
      "hours": "Fri 9 AM-4 PM only; closed Mon-Thu and weekends",
      "note": "Per its own Prescott page, checked live this run: complete eye care for children, adults, and seniors - eye exams, eye-disease treatment, cataract care, and surgical co-management - with an optical shop carrying designer frames, custom lenses, sunglasses, and contact lenses; doctors named on the page include Andrew Ochiltree, OD, and Jeffrey Bergeson, OD. Some directories list different weekday hours for this hall; the hours printed here are its own page's, stated there three times - ring ahead to confirm."
+    }
+   ]
+  },
+  {
+   "slug": "big-eye-clinic-sedona",
+   "name": "The Eye Clinic – Sedona",
+   "category": "vision",
+   "big": true,
+   "lastChecked": "December 19, 2026",
+   "img": "big-eye-clinic-sedona.webp",
+   "website": "https://arizonaeyeclinic.com/",
+   "alt": "Engraving of an eye-healer's chamber in a stone tower — a short stocky older man in his sixties with a bald head, white side hair and a square jaw holding a glowing lens to the eye of a seated slim woman in her fifties with dark hair streaked grey worn loose and an oval face",
+   "intro": "The Sedona hall of The Eye Clinic — eye care and eye surgery by Dr. Farshid Paydar, whose main hall stands in Cottonwood (listed in these Pages).",
+   "locations": [
+    {
+     "hold": "Sedona",
+     "address": "2155 W State Route 89A Ste 105/106, Sedona",
+     "phone": "(928) 203-9600",
+     "hours": "Mon–Fri 8:30 AM–5 PM",
+     "note": "Ophthalmology and eye surgery. This address stands in the practice's own paperwork, the state optometry board record and the federal registry; current WebMD, Vitals and Healthgrades profiles also give 2530 W State Route 89A Ste B3 — another address also stands."
+    }
+   ]
+  },
+  {
+   "slug": "big-pacific-clear-vision",
+   "name": "Pacific Clear Vision",
+   "category": "vision",
+   "big": true,
+   "lastChecked": "December 19, 2026",
+   "img": "big-pacific-clear-vision.webp",
+   "alt": "Engraving of a spectacle-maker's workshop — a young woman artisan in her late twenties with very short cropped dark hair, a heart-shaped face and a wiry build polishing a crystal lens, while an elderly customer in his eighties with a long white beard, deep wrinkles, a hooked nose and a stooped thin frame waits with a wooden cane",
+   "intro": "The eye-healers of the Cottonwood highway — optometry on State Route 89A.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "294 W State Route 89A, Cottonwood",
+     "phone": "(928) 634-2905\n(928) 634-4200",
+     "note": "Optometry. Two phone numbers stand in public view, so both are printed, one under the other. No hours stand in any source, so none are printed. Not to be mixed with Pacific ClearVision Institute of Oregon (pcvi.com), which has no Cottonwood hall; this hall has no website of its own standing in public view."
     }
    ]
   },
