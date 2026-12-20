@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-09",
- "count": 843,
+ "count": 850,
  "categories": [
   {
    "id": "pharmacy",
@@ -583,6 +583,26 @@
      "phone": "(928) 499-3198",
      "hours": "Mon-Fri 7:30 AM-4 PM, closed for lunch 12-12:30 PM; closed Sat-Sun",
      "note": "Per its own site, checked live this run: a full-service pharmacy set inside a community clinic, part of Optum, serving folk living with mental health conditions, substance use disorders, and other complex, chronic needs - all of a patient's medications filled in one place, pills organised by date and time in pre-filled organisers, insurance help, and medications mailed to the home at no extra cost. This is an in-clinic pharmacy, not a walk-in retail store - ring ahead about who may fill here."
+    }
+   ]
+  },
+  {
+   "slug": "big-genoa-pharmacy-show-low",
+   "name": "Genoa Pharmacy – Show Low",
+   "category": "pharmacy",
+   "big": true,
+   "lastChecked": "December 20, 2026",
+   "img": "big-genoa-pharmacy-show-low.webp",
+   "website": "https://www.genoahealthcare.com/",
+   "alt": "Engraving of an apothecary's counter in a stone pharmacy hall lined with herb jars and brass scales — a lanky man pharmacist in his late twenties with wavy chestnut hair to his shoulders, a long thin face and a pointed chin, handing a corked potion bottle to an elderly woman",
+   "intro": "The apothecaries of White Mountain Road — a Genoa Healthcare pharmacy serving the behavioral-health community of Show Low.",
+   "locations": [
+    {
+     "hold": "Show Low",
+     "address": "1500 S White Mountain Rd Bldg 3 Ste 302, Show Low",
+     "phone": "(928) 537-7002\n(928) 537-3770",
+     "hours": "Mon–Fri 8 AM–5 PM ?",
+     "note": "Pharmacy counter inside the behavioral-health campus. Two phone numbers stand in public view, so both are printed, one under the other. Hours are in question: the directories give Mon–Fri 8 AM–5 PM against the employer's own job posting hours — the directory hours are printed with a mark, so ring ahead."
     }
    ]
   },
@@ -7758,6 +7778,64 @@
    ]
   },
   {
+   "slug": "big-cottonwood-dental-laboratory",
+   "name": "Cottonwood Dental Laboratory",
+   "category": "dental",
+   "big": true,
+   "lastChecked": "December 20, 2026",
+   "img": "big-cottonwood-dental-laboratory.webp",
+   "alt": "Engraving of a dental laboratory workshop in a stone hall — a stout man in his forties with a round face, a short cropped dark beard and a bald crown with hair at the sides, in a leather apron, carving ivory denture teeth at a wooden bench",
+   "intro": "The tooth-crafters of Mingus Avenue — a dental laboratory fashioning crowns, dentures and appliances for the dentists of the Verde Valley.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "709 E Mingus Ave, Cottonwood",
+     "phone": "(205) 864-3939\n(206) 586-4393",
+     "hours": "Mon–Fri 8 AM–5 PM",
+     "note": "A dental laboratory serving dentists rather than a walk-in clinic. Two phone numbers stand in public view, so both are printed, one under the other."
+    }
+   ]
+  },
+  {
+   "slug": "big-every-kids-dentist",
+   "name": "Every Kids Dentist And Orthodontics",
+   "category": "dental",
+   "big": true,
+   "lastChecked": "December 20, 2026",
+   "img": "big-every-kids-dentist.webp",
+   "alt": "Engraving of a children's tooth-healer's hall with carved wooden horses — a tall lean woman dentist in her early thirties with a high ponytail of straight black hair and an oval face, fitting a tiny silver brace for a small boy of about seven with tousled blond hair and a missing front tooth",
+   "intro": "The children's tooth-healers of State Route 260 — pediatric dentistry and orthodontics for the young of the Verde Valley.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "1061 S State Route 260, Cottonwood",
+     "phone": "(928) 649-1543",
+     "hours": "Mon, Tue, Thu, Fri 8 AM–5 PM; Wed closed",
+     "note": "Pediatric dentistry and orthodontics, listed at the same hall as Cottonwood Modern Dentistry. Its site, everykidsdentist.com, did not load in this run's link check, so no website is printed."
+    }
+   ]
+  },
+  {
+   "slug": "big-cottonwood-kids-dental",
+   "name": "Cottonwood Kids Dental",
+   "category": "dental",
+   "big": true,
+   "lastChecked": "December 20, 2026",
+   "img": "big-cottonwood-kids-dental.webp",
+   "website": "https://www.cottonwoodkidsdental.com/",
+   "alt": "Engraving of a children's dental hall hung with paper garlands — a short broad-shouldered man dentist in his sixties with a white walrus moustache and bushy eyebrows, showing a giant wooden tooth model to a girl of about nine with dark braided pigtails and a gap-toothed smile",
+   "intro": "The children's tooth-healers of Highway 89A — pediatric dentistry for Cottonwood's young, at the hall its site names KidZaam.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "2180 AZ-89A, Cottonwood",
+     "phone": "(954) 557-7399\n(928) 239-3626",
+     "hours": "Wed–Fri 7:30 AM–4 PM",
+     "note": "Pediatric dentistry; the federal provider record for Cottonwood Kids Dental LLC stands at this address. Two phone numbers stand in public view, so both are printed, one under the other — the second is also the number its own site gives for the KidZaam hall at this address, so whether this practice is that hall's successor or rebrand stands in question. The hours printed are the partial hours the directories give."
+    }
+   ]
+  },
+  {
    "slug": "big-davita-cottonwood",
    "name": "DaVita Cottonwood Dialysis",
    "category": "dialysis",
@@ -9312,6 +9390,26 @@
      "phone": "(928) 632-0111",
      "hours": "Hospice support 24 hours, 7 days; office hours not confirmed",
      "note": "Per its own site, checked live this run: Medicare-certified hospice (federal provider number 031559) bringing comfort care wherever the patient calls home - private residence, assisted living, or group care home - across Yavapai County and the surrounding communities. Some listings give the fuller suite form, Suites 102 A and B, for this same hall."
+    }
+   ]
+  },
+  {
+   "slug": "big-accord-hospice-white-mountains",
+   "name": "Accord Hospice of the White Mountains",
+   "category": "hospice",
+   "big": true,
+   "lastChecked": "December 20, 2026",
+   "img": "big-accord-hospice-white-mountains.webp",
+   "website": "https://www.accordhealthgroup.com/",
+   "alt": "Engraving of a quiet hospice room in a mountain cottage with a window looking to pine hills — a gentle woman carer in her forties with a soft round face, dark hair in a low bun and a sturdy build, tucking a woven blanket around an old man in his eighties with a gaunt face and wispy grey hair",
+   "intro": "The comfort-keepers of Sutter Drive — Medicare-certified hospice care for Show Low and the White Mountains, from the Accord Health Group.",
+   "locations": [
+    {
+     "hold": "Show Low",
+     "address": "5300 S Sutter Dr Bldg C, Show Low",
+     "phone": "(928) 271-8013",
+     "hours": "Mon–Fri 9 AM–5 PM",
+     "note": "Hospice and palliative care at home. The address is the one its official contact page and the federal hospice records give; an older listing at 5658 AZ-260 in Lakeside also stands."
     }
    ]
   },
@@ -11638,6 +11736,26 @@
    ]
   },
   {
+   "slug": "big-summit-healthcare-pain-clinic",
+   "name": "Summit Healthcare Pain Clinic",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 20, 2026",
+   "img": "big-summit-healthcare-pain-clinic.webp",
+   "website": "https://www.summithealthcare.net/",
+   "alt": "Engraving of a pain-healer's treatment room in a mountain hall — a muscular woman healer in her late thirties with short-cropped auburn hair and a square jaw, applying a warm poultice to the shoulder of a seated man in his fifties with a grey-streaked ponytail and a weathered face",
+   "intro": "The pain-healers of the Outpatient Pavilion — Summit Healthcare's clinic for chronic and acute pain in Show Low, with injections, pumps and other advanced treatments.",
+   "locations": [
+    {
+     "hold": "Show Low",
+     "address": "4951 S White Mountain Rd, Show Low",
+     "phone": "(928) 537-6700\n(928) 537-4375",
+     "hours": "Mon–Fri 8 AM–5 PM ?",
+     "note": "Pain management at Summit's Outpatient Pavilion. Two phone numbers stand in public view, so both are printed, one under the other. The building part stands in conflict — the place listing says 3rd Floor, other listings say Bldg A — and the hours are in question, so they are printed with a mark; ring ahead."
+    }
+   ]
+  },
+  {
    "slug": "big-southwest-behavioral",
    "name": "Southwest Behavioral & Health Services – Aero Outpatient",
    "category": "mental",
@@ -13000,6 +13118,25 @@
      "phone": "(928) 646-0347",
      "hours": "Mon–Fri 9 AM–6 PM ?",
      "note": "Counseling and group therapy; Yavapai College and University of Arizona resource lists carry this Cottonwood clinic at these hours, which may not be right — ring ahead. Whether the Cottonwood hall stands open is in question: its own listings show Phoenix only and mark it possibly temporarily closed, and another business now claims this same Suite A. Its site, desertfoothillscounseling.com, did not load in this run's link check, so no website is printed."
+    }
+   ]
+  },
+  {
+   "slug": "big-red-rock-family-services",
+   "name": "Red Rock Family Services",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 20, 2026",
+   "img": "big-red-rock-family-services.webp",
+   "website": "http://www.redrockfamilyservices.com/",
+   "alt": "Engraving of a family counseling hall in a timber cottage — a slender woman counselor in her late fifties with long silver-grey hair in a loose braid and a narrow lined face, seated across from a heavyset father in his thirties with curly red hair and freckles, holding his young daughter's hand",
+   "intro": "The counselors of Willard Street — a licensed outpatient treatment center for addiction, trauma, depression and family counsel in Cottonwood.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "297 S Willard St, Cottonwood",
+     "phone": "(928) 649-0447",
+     "note": "Outpatient behavioral health, DUI and court-ordered services. This is the address its own site's body and footer give; its own header also gives 707 E Mingus Ave Ste 400, so another address also stands. No hours stand settled, so none are printed — ring ahead."
     }
    ]
   },
