@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09",
- "count": 850,
+ "generated": "2026-12-20",
+ "count": 852,
  "categories": [
   {
    "id": "pharmacy",
@@ -137,6 +137,11 @@
    "id": "wake",
    "name": "Wake-Potions & Coffee Houses",
    "gloss": "Coffee shops & espresso"
+  },
+  {
+   "id": "tea",
+   "name": "Tea & Coffee",
+   "gloss": "Loose teas, coffee beans & the makings of the Hearth's brews, to take home"
   },
   {
    "id": "wheels",
@@ -5357,7 +5362,7 @@
   {
    "slug": "bigfoot-blends-treasures",
    "name": "Bigfoot Blends & Treasures",
-   "category": "sweetrolls",
+   "category": "tea",
    "town": "Payson",
    "date": "2026-11-03",
    "lastChecked": "December 7, 2026",
@@ -5380,7 +5385,8 @@
     "url": "https://www.doordash.com/store/23308340"
    },
    "goodToKnow": "it is the self-styled home of the Mogollon Monster, Rim Country’s own Bigfoot — allow browsing time, because the gift shop is half the fun.",
-   "why": "Because the Hearth’s own Jethro has a fan club with a smoothie bar — and because guests get a real fruit smoothie, local honey, and the Hold’s best monster-hunting souvenirs in one stop."
+   "why": "Because the Hearth’s own Jethro has a fan club with a smoothie bar — and because guests get a real fruit smoothie, local honey, and the Hold’s best monster-hunting souvenirs in one stop.",
+   "code": "G00211"
   },
   {
    "slug": "piebar-az",
@@ -18444,6 +18450,50 @@
      "hours": "Sun 9:00 AM - 5:00 PM; Mon–Sat 7:00 AM - 6:00 PM"
     }
    ]
+  },
+  {
+   "slug": "herb-stop",
+   "name": "Herb Stop",
+   "category": "tea",
+   "town": "Pine",
+   "code": "G00826",
+   "lastChecked": "December 20, 2026",
+   "img": "herb-stop.jpg",
+   "alt": "Engraving of an herb shop counter with jars of loose tea and hanging herb bundles, as our engraver imagines it",
+   "caption": "The Herb Stop counter, as our engraver imagines it — jars of loose tea under hanging herbs.",
+   "teaser": "An herbal shop on Highway 87 in Pine selling loose teas and tisanes of its own blending — plain rooibos and Ginger Apple Rooibos among them — beside herbs, spices, and natural goods.",
+   "blurb": [
+    "The Herb Stop keeps its shelves in Pine and blends its own teas and tisanes there — jars that yield some forty cups apiece, from Magic Tulsi to the Enlightenment Tea — with herbs, spices, essential oils, and natural remedies along the shelves. For the Hearth's brews it is the named stop for plain rooibos and the Ginger Apple Rooibos blend. The shop sells in person and by mail from its own site."
+   ],
+   "offerings": "Loose teas and tisanes blended by the shop, herbs and spices, essential oils, supplements and natural remedies",
+   "phone": "(928) 476-4144",
+   "hours": "Hours: Tuesday–Saturday 10:00 AM–5:00 PM, Sunday 11:00 AM–3:00 PM, Monday closed (the shop's fall and winter hours)",
+   "address": "4004 N Hwy 87, Pine, AZ 85544",
+   "website": "https://www.herbstoponline.com/",
+   "goodToKnow": "A toll-free line stands beside the local one: (877) 345-4372.",
+   "why": "Because half the Hearth's tea shelf begins here — the rooibos behind a dozen of the book's potions is this shop's own."
+  },
+  {
+   "slug": "mothers-apothecary",
+   "name": "Mother's Apothecary",
+   "category": "tea",
+   "town": "Sedona",
+   "code": "G00827",
+   "lastChecked": "December 20, 2026",
+   "img": "mothers-apothecary.jpg",
+   "alt": "Engraving of a small apothecary cottage under red rock cliffs, jars of herbs in the window, as our engraver imagines it",
+   "caption": "Mother's Apothecary under the red rocks, as our engraver imagines it.",
+   "teaser": "A small herb shop in West Sedona where the keeper, a clinical herbalist, makes small-batch loose leaf teas and traditional remedies by hand, many from her own garden.",
+   "blurb": [
+    "Mother's Apothecary stands at the corner of Soldiers Pass Road and 89A in West Sedona. Its keeper, Susie Nedley, a community clinical herbalist, curates small-batch organic herbal remedies and hand-crafted loose leaf teas, with vintage clothing, locally made jewelry, and seed-oil-free snacks along the shelves. On Sundays the shop trades at the Sedona Community Farmers Market."
+   ],
+   "offerings": "Hand-crafted loose leaf teas and cold drinks, small-batch herbal remedies, vintage and repurposed clothing, locally made jewelry, organic seed-oil-free snacks",
+   "phone": "(508) 818-0381",
+   "hours": "Hours: Tuesday–Saturday 10:00 AM–4:00 PM; Sunday at the Sedona Community Farmers Market, 8:00 AM–12:00 PM; Monday closed",
+   "address": "40 Soldiers Pass Rd, Sedona, AZ 86336",
+   "website": "https://www.mothersapothecary.com/",
+   "goodToKnow": "A map listing shows Thursday hours beginning at 1:00 AM; the shop's own page gives Tuesday–Saturday 10:00 AM–4:00 PM, and those are the hours written here.",
+   "why": "Because a tea blended by the hands that grew the herb is the closest thing these holds have to a potion-master's own shelf."
   }
  ],
  "fiction": [
