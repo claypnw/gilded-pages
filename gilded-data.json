@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20",
- "count": 860,
+ "generated": "2026-12-21",
+ "count": 861,
  "categories": [
   {
    "id": "pharmacy",
@@ -142,6 +142,11 @@
    "id": "tea",
    "name": "Tea & Coffee",
    "gloss": "Loose teas, coffee beans & the makings of the Hearth's brews, to take home"
+  },
+  {
+   "id": "libations",
+   "name": "Libations & Bottled Potions",
+   "gloss": "Liquor stores — wine, beer & spirits to take home, the strong makings of the Hearth's brews"
   },
   {
    "id": "wheels",
@@ -18665,6 +18670,28 @@
      "hours": "Sun 9:00 AM - 5:00 PM; Mon–Sat 7:00 AM - 6:00 PM"
     }
    ]
+  },
+  {
+   "slug": "beverage-place",
+   "name": "Beverage Place",
+   "category": "libations",
+   "town": "Payson",
+   "code": "G00828",
+   "lastChecked": "December 21, 2026",
+   "img": "beverage-place.jpg",
+   "alt": "Engraving of a liquor store's shelves — rows of wine and spirit bottles, oak barrels and kegs stacked by a window looking out on red rocks, as our engraver imagines it",
+   "caption": "The Beverage Place shelves, as our engraver imagines them — bottles and kegs under the Rim.",
+   "teaser": "Payson's own liquor store on Highway 260, keeping — by the shop's own word — the largest choice of beer, fine wine, and spirits in Payson and Globe.",
+   "blurb": [
+    "The Beverage Place stands on East Highway 260 in Payson and calls itself a boutique liquor store; its own site claims the largest selection of beer, fine wine, and spirits in Payson and Globe, with a wide range of domestic, imported, and microbrew beers. A sister shop stands in Globe. The store was once known as the Beverage House. For the Hearth's brews it is the named stop for the strong makings — the rums, tequilas, and liqueurs that Brews of the Hearth calls for are bought at a liquor store, and this is Payson's own."
+   ],
+   "offerings": "Beer, fine wines, and spirits; kegs; special orders at no extra charge; a discount on wine bought by the case or half case; gift certificates",
+   "phone": "(928) 474-6300",
+   "hours": "Hours: Monday–Thursday 8:00 AM–9:00 PM, Friday & Saturday 8:00 AM–10:00 PM, Sunday 10:00 AM–8:00 PM (the shop's own site and its map listing agree)",
+   "address": "111 E State Highway 260, Payson, AZ 85541",
+   "website": "http://beverageplace.net/index.html",
+   "goodToKnow": "A wine tasting stands every Friday evening, 4:30–6:30 PM, for $10.",
+   "why": "Because what a reader buys for the Hearth's potions is bought at a liquor store — and a hold's pages should say where its liquor store stands."
   }
  ],
  "fiction": [
