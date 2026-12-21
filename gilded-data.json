@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-20",
- "count": 852,
+ "count": 860,
  "categories": [
   {
    "id": "pharmacy",
@@ -1263,6 +1263,39 @@
    },
    "visit": "522 W. Finnie Flat Rd., Camp Verde, AZ. Open Mon, Wed, Thu, and Sun 11:00 AM–8:00 PM, Fri–Sat 11:00 AM–9:00 PM; closed Tuesdays. Phone (928) 567-6444. Moderate prices. Good to know: it has proudly served the Verde Valley since 1982, so weekend suppers draw a crowd — call ahead for a big order.",
    "why": "Great Praise is Great! — the Hearth sends guests down to Camp Verde for a pie with a crust worth the ride, in a house that has fed the valley for over forty years."
+  },
+  {
+   "slug": "hbs-place",
+   "name": "HB's Place",
+   "category": "feasts",
+   "town": "Pine",
+   "date": "2026-12-21",
+   "lastChecked": "December 21, 2026",
+   "featured": "Monday, December 21, 2026",
+   "edition": "",
+   "img": "hbs-place.jpg",
+   "alt": "Engraving of a cook carrying a platter of fried fish and golden fries to guests in medieval dress at a timber-and-stone diner in Pine",
+   "caption": "HB's Place in Pine, as our court engraver imagines the Friday fish fry coming out.",
+   "teaser": "A small, family-run, cash-only diner on Highway 87 in Pine — home of the Friday fish fry and the sweet potato fries reviewers name first.",
+   "blurb": [
+    "A small, family-run diner on Highway 87 in Pine serving honest American home cooking — French toast and Mickey Mouse pancakes at breakfast, cheeseburgers and a French dip at lunch, and the Friday fish fry that regulars plan their week around. The signature bite is the sweet potato fries, the side reviewers keep naming first."
+   ],
+   "offerings": "Breakfast and lunch most days, with the Friday fish fry running into the evening — French toast, pancakes, cheeseburgers, a French dip, and sweet potato fries",
+   "signature": "The Friday fish fry, and the sweet potato fries",
+   "address": "3854 N Highway 87, Pine, AZ",
+   "phone": "(928) 476-4475",
+   "hours": "Mon, Tue, Thu, Sat and Sun 7:00 AM–1:00 PM, Fri 7:00 AM–7:30 PM, closed Wed — older reviews list different hours, so check before you go",
+   "price": "$ inexpensive",
+   "website": null,
+   "review": {
+    "text": "HB's offers good basic food (we recommend their sweet potato fries), reasonable prices and friendly service.",
+    "source": "a TripAdvisor review",
+    "url": "https://www.TripAdvisor.co.uk/Restaurant_Review-g31313-d1957074-Reviews-or45-HB_s_Place-Pine_Arizona.html"
+   },
+   "goodToKnow": "Cash only — no debit or credit cards.",
+   "why": "A cash-only, family-run diner under the pines with a Friday fish fry worth the drive — the Hearth sends guests up the Beeline for a true small-town table.",
+   "heraldry": [],
+   "ifYouGo": "Bring cash, come before 1 PM most days, and save Friday for the fish fry."
   },
   {
    "slug": "big-holidayinnexpress",
@@ -5360,35 +5393,6 @@
    "why": "Real trail fuel with a touch of Paris — whole-grain pastries and strong espresso in West Sedona, right on the road toward the red rock trailheads, to eat on the patio or carry up the canyon."
   },
   {
-   "slug": "bigfoot-blends-treasures",
-   "name": "Bigfoot Blends & Treasures",
-   "category": "tea",
-   "town": "Payson",
-   "date": "2026-11-03",
-   "lastChecked": "December 7, 2026",
-   "featured": "Tuesday, November 3, 2026",
-   "edition": "Vol. 2611, No. 03",
-   "img": "bigfoot-blends-treasures.jpg",
-   "alt": "Engraving of a friendly shaggy monster blending a fruit smoothie behind a medieval market counter",
-   "caption": "The Monster himself, blending for travelers — smoothies first, treasures after.",
-   "teaser": "This family-owned health food store and smoothie bar at 908 N.",
-   "blurb": [
-    "This family-owned health food store and smoothie bar at 908 N. Beeline Highway serves made-to-order real fruit smoothies — Squatch’s Garden, Monster Dreams, and a PB&J açaí bowl folks rave about — plus iced coffee, teas, and sourdough bagels. Around the smoothie bar stands what the shop proudly calls the largest collection of Bigfoot treasures anywhere: local honey, handmade soaps, custom shirts, and gifts from local vendors, with a Himalayan Salt Room for good measure. A kindly enchantment of abundance rests on the place — you come in for one smoothie and the treasures keep finding you, as if a friendly monster were restocking the shelves behind your back."
-   ],
-   "offerings": "This family-owned health food store and smoothie bar at 908 N.",
-   "phone": "928-474-8935",
-   "hours": "Hours: Monday–Friday 8:00 AM–5:00 PM, Saturday–Sunday 9:00 AM–3:00 PM",
-   "website": "https://www.doordash.com/store/23308340",
-   "review": {
-    "text": "I came for the smoothie… I stayed for the soap, signs, socks, seasoning, and sass. 10 outta 10. Would squatch again.",
-    "source": "DoorDash listing review",
-    "url": "https://www.doordash.com/store/23308340"
-   },
-   "goodToKnow": "it is the self-styled home of the Mogollon Monster, Rim Country’s own Bigfoot — allow browsing time, because the gift shop is half the fun.",
-   "why": "Because the Hearth’s own Jethro has a fan club with a smoothie bar — and because guests get a real fruit smoothie, local honey, and the Hold’s best monster-hunting souvenirs in one stop.",
-   "code": "G00211"
-  },
-  {
    "slug": "piebar-az",
    "name": "PIEbar AZ",
    "category": "sweetrolls",
@@ -6046,6 +6050,79 @@
    },
    "visit": "43 W. White Mountain Blvd., Lakeside, AZ. Open Friday 10:00 AM–4:30 PM, Saturday 10:00 AM–3:30 PM, Monday 10:00 AM–4:00 PM, Tuesday–Wednesday 10:00 AM–4:30 PM, Thursday 10:00 AM–12:30 PM. Phone (928) 933-2609. Inexpensive. Good to know: hours run short on Thursdays, so plan a morning stop.",
    "why": "A bright, friendly smoothie stop on the Show Low road — just the thing to send guests toward after a morning among the White Mountain pines."
+  },
+  {
+   "slug": "bigfoot-blends-treasures",
+   "name": "Bigfoot Blends & Treasures",
+   "category": "tea",
+   "town": "Payson",
+   "date": "2026-11-03",
+   "lastChecked": "December 7, 2026",
+   "featured": "Tuesday, November 3, 2026",
+   "edition": "Vol. 2611, No. 03",
+   "img": "bigfoot-blends-treasures.jpg",
+   "alt": "Engraving of a friendly shaggy monster blending a fruit smoothie behind a medieval market counter",
+   "caption": "The Monster himself, blending for travelers — smoothies first, treasures after.",
+   "teaser": "This family-owned health food store and smoothie bar at 908 N.",
+   "blurb": [
+    "This family-owned health food store and smoothie bar at 908 N. Beeline Highway serves made-to-order real fruit smoothies — Squatch’s Garden, Monster Dreams, and a PB&J açaí bowl folks rave about — plus iced coffee, teas, and sourdough bagels. Around the smoothie bar stands what the shop proudly calls the largest collection of Bigfoot treasures anywhere: local honey, handmade soaps, custom shirts, and gifts from local vendors, with a Himalayan Salt Room for good measure. A kindly enchantment of abundance rests on the place — you come in for one smoothie and the treasures keep finding you, as if a friendly monster were restocking the shelves behind your back."
+   ],
+   "offerings": "This family-owned health food store and smoothie bar at 908 N.",
+   "phone": "928-474-8935",
+   "hours": "Hours: Monday–Friday 8:00 AM–5:00 PM, Saturday–Sunday 9:00 AM–3:00 PM",
+   "website": "https://www.doordash.com/store/23308340",
+   "review": {
+    "text": "I came for the smoothie… I stayed for the soap, signs, socks, seasoning, and sass. 10 outta 10. Would squatch again.",
+    "source": "DoorDash listing review",
+    "url": "https://www.doordash.com/store/23308340"
+   },
+   "goodToKnow": "it is the self-styled home of the Mogollon Monster, Rim Country’s own Bigfoot — allow browsing time, because the gift shop is half the fun.",
+   "why": "Because the Hearth’s own Jethro has a fan club with a smoothie bar — and because guests get a real fruit smoothie, local honey, and the Hold’s best monster-hunting souvenirs in one stop.",
+   "code": "G00211"
+  },
+  {
+   "slug": "herb-stop",
+   "name": "Herb Stop",
+   "category": "tea",
+   "town": "Pine",
+   "code": "G00826",
+   "lastChecked": "December 20, 2026",
+   "img": "herb-stop.jpg",
+   "alt": "Engraving of an herb shop counter with jars of loose tea and hanging herb bundles, as our engraver imagines it",
+   "caption": "The Herb Stop counter, as our engraver imagines it — jars of loose tea under hanging herbs.",
+   "teaser": "An herbal shop on Highway 87 in Pine selling loose teas and tisanes of its own blending — plain rooibos and Ginger Apple Rooibos among them — beside herbs, spices, and natural goods.",
+   "blurb": [
+    "The Herb Stop keeps its shelves in Pine and blends its own teas and tisanes there — jars that yield some forty cups apiece, from Magic Tulsi to the Enlightenment Tea — with herbs, spices, essential oils, and natural remedies along the shelves. For the Hearth's brews it is the named stop for plain rooibos and the Ginger Apple Rooibos blend. The shop sells in person and by mail from its own site."
+   ],
+   "offerings": "Loose teas and tisanes blended by the shop, herbs and spices, essential oils, supplements and natural remedies",
+   "phone": "(928) 476-4144",
+   "hours": "Hours: Tuesday–Saturday 10:00 AM–5:00 PM, Sunday 11:00 AM–3:00 PM, Monday closed (the shop's fall and winter hours)",
+   "address": "4004 N Hwy 87, Pine, AZ 85544",
+   "website": "https://www.herbstoponline.com/",
+   "goodToKnow": "A toll-free line stands beside the local one: (877) 345-4372.",
+   "why": "Because half the Hearth's tea shelf begins here — the rooibos behind a dozen of the book's potions is this shop's own."
+  },
+  {
+   "slug": "mothers-apothecary",
+   "name": "Mother's Apothecary",
+   "category": "tea",
+   "town": "Sedona",
+   "code": "G00827",
+   "lastChecked": "December 20, 2026",
+   "img": "mothers-apothecary.jpg",
+   "alt": "Engraving of a small apothecary cottage under red rock cliffs, jars of herbs in the window, as our engraver imagines it",
+   "caption": "Mother's Apothecary under the red rocks, as our engraver imagines it.",
+   "teaser": "A small herb shop in West Sedona where the keeper, a clinical herbalist, makes small-batch loose leaf teas and traditional remedies by hand, many from her own garden.",
+   "blurb": [
+    "Mother's Apothecary stands at the corner of Soldiers Pass Road and 89A in West Sedona. Its keeper, Susie Nedley, a community clinical herbalist, curates small-batch organic herbal remedies and hand-crafted loose leaf teas, with vintage clothing, locally made jewelry, and seed-oil-free snacks along the shelves. On Sundays the shop trades at the Sedona Community Farmers Market."
+   ],
+   "offerings": "Hand-crafted loose leaf teas and cold drinks, small-batch herbal remedies, vintage and repurposed clothing, locally made jewelry, organic seed-oil-free snacks",
+   "phone": "(508) 818-0381",
+   "hours": "Hours: Tuesday–Saturday 10:00 AM–4:00 PM; Sunday at the Sedona Community Farmers Market, 8:00 AM–12:00 PM; Monday closed",
+   "address": "40 Soldiers Pass Rd, Sedona, AZ 86336",
+   "website": "https://www.mothersapothecary.com/",
+   "goodToKnow": "A map listing shows Thursday hours beginning at 1:00 AM; the shop's own page gives Tuesday–Saturday 10:00 AM–4:00 PM, and those are the hours written here.",
+   "why": "Because a tea blended by the hands that grew the herb is the closest thing these holds have to a potion-master's own shelf."
   },
   {
    "slug": "big-autozone",
@@ -9420,6 +9497,26 @@
    ]
   },
   {
+   "slug": "big-eden-hospice-care-prescott",
+   "name": "Eden Hospice Care Inc",
+   "category": "hospice",
+   "big": true,
+   "lastChecked": "December 21, 2026",
+   "img": "big-eden-hospice-care-prescott.webp",
+   "website": "https://eden-health.com",
+   "alt": "Engraving of a quiet hospice garden with pine trees and a stone bench — a male carer in his forties with a square jaw, short black hair and broad shoulders, pushing a wheelchair holding an elderly woman in her nineties with a thin wrinkled face, white hair in a bun and a frail build",
+   "intro": "Comfort care at life's last road — a Medicare-listed hospice serving Prescott from Iron Springs Road, part of Eden Health.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "1129 Iron Springs Rd Ste 109, Prescott",
+     "phone": "(928) 482-2490",
+     "hours": "",
+     "note": "Hours not confirmed — hospice care is given at home, round the clock. The address and phone stand in public healthcare records, and federal hospice records list the practice in Prescott."
+    }
+   ]
+  },
+  {
    "slug": "big-banner-payson",
    "name": "Banner Payson Medical Center",
    "category": "hospitals",
@@ -11762,6 +11859,45 @@
    ]
   },
   {
+   "slug": "big-prescott-medical-aesthetics-wellness",
+   "name": "Prescott Medical Aesthetics and Wellness",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 21, 2026",
+   "img": "big-prescott-medical-aesthetics-wellness.webp",
+   "website": "https://prescottbotox.com/",
+   "alt": "Engraving of a naturopath healer's bright room in a lakeside village, jars of herbs on a wooden table — a woman physician in her early fifties with an oval face, shoulder-length wavy blonde hair and a medium build, showing a vial to a woman patient in her thirties with a heart-shaped face, long straight brown hair and a slender build",
+   "intro": "Prescott's aesthetic healers — Dr. Kim Harris, a naturopathic physician, offers Botox, fillers, laser work and women's wellness care.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "3209 Lakeside Village, Prescott",
+     "phone": "(928) 277-7414",
+     "hours": "Mon 9 AM–5 PM; Tue 10 AM–6 PM; Wed–Thu 9 AM–5 PM; Fri 9 AM–3 PM",
+     "note": "Address, phone and hours are the practice's own site's. Another address also stands: the practice broke ground on a new Willow Creek Road building in 2025, planned to open in 2026, and an older listing places it at 172 E Merritt St Ste E."
+    }
+   ]
+  },
+  {
+   "slug": "big-innovative-healthcare-prescott",
+   "name": "Innovative Healthcare — Prescott Metabolic Clinic",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 21, 2026",
+   "img": "big-innovative-healthcare-prescott.webp",
+   "alt": "Engraving of a metabolic clinic room with an apothecary scale and herb bundles — a male physician in his sixties with a bald head, grey beard, weathered rectangular face and a heavyset build, reviewing a chart with a woman patient in her fifties with a long face, grey-streaked auburn hair in a ponytail and a sturdy build",
+   "intro": "Healers of stubborn metabolism — diabetes, prediabetes, inflammation, neuropathy and non-healing wounds, treated at the Crossings in Prescott.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "3625 Crossings Dr Ste C, Prescott",
+     "phone": "(480) 493-0900",
+     "hours": "Mon–Sun 9 AM–5 PM ?",
+     "note": "Address and Arizona phone are the company's own site's. Hours rest on the place listing alone, so they may not be right. No website is listed: the company's own site was found in search, but no page address for it stands confirmed in this run's records."
+    }
+   ]
+  },
+  {
    "slug": "big-southwest-behavioral",
    "name": "Southwest Behavioral & Health Services – Aero Outpatient",
    "category": "mental",
@@ -13143,6 +13279,65 @@
      "address": "297 S Willard St, Cottonwood",
      "phone": "(928) 649-0447",
      "note": "Outpatient behavioral health, DUI and court-ordered services. This is the address its own site's body and footer give; its own header also gives 707 E Mingus Ave Ste 400, so another address also stands. No hours stand settled, so none are printed — ring ahead."
+    }
+   ]
+  },
+  {
+   "slug": "big-mended-and-whole-counseling",
+   "name": "Mended and Whole Counseling",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 21, 2026",
+   "img": "big-mended-and-whole-counseling.webp",
+   "website": "http://www.mendedandwholecounseling.com/",
+   "alt": "Engraving of a counseling room in a stone cottage among pine hills — a woman counselor in her late fifties with a long narrow face, silver-streaked dark hair in a braid and a slim build, listening to a young man in his twenties with a round freckled face, curly red hair and a stocky build",
+   "intro": "Faith-based counsel in Prescott — Dr. Kimberly Langford and Tyler Langford help teens, adults and seniors heal from trauma and addiction.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "724 N Montezuma St Ste A, Prescott",
+     "phone": "(928) 308-3569",
+     "hours": "Mon–Thu 9 AM–5 PM ?",
+     "note": "Hours rest on the place listing alone, so they may not be right. The phone stands in a county resource list; the practice's own site stands at the website link."
+    }
+   ]
+  },
+  {
+   "slug": "big-the-mending-place",
+   "name": "The Mending Place PLLC",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 21, 2026",
+   "img": "big-the-mending-place.webp",
+   "website": "http://www.themendingplace.com/",
+   "alt": "Engraving of a relationship therapy room in an old courthouse-square building — a woman therapist in her forties with a diamond-shaped face, dark curly hair pulled back and a petite build, speaking with a man in his thirties with a long face and short sandy hair and a woman in her thirties with a round face, black bob hair and an average build, holding hands",
+   "intro": "Menders of marriages in Prescott — Leslie Vriesman, LMFT, offers relationship and family therapy in person and by telehealth.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "123 E Goodwin St Ste 300, Prescott",
+     "phone": "(602) 560-2460\n(928) 569-4249",
+     "hours": "Mon–Thu 8 AM–7 PM",
+     "note": "Two phone numbers stand in public view, so both stand here: the place listing's and the therapist directory's."
+    }
+   ]
+  },
+  {
+   "slug": "big-solace-counseling-prescott",
+   "name": "Solace Counseling, LLC",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 21, 2026",
+   "img": "big-solace-counseling-prescott.webp",
+   "alt": "Engraving of a calm counseling room with a rug and a kettle by a small fire — a woman counselor in her forties with a soft square face, long wavy dark-brown hair and a medium build, seated across from a teenage girl with a narrow face, straight blonde hair in two plaits and a slight build, holding a cup with both hands",
+   "intro": "A quiet room for heavy hearts — counseling in Prescott with Nooshin Adib, from the Psychology Today practice listing.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "600 E Gurley St Ste A, Prescott",
+     "phone": "(928) 350-7097\n(928) 350-7503",
+     "hours": "Mon–Fri 8 AM–4 PM ?",
+     "note": "Two phone numbers stand in public view, so both stand here. Another address also stands: an earlier list places the practice at 4319 N Dryden St, Prescott Valley. Hours rest on the place listing alone, so they may not be right."
     }
    ]
   },
@@ -14834,6 +15029,26 @@
      "address": "294 W State Route 89A, Cottonwood",
      "phone": "(928) 634-2905\n(928) 634-4200",
      "note": "Optometry. Two phone numbers stand in public view, so both are printed, one under the other. No hours stand in any source, so none are printed. Not to be mixed with Pacific ClearVision Institute of Oregon (pcvi.com), which has no Cottonwood hall; this hall has no website of its own standing in public view."
+    }
+   ]
+  },
+  {
+   "slug": "big-summit-eye-surgeons-prescott",
+   "name": "Summit Eye Surgeons",
+   "category": "vision",
+   "big": true,
+   "lastChecked": "December 21, 2026",
+   "img": "big-summit-eye-surgeons-prescott.webp",
+   "website": "https://www.summiteyesurgeons.com/",
+   "alt": "Engraving of an eye surgeon's hall with a large window and pine hills beyond — a young woman surgeon in her thirties with a triangular face, short dark pixie hair and an athletic build, holding a brass eye mirror, examining an old man in his seventies with a round bald head, white side hair, spectacles and a thin build",
+   "intro": "Cataract surgeons of Arizona — a surgical practice with a single focus on cataract work and advanced lenses.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "131 W Navajo Dr, Prescott",
+     "phone": "(623) 249-7589",
+     "hours": "",
+     "note": "Hours not confirmed. Whether this Prescott hall stands open is in question: the place listing gives this address and phone, but the practice's own site lists only Scottsdale, Peoria, Chandler and Surprise halls — ring ahead before going."
     }
    ]
   },
@@ -18450,50 +18665,6 @@
      "hours": "Sun 9:00 AM - 5:00 PM; Mon–Sat 7:00 AM - 6:00 PM"
     }
    ]
-  },
-  {
-   "slug": "herb-stop",
-   "name": "Herb Stop",
-   "category": "tea",
-   "town": "Pine",
-   "code": "G00826",
-   "lastChecked": "December 20, 2026",
-   "img": "herb-stop.jpg",
-   "alt": "Engraving of an herb shop counter with jars of loose tea and hanging herb bundles, as our engraver imagines it",
-   "caption": "The Herb Stop counter, as our engraver imagines it — jars of loose tea under hanging herbs.",
-   "teaser": "An herbal shop on Highway 87 in Pine selling loose teas and tisanes of its own blending — plain rooibos and Ginger Apple Rooibos among them — beside herbs, spices, and natural goods.",
-   "blurb": [
-    "The Herb Stop keeps its shelves in Pine and blends its own teas and tisanes there — jars that yield some forty cups apiece, from Magic Tulsi to the Enlightenment Tea — with herbs, spices, essential oils, and natural remedies along the shelves. For the Hearth's brews it is the named stop for plain rooibos and the Ginger Apple Rooibos blend. The shop sells in person and by mail from its own site."
-   ],
-   "offerings": "Loose teas and tisanes blended by the shop, herbs and spices, essential oils, supplements and natural remedies",
-   "phone": "(928) 476-4144",
-   "hours": "Hours: Tuesday–Saturday 10:00 AM–5:00 PM, Sunday 11:00 AM–3:00 PM, Monday closed (the shop's fall and winter hours)",
-   "address": "4004 N Hwy 87, Pine, AZ 85544",
-   "website": "https://www.herbstoponline.com/",
-   "goodToKnow": "A toll-free line stands beside the local one: (877) 345-4372.",
-   "why": "Because half the Hearth's tea shelf begins here — the rooibos behind a dozen of the book's potions is this shop's own."
-  },
-  {
-   "slug": "mothers-apothecary",
-   "name": "Mother's Apothecary",
-   "category": "tea",
-   "town": "Sedona",
-   "code": "G00827",
-   "lastChecked": "December 20, 2026",
-   "img": "mothers-apothecary.jpg",
-   "alt": "Engraving of a small apothecary cottage under red rock cliffs, jars of herbs in the window, as our engraver imagines it",
-   "caption": "Mother's Apothecary under the red rocks, as our engraver imagines it.",
-   "teaser": "A small herb shop in West Sedona where the keeper, a clinical herbalist, makes small-batch loose leaf teas and traditional remedies by hand, many from her own garden.",
-   "blurb": [
-    "Mother's Apothecary stands at the corner of Soldiers Pass Road and 89A in West Sedona. Its keeper, Susie Nedley, a community clinical herbalist, curates small-batch organic herbal remedies and hand-crafted loose leaf teas, with vintage clothing, locally made jewelry, and seed-oil-free snacks along the shelves. On Sundays the shop trades at the Sedona Community Farmers Market."
-   ],
-   "offerings": "Hand-crafted loose leaf teas and cold drinks, small-batch herbal remedies, vintage and repurposed clothing, locally made jewelry, organic seed-oil-free snacks",
-   "phone": "(508) 818-0381",
-   "hours": "Hours: Tuesday–Saturday 10:00 AM–4:00 PM; Sunday at the Sedona Community Farmers Market, 8:00 AM–12:00 PM; Monday closed",
-   "address": "40 Soldiers Pass Rd, Sedona, AZ 86336",
-   "website": "https://www.mothersapothecary.com/",
-   "goodToKnow": "A map listing shows Thursday hours beginning at 1:00 AM; the shop's own page gives Tuesday–Saturday 10:00 AM–4:00 PM, and those are the hours written here.",
-   "why": "Because a tea blended by the hands that grew the herb is the closest thing these holds have to a potion-master's own shelf."
   }
  ],
  "fiction": [
