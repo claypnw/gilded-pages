@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09",
- "count": 821,
+ "generated": "2026-12-21",
+ "count": 864,
  "categories": [
   {
    "id": "pharmacy",
@@ -137,6 +137,16 @@
    "id": "wake",
    "name": "Wake-Potions & Coffee Houses",
    "gloss": "Coffee shops & espresso"
+  },
+  {
+   "id": "tea",
+   "name": "Tea & Coffee",
+   "gloss": "Loose teas, coffee beans & the makings of the Hearth's brews, to take home"
+  },
+  {
+   "id": "libations",
+   "name": "Libations & Bottled Potions",
+   "gloss": "Liquor stores — wine, beer & spirits to take home, the strong makings of the Hearth's brews"
   },
   {
    "id": "wheels",
@@ -583,6 +593,26 @@
      "phone": "(928) 499-3198",
      "hours": "Mon-Fri 7:30 AM-4 PM, closed for lunch 12-12:30 PM; closed Sat-Sun",
      "note": "Per its own site, checked live this run: a full-service pharmacy set inside a community clinic, part of Optum, serving folk living with mental health conditions, substance use disorders, and other complex, chronic needs - all of a patient's medications filled in one place, pills organised by date and time in pre-filled organisers, insurance help, and medications mailed to the home at no extra cost. This is an in-clinic pharmacy, not a walk-in retail store - ring ahead about who may fill here."
+    }
+   ]
+  },
+  {
+   "slug": "big-genoa-pharmacy-show-low",
+   "name": "Genoa Pharmacy – Show Low",
+   "category": "pharmacy",
+   "big": true,
+   "lastChecked": "December 20, 2026",
+   "img": "big-genoa-pharmacy-show-low.webp",
+   "website": "https://www.genoahealthcare.com/",
+   "alt": "Engraving of an apothecary's counter in a stone pharmacy hall lined with herb jars and brass scales — a lanky man pharmacist in his late twenties with wavy chestnut hair to his shoulders, a long thin face and a pointed chin, handing a corked potion bottle to an elderly woman",
+   "intro": "The apothecaries of White Mountain Road — a Genoa Healthcare pharmacy serving the behavioral-health community of Show Low.",
+   "locations": [
+    {
+     "hold": "Show Low",
+     "address": "1500 S White Mountain Rd Bldg 3 Ste 302, Show Low",
+     "phone": "(928) 537-7002\n(928) 537-3770",
+     "hours": "Mon–Fri 8 AM–5 PM ?",
+     "note": "Pharmacy counter inside the behavioral-health campus. Two phone numbers stand in public view, so both are printed, one under the other. Hours are in question: the directories give Mon–Fri 8 AM–5 PM against the employer's own job posting hours — the directory hours are printed with a mark, so ring ahead."
     }
    ]
   },
@@ -1176,6 +1206,101 @@
    },
    "goodToKnow": "breakfast and lunch only, closed Monday–Wednesday, and the pet-friendly outdoor tables sit right by the goats.",
    "why": "The Hearth sends guests there for a farm breakfast under the Rim — burritos, cinnamon rolls, and goats, all before the Pine wine night."
+  },
+  {
+   "slug": "la-sierra",
+   "name": "La Sierra Mexican Restaurant",
+   "category": "feasts",
+   "town": "Payson",
+   "date": "2026-12-13",
+   "lastChecked": "December 18, 2026",
+   "featured": "Sunday, December 13, 2026",
+   "edition": "Vol. 2612, No. 13",
+   "img": "la-sierra.jpg",
+   "alt": "Engraving of a cozy medieval Mexican restaurant feast",
+   "caption": "A chimichanga feast fit for a jarl, served warm on the Beeline road.",
+   "teaser": "A colorful, cozy Mexican eatery on the Beeline Highway serving lunch and dinner, with chimichangas, fajitas, tacos al gobernador, and the pollo a la crema that travelers cross the Hold to taste again.",
+   "blurb": [
+    "A colorful, cozy Mexican eatery on the Beeline Highway serving lunch and dinner, with chimichangas, fajitas, tacos al gobernador, and the pollo a la crema that travelers cross the Hold to taste again. A little enchantment rides the kitchen — the margaritas arrive cold as a Flurry-kissed goblet, and the salsa lands on the table before you have settled your cloak. Try the Lunch Special Chimichanga with green sauce first."
+   ],
+   "offerings": "A colorful, cozy Mexican eatery on the Beeline Highway serving lunch and dinner, with chimichangas, fajitas, tacos al gobernador, and the pollo a la crema that travelers cross the Hold to taste again. A little enchantment rides the kitchen — the margaritas arrive cold as a Flurry-kissed goblet, and the salsa lands on the table before you have settled your cloak. Try the Lunch Special Chimichanga with green sauce first.",
+   "signature": "",
+   "address": "800 N Beeline Hwy, Payson",
+   "phone": "",
+   "hours": "",
+   "price": "",
+   "website": "https://lasierramexicanrestaurant.site/",
+   "review": {
+    "text": "Hands down this is the best Mexican food that we’ve had so far in Arizona.",
+    "src": "Guest review quoted on the restaurant’s listing page",
+    "url": "https://lasierramexicanrestaurant.site/"
+   },
+   "visit": "800 N Beeline Hwy, Payson. Open Sunday and Saturday 10:00 AM–9:00 PM, Monday–Friday 11:00 AM–9:00 PM. Phone (928) 468-6711. Moderate prices. Good to know: happy hour runs 2:00–5:00 PM on weekdays, and vegan and gluten-free choices stand on the menu.",
+   "why": "Great Praise is Great! — hearty plates, warm colors, and a peach margarita the road-weary praise by name; the Hearth sends guests here when the day calls for a feast, not a snack."
+  },
+  {
+   "slug": "crustys-pizza",
+   "name": "Crusty’s Pizza",
+   "category": "feasts",
+   "town": "Camp Verde",
+   "date": "2026-12-17",
+   "lastChecked": "December 18, 2026",
+   "featured": "Thursday, December 17, 2026",
+   "edition": "Vol. 2612, No. 17",
+   "img": "crustys-pizza.jpg",
+   "alt": "Engraving of a merry timber-and-stone pizza tavern, with a baker sliding a large cheese pizza into a stone oven and guests sharing pies at long wooden tables",
+   "caption": "Crusty’s Pizza in Camp Verde, as our court engraver imagines its stone-oven welcome.",
+   "teaser": "A Verde Valley fixture since 1982, serving hand-tossed pizza with a crust folks travel for, baked spaghetti, antipasto salad, garlic bread, and gyros — a little hearth-magic in the stone oven keeps every pie bubbling and golden at the same moment, so no table waits while another feasts.",
+   "blurb": [
+    "A Verde Valley fixture since 1982, serving hand-tossed pizza with a crust folks travel for, baked spaghetti, antipasto salad, garlic bread, and gyros — a little hearth-magic in the stone oven keeps every pie bubbling and golden at the same moment, so no table waits while another feasts. Order the pizza special first, with the antipasto salad to share while it bakes."
+   ],
+   "offerings": "A Verde Valley fixture since 1982, serving hand-tossed pizza with a crust folks travel for, baked spaghetti, antipasto salad, garlic bread, and gyros — a little hearth-magic in the stone oven keeps every pie bubbling and golden at the same moment, so no table waits while another feasts. Order the pizza special first, with the antipasto salad to share while it bakes.",
+   "signature": "",
+   "address": "522 W. Finnie Flat Rd., Camp Verde, AZ",
+   "phone": "",
+   "hours": "",
+   "price": "",
+   "website": "https://www.facebook.com/profile.php?id=100063640116944",
+   "review": {
+    "text": "One of yhe best pizzas we have ever eaten! Great crust, exceptional cheese, delicious toppings and friendly service.",
+    "src": "Google review",
+    "url": "https://www.facebook.com/profile.php?id=100063640116944"
+   },
+   "visit": "522 W. Finnie Flat Rd., Camp Verde, AZ. Open Mon, Wed, Thu, and Sun 11:00 AM–8:00 PM, Fri–Sat 11:00 AM–9:00 PM; closed Tuesdays. Phone (928) 567-6444. Moderate prices. Good to know: it has proudly served the Verde Valley since 1982, so weekend suppers draw a crowd — call ahead for a big order.",
+   "why": "Great Praise is Great! — the Hearth sends guests down to Camp Verde for a pie with a crust worth the ride, in a house that has fed the valley for over forty years."
+  },
+  {
+   "slug": "hbs-place",
+   "name": "HB's Place",
+   "category": "feasts",
+   "town": "Pine",
+   "date": "2026-12-21",
+   "lastChecked": "December 21, 2026",
+   "featured": "Monday, December 21, 2026",
+   "edition": "",
+   "img": "hbs-place.jpg",
+   "alt": "Engraving of a cook carrying a platter of fried fish and golden fries to guests in medieval dress at a timber-and-stone diner in Pine",
+   "caption": "HB's Place in Pine, as our court engraver imagines the Friday fish fry coming out.",
+   "teaser": "A small, family-run, cash-only diner on Highway 87 in Pine — home of the Friday fish fry and the sweet potato fries reviewers name first.",
+   "blurb": [
+    "A small, family-run diner on Highway 87 in Pine serving honest American home cooking — French toast and Mickey Mouse pancakes at breakfast, cheeseburgers and a French dip at lunch, and the Friday fish fry that regulars plan their week around. The signature bite is the sweet potato fries, the side reviewers keep naming first."
+   ],
+   "offerings": "Breakfast and lunch most days, with the Friday fish fry running into the evening — French toast, pancakes, cheeseburgers, a French dip, and sweet potato fries",
+   "signature": "The Friday fish fry, and the sweet potato fries",
+   "address": "3854 N Highway 87, Pine, AZ",
+   "phone": "(928) 476-4475",
+   "hours": "Mon, Tue, Thu, Sat and Sun 7:00 AM–1:00 PM, Fri 7:00 AM–7:30 PM, closed Wed — older reviews list different hours, so check before you go",
+   "price": "$ inexpensive",
+   "website": null,
+   "review": {
+    "text": "HB's offers good basic food (we recommend their sweet potato fries), reasonable prices and friendly service.",
+    "source": "a TripAdvisor review",
+    "url": "https://www.TripAdvisor.co.uk/Restaurant_Review-g31313-d1957074-Reviews-or45-HB_s_Place-Pine_Arizona.html"
+   },
+   "goodToKnow": "Cash only — no debit or credit cards.",
+   "why": "A cash-only, family-run diner under the pines with a Friday fish fry worth the drive — the Hearth sends guests up the Beeline for a true small-town table.",
+   "heraldry": [],
+   "ifYouGo": "Bring cash, come before 1 PM most days, and save Friday for the fish fry."
   },
   {
    "slug": "big-holidayinnexpress",
@@ -1988,6 +2113,68 @@
    "why": "The Hearth sends guests here for river air, green vines, and a goblet raised in peace — the closest thing to a mead hall the Verde Valley grows from grapes."
   },
   {
+   "slug": "sedona-beer-company",
+   "name": "Sedona Beer Company",
+   "category": "meadhalls",
+   "town": "Sedona",
+   "date": "2026-12-10",
+   "lastChecked": "December 18, 2026",
+   "featured": "Thursday, December 10, 2026",
+   "edition": "Vol. 2612, No. 10",
+   "img": "sedona-beer-company.jpg",
+   "alt": "Engraving of a medieval brewhouse with a copper kettle, barrels, and folk raising foaming mugs",
+   "caption": "The brewhouse at work — small batches, foaming mugs, and the Motherclucker on the way.",
+   "teaser": "A Uptown Sedona brewhouse pouring its own beers from a 5-barrel brewery — the Desert Trip Hazy IPA and the Haterade Sour lead a rotating board that changes like a bard’s set list, as if a little brewing-charm kept every small batch bright.",
+   "blurb": [
+    "A Uptown Sedona brewhouse pouring its own beers from a 5-barrel brewery — the Desert Trip Hazy IPA and the Haterade Sour lead a rotating board that changes like a bard’s set list, as if a little brewing-charm kept every small batch bright. The signature pour is the Desert Trip, and the plate to chase it with is the Motherclucker Chicken Sandwich, famous among travelers."
+   ],
+   "offerings": "A Uptown Sedona brewhouse pouring its own beers from a 5-barrel brewery — the Desert Trip Hazy IPA and the Haterade Sour lead a rotating board that changes like a bard’s set list, as if a little brewing-charm kept every small batch bright. The signature pour is the Desert Trip, and the plate to chase it with is the Motherclucker Chicken Sandwich, famous among travelers.",
+   "signature": "",
+   "address": "465 Jordan Rd., Sedona, AZ 86336",
+   "phone": "",
+   "hours": "",
+   "price": "",
+   "website": "http://sedonabeerco.com/",
+   "review": {
+    "text": "This is an awesome brewery with great beer choices and wonderful service.",
+    "src": "TripAdvisor (review by Debi, Nov 2024)",
+    "url": "https://www.tripadvisor.in/Restaurant_Review-g31352-d15049532-Reviews-Sedona_Beer_Company-Sedona_Arizona.html"
+   },
+   "visit": "465 Jordan Rd., Sedona, AZ 86336. Open Monday and Thursday–Sunday, 12:00–8:00 PM; closed Tuesdays and Wednesdays. Phone (928) 224-9002. Price range $$. Good to know: plan around the Tuesday–Wednesday closing — a Turdas visit, like today, is the right call.",
+   "why": "Because every mead hall worth its salt brews its own — and this one pours small-batch ales under the red rocks, an hour’s ride from the Hearth and worth every mile."
+  },
+  {
+   "slug": "midtown-yard",
+   "name": "Midtown Yard",
+   "category": "meadhalls",
+   "town": "Star Valley",
+   "date": "2026-12-16",
+   "lastChecked": "December 18, 2026",
+   "featured": "Wednesday, December 16, 2026",
+   "edition": "Vol. 2612, No. 16",
+   "img": "midtown-yard.jpg",
+   "alt": "Engraving of a merry timber-and-stone mead hall grill, with guests eating wings and tri-tip at long wooden tables",
+   "caption": "Midtown Yard in Star Valley, as our court engraver imagines its mead-hall welcome.",
+   "teaser": "A lively bar and grill on Highway 260 in Star Valley, serving double smash burgers, chicken wings praised as the best in town, a smoked tri-tip sandwich, and house-made chips — with karaoke, trivia, and live music most weekends.",
+   "blurb": [
+    "A lively bar and grill on Highway 260 in Star Valley, serving double smash burgers, chicken wings praised as the best in town, a smoked tri-tip sandwich, and house-made chips — with karaoke, trivia, and live music most weekends. A little hearth-magic keeps the tri-tip smoking low and slow over cherry wood while the bards tune up, so the meat is tender and the songs start on time. Try the wings first, then the tri-tip sandwich on its grilled hoagie roll."
+   ],
+   "offerings": "A lively bar and grill on Highway 260 in Star Valley, serving double smash burgers, chicken wings praised as the best in town, a smoked tri-tip sandwich, and house-made chips — with karaoke, trivia, and live music most weekends. A little hearth-magic keeps the tri-tip smoking low and slow over cherry wood while the bards tune up, so the meat is tender and the songs start on time. Try the wings first, then the tri-tip sandwich on its grilled hoagie roll.",
+   "signature": "",
+   "address": "3870 E. AZ Hwy 260, Star Valley, AZ 85541",
+   "phone": "",
+   "hours": "",
+   "price": "",
+   "website": "http://www.midtownyardstarvalley.com/",
+   "review": {
+    "text": "great atmosphere good food friendly staff all around a fun place",
+    "src": "a Restaurantji review",
+    "url": "https://www.restaurantji.com/az/payson/midtown-yard-/"
+   },
+   "visit": "3870 E. AZ Hwy 260, Star Valley, AZ 85541. Open Mon–Thu and Sun 11:00 AM–10:00 PM, Fri–Sat 11:00 AM–2:00 AM. Phone (928) 363-4074. Moderate prices. Good to know: Thursday is the free karaoke party, 7:00 to 10:00 PM — come for supper and stay for the singing.",
+   "why": "Great Praise is Great! — the Hearth sends guests here for wings, tri-tip, and a mead-hall night of music and karaoke, all in one warm room."
+  },
+  {
    "slug": "rim-country-recreation-rentals",
    "name": "Rim Country Recreation Rentals",
    "category": "outfitters",
@@ -2711,6 +2898,37 @@
    "why": "A true Rim Country treasure hunt minutes from the Hearth — real antiques, Western pieces, and local honey in a shop that richly rewards slow browsing."
   },
   {
+   "slug": "stepping-stones",
+   "name": "Stepping Stones Thrift Store",
+   "category": "relics",
+   "town": "Prescott Valley",
+   "date": "2026-12-14",
+   "lastChecked": "December 18, 2026",
+   "featured": "Monday, December 14, 2026",
+   "edition": "Vol. 2612, No. 14",
+   "img": "stepping-stones.jpg",
+   "alt": "Engraving of a vast, tidy medieval thrift hall with shoppers browsing long aisles",
+   "caption": "A treasure hall in Prescott Valley, kept tidy as a library — the hunt starts Tuesday at 9:00 AM.",
+   "teaser": "A warehouse-sized thrift store at 2651 North Industrial Way, run by Stepping Stones Agencies, with clothing, furniture, home goods, electronics, antiques, and a book section sorted by genre and author like a real bookstore.",
+   "blurb": [
+    "A warehouse-sized thrift store at 2651 North Industrial Way, run by Stepping Stones Agencies, with clothing, furniture, home goods, electronics, antiques, and a book section sorted by genre and author like a real bookstore. Every purchase supports the agency's 24-hour helpline, safe shelter, and advocacy services for families in West Yavapai County. Give yourself time — shoppers regularly run out of it before they have seen every aisle."
+   ],
+   "offerings": "A warehouse-sized thrift store at 2651 North Industrial Way, run by Stepping Stones Agencies, with clothing, furniture, home goods, electronics, antiques, and a book section sorted by genre and author like a real bookstore. Every purchase supports the agency's 24-hour helpline, safe shelter, and advocacy services for families in West Yavapai County. Give yourself time — shoppers regularly run out of it before they have seen every aisle.",
+   "signature": "",
+   "address": "2651 N Industrial Way, Prescott Valley",
+   "phone": "",
+   "hours": "",
+   "price": "",
+   "website": "https://steppingstonesaz.org/thrift/",
+   "review": {
+    "text": "one of the most organized thrift stores out there, with clean merchandise and tidy aisles",
+    "src": "We3Travel, summing up shoppers' reviews",
+    "url": "https://we3travel.com/this-gigantic-arizona-thrift-store-hides-brag-worthy-deals-in-every-single-aisle-auto-6490217c/"
+   },
+   "visit": "2651 N Industrial Way, Prescott Valley. Open Tuesday–Saturday 9:00 AM–5:00 PM; closed Sunday and Monday, so the hunt starts Tuesday this week. Donations are taken Tuesday–Saturday 9:00 AM–4:00 PM. Phone (928) 499-3206. Inexpensive prices. Good to know: shoppers get seven days to bring an item back with a receipt, and large-item donation pickups can be booked at (928) 759-0225.",
+   "why": "A treasure hunt where every dollar does double duty — the Hearth sends guests here for the hunt itself, and for the good the till does after they leave."
+  },
+  {
    "slug": "big-traders-corner-camp-verde",
    "name": "Traders Corner",
    "category": "relics",
@@ -3148,7 +3366,7 @@
    "name": "Barn Door Books",
    "category": "relics",
    "big": true,
-   "lastChecked": "December 6, 2026",
+   "lastChecked": "December 19, 2026",
    "img": "big-barn-door-books-payson.webp",
    "alt": "Engraving of a used and rare bookstore at a western village, shelves of old books and magazines and a few antiques",
    "intro": "A used and rare bookstore that also stocks antiques — old books and magazines, including old and rare volumes.",
@@ -4898,6 +5116,37 @@
    "why": "The Hearth sends guests here because no quest survives a broken fitting — and this smithy has never yet failed to arm a traveler for the repair at hand. Great praise is great, and this place earns it!"
   },
   {
+   "slug": "prescott-true-value-hardware",
+   "name": "Prescott True Value Hardware",
+   "category": "smiths",
+   "town": "Prescott",
+   "date": "2026-12-11",
+   "lastChecked": "December 18, 2026",
+   "featured": "Friday, December 11, 2026",
+   "edition": "Vol. 2612, No. 11",
+   "img": "prescott-true-value-hardware.jpg",
+   "alt": "Engraving of a medieval hardware shop with a smith sharpening a knife at a grindstone and folk carrying planks and tools",
+   "caption": "The smiths at their counter — sharpening, mending, and sending every project home whole.",
+   "teaser": "A locally owned, full-service hardware and housewares store on Miller Valley Road, standing since 1981 — stocked for everything from a small household chore to a full house renovation: tools, paint, plumbing, electrical, lawn and garden, and power gear from DeWalt, Makita, Bosch, Stihl, and Echo.",
+   "blurb": [
+    "A locally owned, full-service hardware and housewares store on Miller Valley Road, standing since 1981 — stocked for everything from a small household chore to a full house renovation: tools, paint, plumbing, electrical, lawn and garden, and power gear from DeWalt, Makita, Bosch, Stihl, and Echo. The signature stop is the service counter: get a knife, scissors, or chain saw sharpened, a screen repaired, or a lock rekeyed while you shop — and do not miss the kitchen, gift, and gourmet department hiding inside a hardware store, by the Nine."
+   ],
+   "offerings": "A locally owned, full-service hardware and housewares store on Miller Valley Road, standing since 1981 — stocked for everything from a small household chore to a full house renovation: tools, paint, plumbing, electrical, lawn and garden, and power gear from DeWalt, Makita, Bosch, Stihl, and Echo. The signature stop is the service counter: get a knife, scissors, or chain saw sharpened, a screen repaired, or a lock rekeyed while you shop — and do not miss the kitchen, gift, and gourmet department hiding inside a hardware store, by the Nine.",
+   "signature": "",
+   "address": "846 Miller Valley Rd., Prescott, AZ 86301",
+   "phone": "",
+   "hours": "",
+   "price": "",
+   "website": "https://www.prescotttruevalue.com/",
+   "review": {
+    "text": "Wow, amazing store! They have everything you need and more! The prices are great and their staff is knowledgeable.",
+    "src": "Google review (review by nicole, quoted on the store’s own homepage)",
+    "url": "https://www.prescotttruevalue.com/"
+   },
+   "visit": "846 Miller Valley Rd., Prescott, AZ 86301. Open Monday–Saturday 8:00 AM–6:00 PM, Sunday 9:00 AM–5:00 PM. Phone (928) 445-6422. Price range $$. Good to know: sharpening, screen repair, glass cutting, lock rekeying, and propane all stand on site — bring the broken thing with you.",
+   "why": "Because a broken hinge, a dull knife, or a torn screen should not eat a Rim Country day — these smiths will find you the right part, tell you how to use it, and sharpen what you brought in."
+  },
+  {
    "slug": "big-homedepot",
    "name": "The Home Depot",
    "category": "smiths",
@@ -4989,7 +5238,7 @@
    "category": "sweetrolls",
    "town": "Payson",
    "date": "2026-09-30",
-   "lastChecked": "September 30, 2026",
+   "lastChecked": "December 20, 2026",
    "featured": "Wednesday, September 30, 2026",
    "edition": "Vol. 2609, No. 30",
    "img": "bosa-donuts.jpg",
@@ -5147,34 +5396,6 @@
    },
    "goodToKnow": "go early — the pastries sell fast and can be gone by mid-morning, and the outdoor patio welcomes dogs.",
    "why": "Real trail fuel with a touch of Paris — whole-grain pastries and strong espresso in West Sedona, right on the road toward the red rock trailheads, to eat on the patio or carry up the canyon."
-  },
-  {
-   "slug": "bigfoot-blends-treasures",
-   "name": "Bigfoot Blends & Treasures",
-   "category": "sweetrolls",
-   "town": "Payson",
-   "date": "2026-11-03",
-   "lastChecked": "December 7, 2026",
-   "featured": "Tuesday, November 3, 2026",
-   "edition": "Vol. 2611, No. 03",
-   "img": "bigfoot-blends-treasures.jpg",
-   "alt": "Engraving of a friendly shaggy monster blending a fruit smoothie behind a medieval market counter",
-   "caption": "The Monster himself, blending for travelers — smoothies first, treasures after.",
-   "teaser": "This family-owned health food store and smoothie bar at 908 N.",
-   "blurb": [
-    "This family-owned health food store and smoothie bar at 908 N. Beeline Highway serves made-to-order real fruit smoothies — Squatch’s Garden, Monster Dreams, and a PB&J açaí bowl folks rave about — plus iced coffee, teas, and sourdough bagels. Around the smoothie bar stands what the shop proudly calls the largest collection of Bigfoot treasures anywhere: local honey, handmade soaps, custom shirts, and gifts from local vendors, with a Himalayan Salt Room for good measure. A kindly enchantment of abundance rests on the place — you come in for one smoothie and the treasures keep finding you, as if a friendly monster were restocking the shelves behind your back."
-   ],
-   "offerings": "This family-owned health food store and smoothie bar at 908 N.",
-   "phone": "928-474-8935",
-   "hours": "Hours: Monday–Friday 8:00 AM–5:00 PM, Saturday–Sunday 9:00 AM–3:00 PM",
-   "website": "https://www.doordash.com/store/23308340",
-   "review": {
-    "text": "I came for the smoothie… I stayed for the soap, signs, socks, seasoning, and sass. 10 outta 10. Would squatch again.",
-    "source": "DoorDash listing review",
-    "url": "https://www.doordash.com/store/23308340"
-   },
-   "goodToKnow": "it is the self-styled home of the Mogollon Monster, Rim Country’s own Bigfoot — allow browsing time, because the gift shop is half the fun.",
-   "why": "Because the Hearth’s own Jethro has a fan club with a smoothie bar — and because guests get a real fruit smoothie, local honey, and the Hold’s best monster-hunting souvenirs in one stop."
   },
   {
    "slug": "piebar-az",
@@ -5351,6 +5572,37 @@
    },
    "goodToKnow": "voted Best Gift Shop in Payson, free lot parking, and Saturdays get busy — go Friday for a quiet browse.",
    "why": "Because a guest can solve half a gift list and all of a sweet tooth in one warm stop on the Beeline — and carry a taste of Payson home to the Valley Dwellers."
+  },
+  {
+   "slug": "wildflower-bread-company",
+   "name": "Wildflower Bread Company",
+   "category": "sweetrolls",
+   "town": "Sedona",
+   "date": "2026-12-12",
+   "lastChecked": "December 18, 2026",
+   "featured": "Saturday, December 12, 2026",
+   "edition": "Vol. 2612, No. 12",
+   "img": "wildflower-bread-company.jpg",
+   "alt": "Engraving of a baker carrying a tray of fresh loaves inside a timber-and-stone bakery",
+   "caption": "Fresh loaves and bread bowls at Wildflower, with the red rocks out the window.",
+   "teaser": "An Arizona-born bakery café at the Shops at Piñon Pointe, right where Highway 89A meets the road to the red rocks.",
+   "blurb": [
+    "An Arizona-born bakery café at the Shops at Piñon Pointe, right where Highway 89A meets the road to the red rocks. The breads are baked in-house every day — artisan loaves, pastries and the famous sourdough bread bowls — and the counter serves generous sandwiches, composed salads and breakfast plates like the lemon ricotta pancakes that travelers write home about. Eat on the patio with the red rocks standing over your shoulder."
+   ],
+   "offerings": "An Arizona-born bakery café at the Shops at Piñon Pointe, right where Highway 89A meets the road to the red rocks. The breads are baked in-house every day — artisan loaves, pastries and the famous sourdough bread bowls — and the counter serves generous sandwiches, composed salads and breakfast plates like the lemon ricotta pancakes that travelers write home about. Eat on the patio with the red rocks standing over your shoulder.",
+   "signature": "",
+   "address": "101 N State Route 89A, Sedona (the Shops at Piñon Pointe, by the Y) · Open daily 8:00 AM–8:00 PM · (928) 204-2223 · Moderate prices · Good to know: breakfast runs to 10:30 AM on weekdays and 2:00 PM on weekends, and the patio seats fill fast on parade-bright Saturdays.",
+   "phone": "",
+   "hours": "",
+   "price": "",
+   "website": "https://wildflowerbread.com/location/the-shops-at-pinon-pointe/",
+   "review": {
+    "text": "highly recommend the lemon ricotta pancakes!",
+    "src": "Google review",
+    "url": null
+   },
+   "visit": "101 N State Route 89A, Sedona (the Shops at Piñon Pointe, by the Y) · Open daily 8:00 AM–8:00 PM · (928) 204-2223 · Moderate prices · Good to know: breakfast runs to 10:30 AM on weekdays and 2:00 PM on weekends, and the patio seats fill fast on parade-bright Saturdays.",
+   "why": "Bread worth the drive down the canyon — send guests for a soup bread bowl and a patio seat under the red rocks."
   },
   {
    "slug": "big-scrvstorage",
@@ -5772,6 +6024,110 @@
    },
    "goodToKnow": "It is a roastery first — call ahead for the day’s fresh roasts and bagged beans to carry home.",
    "why": "Because a Hearth guest deserves coffee roasted under the same pines they slept beneath — fresh, local, and strong enough for the road over the Rim."
+  },
+  {
+   "slug": "sweetpeas-infusions-cafe",
+   "name": "Sweetpeas Infusions Cafe",
+   "category": "wake",
+   "town": "Lakeside",
+   "date": "2026-12-18",
+   "lastChecked": "December 18, 2026",
+   "featured": "Friday, December 18, 2026",
+   "edition": "Vol. 2612, No. 18",
+   "img": "sweetpeas-infusions-cafe.jpg",
+   "alt": "Engraving of a cozy timber-and-stone mountain cafe, with guests at wooden tables drinking fruit smoothies and coffee while the keeper blends bright fruit",
+   "caption": "Sweetpeas Infusions Cafe in Lakeside, as our court engraver imagines its bright welcome.",
+   "teaser": "A White Mountain smoothie and coffee house pouring real-fruit blends like Berries A’more and Mango Tango alongside 100% Kona coffee — a little hearth-magic in the blender lets each cup carry a guest’s chosen add-in, so every drink lands just as ordered.",
+   "blurb": [
+    "A White Mountain smoothie and coffee house pouring real-fruit blends like Berries A’more and Mango Tango alongside 100% Kona coffee — a little hearth-magic in the blender lets each cup carry a guest’s chosen add-in, so every drink lands just as ordered. Try a blended vanilla chai or a bright fruit smoothie first, and ask the keeper what suits you best."
+   ],
+   "offerings": "A White Mountain smoothie and coffee house pouring real-fruit blends like Berries A’more and Mango Tango alongside 100% Kona coffee — a little hearth-magic in the blender lets each cup carry a guest’s chosen add-in, so every drink lands just as ordered. Try a blended vanilla chai or a bright fruit smoothie first, and ask the keeper what suits you best.",
+   "signature": "",
+   "address": "43 W. White Mountain Blvd., Lakeside, AZ",
+   "phone": "",
+   "hours": "",
+   "price": "",
+   "website": "http://www.sweetpeasinfusions.com/",
+   "review": {
+    "text": "Guests praise the kind, knowing help and the delicious smoothies, and say they will be back — the balm and the infused sodas get warm words too.",
+    "src": "Online reviews, paraphrased",
+    "url": "http://www.sweetpeasinfusions.com/"
+   },
+   "visit": "43 W. White Mountain Blvd., Lakeside, AZ. Open Friday 10:00 AM–4:30 PM, Saturday 10:00 AM–3:30 PM, Monday 10:00 AM–4:00 PM, Tuesday–Wednesday 10:00 AM–4:30 PM, Thursday 10:00 AM–12:30 PM. Phone (928) 933-2609. Inexpensive. Good to know: hours run short on Thursdays, so plan a morning stop.",
+   "why": "A bright, friendly smoothie stop on the Show Low road — just the thing to send guests toward after a morning among the White Mountain pines."
+  },
+  {
+   "slug": "bigfoot-blends-treasures",
+   "name": "Bigfoot Blends & Treasures",
+   "category": "tea",
+   "town": "Payson",
+   "date": "2026-11-03",
+   "lastChecked": "December 7, 2026",
+   "featured": "Tuesday, November 3, 2026",
+   "edition": "Vol. 2611, No. 03",
+   "img": "bigfoot-blends-treasures.jpg",
+   "alt": "Engraving of a friendly shaggy monster blending a fruit smoothie behind a medieval market counter",
+   "caption": "The Monster himself, blending for travelers — smoothies first, treasures after.",
+   "teaser": "This family-owned health food store and smoothie bar at 908 N.",
+   "blurb": [
+    "This family-owned health food store and smoothie bar at 908 N. Beeline Highway serves made-to-order real fruit smoothies — Squatch’s Garden, Monster Dreams, and a PB&J açaí bowl folks rave about — plus iced coffee, teas, and sourdough bagels. Around the smoothie bar stands what the shop proudly calls the largest collection of Bigfoot treasures anywhere: local honey, handmade soaps, custom shirts, and gifts from local vendors, with a Himalayan Salt Room for good measure. A kindly enchantment of abundance rests on the place — you come in for one smoothie and the treasures keep finding you, as if a friendly monster were restocking the shelves behind your back."
+   ],
+   "offerings": "This family-owned health food store and smoothie bar at 908 N.",
+   "phone": "928-474-8935",
+   "hours": "Hours: Monday–Friday 8:00 AM–5:00 PM, Saturday–Sunday 9:00 AM–3:00 PM",
+   "website": "https://www.doordash.com/store/23308340",
+   "review": {
+    "text": "I came for the smoothie… I stayed for the soap, signs, socks, seasoning, and sass. 10 outta 10. Would squatch again.",
+    "source": "DoorDash listing review",
+    "url": "https://www.doordash.com/store/23308340"
+   },
+   "goodToKnow": "it is the self-styled home of the Mogollon Monster, Rim Country’s own Bigfoot — allow browsing time, because the gift shop is half the fun.",
+   "why": "Because the Hearth’s own Jethro has a fan club with a smoothie bar — and because guests get a real fruit smoothie, local honey, and the Hold’s best monster-hunting souvenirs in one stop.",
+   "code": "G00211"
+  },
+  {
+   "slug": "herb-stop",
+   "name": "Herb Stop",
+   "category": "tea",
+   "town": "Pine",
+   "code": "G00826",
+   "lastChecked": "December 20, 2026",
+   "img": "herb-stop.jpg",
+   "alt": "Engraving of an herb shop counter with jars of loose tea and hanging herb bundles, as our engraver imagines it",
+   "caption": "The Herb Stop counter, as our engraver imagines it — jars of loose tea under hanging herbs.",
+   "teaser": "An herbal shop on Highway 87 in Pine selling loose teas and tisanes of its own blending — plain rooibos and Ginger Apple Rooibos among them — beside herbs, spices, and natural goods.",
+   "blurb": [
+    "The Herb Stop keeps its shelves in Pine and blends its own teas and tisanes there — jars that yield some forty cups apiece, from Magic Tulsi to the Enlightenment Tea — with herbs, spices, essential oils, and natural remedies along the shelves. For the Hearth's brews it is the named stop for plain rooibos and the Ginger Apple Rooibos blend. The shop sells in person and by mail from its own site."
+   ],
+   "offerings": "Loose teas and tisanes blended by the shop, herbs and spices, essential oils, supplements and natural remedies",
+   "phone": "(928) 476-4144",
+   "hours": "Hours: Tuesday–Saturday 10:00 AM–5:00 PM, Sunday 11:00 AM–3:00 PM, Monday closed (the shop's fall and winter hours)",
+   "address": "4004 N Hwy 87, Pine, AZ 85544",
+   "website": "https://www.herbstoponline.com/",
+   "goodToKnow": "A toll-free line stands beside the local one: (877) 345-4372.",
+   "why": "Because half the Hearth's tea shelf begins here — the rooibos behind a dozen of the book's potions is this shop's own."
+  },
+  {
+   "slug": "mothers-apothecary",
+   "name": "Mother's Apothecary",
+   "category": "tea",
+   "town": "Sedona",
+   "code": "G00827",
+   "lastChecked": "December 20, 2026",
+   "img": "mothers-apothecary.jpg",
+   "alt": "Engraving of a small apothecary cottage under red rock cliffs, jars of herbs in the window, as our engraver imagines it",
+   "caption": "Mother's Apothecary under the red rocks, as our engraver imagines it.",
+   "teaser": "A small herb shop in West Sedona where the keeper, a clinical herbalist, makes small-batch loose leaf teas and traditional remedies by hand, many from her own garden.",
+   "blurb": [
+    "Mother's Apothecary stands at the corner of Soldiers Pass Road and 89A in West Sedona. Its keeper, Susie Nedley, a community clinical herbalist, curates small-batch organic herbal remedies and hand-crafted loose leaf teas, with vintage clothing, locally made jewelry, and seed-oil-free snacks along the shelves. On Sundays the shop trades at the Sedona Community Farmers Market."
+   ],
+   "offerings": "Hand-crafted loose leaf teas and cold drinks, small-batch herbal remedies, vintage and repurposed clothing, locally made jewelry, organic seed-oil-free snacks",
+   "phone": "(508) 818-0381",
+   "hours": "Hours: Tuesday–Saturday 10:00 AM–4:00 PM; Sunday at the Sedona Community Farmers Market, 8:00 AM–12:00 PM; Monday closed",
+   "address": "40 Soldiers Pass Rd, Sedona, AZ 86336",
+   "website": "https://www.mothersapothecary.com/",
+   "goodToKnow": "A map listing shows Thursday hours beginning at 1:00 AM; the shop's own page gives Tuesday–Saturday 10:00 AM–4:00 PM, and those are the hours written here.",
+   "why": "Because a tea blended by the hands that grew the herb is the closest thing these holds have to a potion-master's own shelf."
   },
   {
    "slug": "big-autozone",
@@ -7471,6 +7827,103 @@
    ]
   },
   {
+   "slug": "big-denture-specialists",
+   "name": "Denture Specialists",
+   "category": "dental",
+   "big": true,
+   "lastChecked": "December 18, 2026",
+   "img": "big-denture-specialists.webp",
+   "website": "http://www.denturespecialists.com/",
+   "alt": "Engraving of a denture craftsman's workshop — a broad-built bald man in his fifties with a thick grey mustache carving a set of false teeth from pale wood at a workbench, rows of carved wooden teeth in a display case behind him",
+   "intro": "The denture-crafters of Beeline Highway — false teeth made and fitted in Suite 2, in the same building as Anderson Dental Group.",
+   "locations": [
+    {
+     "hold": "Payson",
+     "address": "712 N Beeline Hwy Ste 2, Payson",
+     "phone": "(888) 435-2248",
+     "hours": "Hours not confirmed — ring ahead",
+     "note": "Dentures and partials. Whether Suite 2 is a separate public storefront or Anderson Dental Group's in-house denture lab is not settled in public view — Anderson's own site names Jay Smith, the 'Jay' on this shop's own site, as its denture lab technician. Its single place record gives Mon–Fri 8 AM–5 PM, which conflicts with Anderson's own hours for the same building."
+    }
+   ]
+  },
+  {
+   "slug": "big-red-rock-dental",
+   "name": "Red Rock Dental",
+   "category": "dental",
+   "big": true,
+   "lastChecked": "December 19, 2026",
+   "img": "big-red-rock-dental.webp",
+   "alt": "Engraving of a dental healer's hall beneath red rock cliffs — a tall thin elderly woman healer in her seventies with a silver-grey bun, long narrow face and high cheekbones, checking the teeth of a seated young man in his twenties with a short dark beard, curly black hair and a broad build, by lantern light",
+   "intro": "The tooth-healers of the red rocks — general dentistry on the west Sedona road, in the same building as Westervelt Family Dentistry.",
+   "locations": [
+    {
+     "hold": "Sedona",
+     "address": "1120 W State Route 89A, Sedona",
+     "phone": "(928) 282-1282",
+     "hours": "Mon–Fri 8 AM–5 PM ?",
+     "note": "General dentistry. Hours rest on a single place record and may not be right — ring ahead. No first-party word stands that this hall is open and distinct from Westervelt Family Dentistry in the same building: Westervelt's own site claims Suite A-3 at this address for itself, and no suite for this practice stands settled in public view. The inventory number (888) 217-4023 is a call-tracking number; the local number printed here is the one that stands in place records. Its old site, redrockdental.net, did not load in this run's link check, so no website is printed."
+    }
+   ]
+  },
+  {
+   "slug": "big-cottonwood-dental-laboratory",
+   "name": "Cottonwood Dental Laboratory",
+   "category": "dental",
+   "big": true,
+   "lastChecked": "December 20, 2026",
+   "img": "big-cottonwood-dental-laboratory.webp",
+   "alt": "Engraving of a dental laboratory workshop in a stone hall — a stout man in his forties with a round face, a short cropped dark beard and a bald crown with hair at the sides, in a leather apron, carving ivory denture teeth at a wooden bench",
+   "intro": "The tooth-crafters of Mingus Avenue — a dental laboratory fashioning crowns, dentures and appliances for the dentists of the Verde Valley.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "709 E Mingus Ave, Cottonwood",
+     "phone": "(205) 864-3939\n(206) 586-4393",
+     "hours": "Mon–Fri 8 AM–5 PM",
+     "note": "A dental laboratory serving dentists rather than a walk-in clinic. Two phone numbers stand in public view, so both are printed, one under the other."
+    }
+   ]
+  },
+  {
+   "slug": "big-every-kids-dentist",
+   "name": "Every Kids Dentist And Orthodontics",
+   "category": "dental",
+   "big": true,
+   "lastChecked": "December 20, 2026",
+   "img": "big-every-kids-dentist.webp",
+   "alt": "Engraving of a children's tooth-healer's hall with carved wooden horses — a tall lean woman dentist in her early thirties with a high ponytail of straight black hair and an oval face, fitting a tiny silver brace for a small boy of about seven with tousled blond hair and a missing front tooth",
+   "intro": "The children's tooth-healers of State Route 260 — pediatric dentistry and orthodontics for the young of the Verde Valley.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "1061 S State Route 260, Cottonwood",
+     "phone": "(928) 649-1543",
+     "hours": "Mon, Tue, Thu, Fri 8 AM–5 PM; Wed closed",
+     "note": "Pediatric dentistry and orthodontics, listed at the same hall as Cottonwood Modern Dentistry. Its site, everykidsdentist.com, did not load in this run's link check, so no website is printed."
+    }
+   ]
+  },
+  {
+   "slug": "big-cottonwood-kids-dental",
+   "name": "Cottonwood Kids Dental",
+   "category": "dental",
+   "big": true,
+   "lastChecked": "December 20, 2026",
+   "img": "big-cottonwood-kids-dental.webp",
+   "website": "https://www.cottonwoodkidsdental.com/",
+   "alt": "Engraving of a children's dental hall hung with paper garlands — a short broad-shouldered man dentist in his sixties with a white walrus moustache and bushy eyebrows, showing a giant wooden tooth model to a girl of about nine with dark braided pigtails and a gap-toothed smile",
+   "intro": "The children's tooth-healers of Highway 89A — pediatric dentistry for Cottonwood's young, at the hall its site names KidZaam.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "2180 AZ-89A, Cottonwood",
+     "phone": "(954) 557-7399\n(928) 239-3626",
+     "hours": "Wed–Fri 7:30 AM–4 PM",
+     "note": "Pediatric dentistry; the federal provider record for Cottonwood Kids Dental LLC stands at this address. Two phone numbers stand in public view, so both are printed, one under the other — the second is also the number its own site gives for the KidZaam hall at this address, so whether this practice is that hall's successor or rebrand stands in question. The hours printed are the partial hours the directories give."
+    }
+   ]
+  },
+  {
    "slug": "big-davita-cottonwood",
    "name": "DaVita Cottonwood Dialysis",
    "category": "dialysis",
@@ -7827,6 +8280,26 @@
      "phone": "(928) 899-8104",
      "hours": "Mon-Thu 9 AM-5 PM; Fri 9 AM-2 PM (directory)",
      "note": "Per its own site, checked live this run: hearing tests, hearing-aid fitting and repair, earwax care and tinnitus care under Doug Dunker, BC-HIS. Its own site publishes only the one phone number printed here for both its halls (the other hall stands in Prescott) - no separate Prescott Valley line exists on its site. Hours are from directories; its site prints none."
+    }
+   ]
+  },
+  {
+   "slug": "big-ameritone-beltone-hearing",
+   "name": "Ameritone Beltone Hearing",
+   "category": "hearing",
+   "big": true,
+   "lastChecked": "December 19, 2026",
+   "img": "big-ameritone-beltone-hearing.webp",
+   "website": "https://beltonesound.com/locations/az/cottonwood/",
+   "alt": "Engraving of a hearing-healer's stall with brass ear trumpets — a cheerful plump woman in her sixties with curly grey hair, rosy cheeks and short stature holding an ear trumpet to the ear of a tall gaunt man in his seventies with slicked-back white hair, a long face and a very slim build",
+   "intro": "The ear-healers of Main Street — hearing tests, fittings and Beltone hearing aids for Cottonwood and the Verde Valley.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "11 N Main St Ste A, Cottonwood",
+     "phone": "(928) 248-1516\n(928) 634-0051",
+     "hours": "Tue 9 AM–5 PM ?",
+     "note": "Hearing aids and hearing tests. Two phone numbers stand in public view, so both are printed, one under the other. Hours are in question: the national Beltone site and place records give Tuesday only, 9 AM–5 PM, while the local Beltone site gives Mon–Fri 8:30 AM–5 PM — the Tuesday hours are printed with a mark, so ring ahead."
     }
    ]
   },
@@ -8571,6 +9044,26 @@
    ]
   },
   {
+   "slug": "big-alliance-homecare",
+   "name": "Alliance Homecare / Valley Respiratory Services",
+   "category": "home",
+   "big": true,
+   "lastChecked": "December 19, 2026",
+   "img": "big-alliance-homecare.webp",
+   "website": "https://valleyrespiratory.com/",
+   "alt": "Engraving of a home-healing visit in a humble cottage — a heavyset man in his fifties with a shaved head, thick neck, kind round face and short grey stubble carrying a bellows breathing apparatus, while a frail elderly woman in her nineties with wispy white hair in a thin braid and a tiny build sits up in a wooden bed reaching toward him",
+   "intro": "The breath-healers of Villa Drive — respiratory gear, oxygen and home medical equipment carried to thy door, under Valley Respiratory Services.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "1756 E Villa Dr Ste C-9, Cottonwood",
+     "phone": "(928) 852-0880",
+     "hours": "Mon–Thu 9 AM–5 PM ?",
+     "note": "Respiratory equipment and home medical supply. Hours rest on place listings (which also show Friday closed) and may not be right — its own site prints no Cottonwood hours, so ring ahead."
+    }
+   ]
+  },
+  {
    "slug": "big-compassus",
    "name": "Compassus – Payson",
    "category": "hospice",
@@ -8985,6 +9478,46 @@
      "phone": "(928) 632-0111",
      "hours": "Hospice support 24 hours, 7 days; office hours not confirmed",
      "note": "Per its own site, checked live this run: Medicare-certified hospice (federal provider number 031559) bringing comfort care wherever the patient calls home - private residence, assisted living, or group care home - across Yavapai County and the surrounding communities. Some listings give the fuller suite form, Suites 102 A and B, for this same hall."
+    }
+   ]
+  },
+  {
+   "slug": "big-accord-hospice-white-mountains",
+   "name": "Accord Hospice of the White Mountains",
+   "category": "hospice",
+   "big": true,
+   "lastChecked": "December 20, 2026",
+   "img": "big-accord-hospice-white-mountains.webp",
+   "website": "https://www.accordhealthgroup.com/",
+   "alt": "Engraving of a quiet hospice room in a mountain cottage with a window looking to pine hills — a gentle woman carer in her forties with a soft round face, dark hair in a low bun and a sturdy build, tucking a woven blanket around an old man in his eighties with a gaunt face and wispy grey hair",
+   "intro": "The comfort-keepers of Sutter Drive — Medicare-certified hospice care for Show Low and the White Mountains, from the Accord Health Group.",
+   "locations": [
+    {
+     "hold": "Show Low",
+     "address": "5300 S Sutter Dr Bldg C, Show Low",
+     "phone": "(928) 271-8013",
+     "hours": "Mon–Fri 9 AM–5 PM",
+     "note": "Hospice and palliative care at home. The address is the one its official contact page and the federal hospice records give; an older listing at 5658 AZ-260 in Lakeside also stands."
+    }
+   ]
+  },
+  {
+   "slug": "big-eden-hospice-care-prescott",
+   "name": "Eden Hospice Care Inc",
+   "category": "hospice",
+   "big": true,
+   "lastChecked": "December 21, 2026",
+   "img": "big-eden-hospice-care-prescott.webp",
+   "website": "https://eden-health.com",
+   "alt": "Engraving of a quiet hospice garden with pine trees and a stone bench — a male carer in his forties with a square jaw, short black hair and broad shoulders, pushing a wheelchair holding an elderly woman in her nineties with a thin wrinkled face, white hair in a bun and a frail build",
+   "intro": "Comfort care at life's last road — a Medicare-listed hospice serving Prescott from Iron Springs Road, part of Eden Health.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "1129 Iron Springs Rd Ste 109, Prescott",
+     "phone": "(928) 482-2490",
+     "hours": "",
+     "note": "Hours not confirmed — hospice care is given at home, round the clock. The address and phone stand in public healthcare records, and federal hospice records list the practice in Prescott."
     }
    ]
   },
@@ -9702,6 +10235,25 @@
      "phone": "(928) 708-0202",
      "hours": "Mon-Fri 8:30 AM-5 PM",
      "note": "Per research checked this run: durable medical equipment and home respiratory care - oxygen, CPAP and BiPAP, nebulizers, ventilators, enteral feeding and mobility gear. Weekend hours were not confirmed - ring ahead. Two older Prescott halls of this same chain, on Crossings Drive and Miller Valley Road, stand permanently closed; this Florentine Road hall is the live one."
+    }
+   ]
+  },
+  {
+   "slug": "big-williams-family-medical-supply",
+   "name": "Williams Family Medical Supply",
+   "category": "equipment",
+   "big": true,
+   "lastChecked": "December 18, 2026",
+   "img": "big-williams-family-medical-supply.webp",
+   "alt": "Engraving of a family medical supply shop in a desert foothill town — a slight young man in his twenties with short blond hair and a clean-shaven narrow face, fitting the wheel of a wooden wheeled chair, shelves of crutches, canes, bellows and glass bottles behind him",
+   "intro": "The family gear-keepers of Squaw Peak Road — medical equipment and supplies for the Verde Valley, listed active on the road south of Camp Verde.",
+   "locations": [
+    {
+     "hold": "Camp Verde",
+     "address": "2295 S Squaw Peak Rd, Camp Verde",
+     "phone": "(928) 224-5969",
+     "hours": "Mon–Fri 8 AM–3 PM",
+     "note": "Medical equipment supplier. Hours per its official site as recorded in this rollout's research; the site itself could not be confirmed live in this run's link check, so no website link stands in this entry."
     }
    ]
   },
@@ -11252,6 +11804,105 @@
    ]
   },
   {
+   "slug": "big-black-canyon-camp-verde",
+   "name": "Black Canyon Community Health Center – Camp Verde Clinic",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 18, 2026",
+   "img": "big-black-canyon-camp-verde.webp",
+   "website": "https://www.blackcanyonhealth.com",
+   "alt": "Engraving of a new community healing hall on a desert town main street — a young woman healer in her twenties with straight black hair in two braids, grinding healing herbs in a mortar at the open door of a stone clinic, red desert hills behind",
+   "intro": "The community healers' new hall on Main Street — a nonprofit federally qualified health center bringing primary and preventive care to Camp Verde, seeing patients whatever their insurance.",
+   "locations": [
+    {
+     "hold": "Camp Verde",
+     "address": "385 S Main St, Camp Verde",
+     "phone": "(928) 222-2218",
+     "hours": "Hours not confirmed — ring ahead",
+     "note": "The center's third clinic. Its own site still heads this hall 'Opening soon' (checked December 18, 2026) and states hours will be posted when the clinic opens — ring ahead before setting out."
+    }
+   ]
+  },
+  {
+   "slug": "big-medically-yours",
+   "name": "Medically Yours Medi Spa",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 19, 2026",
+   "img": "big-medically-yours.webp",
+   "website": "https://www.medicallyyourssedona.com/",
+   "alt": "Engraving of a serene spa and skin-healing hall with steaming stone baths — a middle-aged woman healer in her forties with long wavy auburn hair, a round freckled face and a sturdy build, applying a herbal poultice to a reclining slender teenage girl with straight blonde hair in a braid and a small upturned nose",
+   "intro": "The medi-spa of West Sedona — skin care, facials, Botox and fillers, laser work and whole-body wellness under a board-certified family nurse practitioner, Stacy Davidson.",
+   "locations": [
+    {
+     "hold": "Sedona",
+     "address": "3190 W State Route 89A Ste 150, Sedona",
+     "phone": "(928) 254-3676\n(928) 224-1191",
+     "hours": "Mon–Fri 10 AM–5 PM; Sat by appointment",
+     "note": "Medical spa and skin care. Its own site's footer and specials page give this address, and every outside listing agrees; its own contact blocks also give 210 Sunset Dr Ste D — another address also stands. The second phone number stands on its WebMD listing."
+    }
+   ]
+  },
+  {
+   "slug": "big-summit-healthcare-pain-clinic",
+   "name": "Summit Healthcare Pain Clinic",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 20, 2026",
+   "img": "big-summit-healthcare-pain-clinic.webp",
+   "website": "https://www.summithealthcare.net/",
+   "alt": "Engraving of a pain-healer's treatment room in a mountain hall — a muscular woman healer in her late thirties with short-cropped auburn hair and a square jaw, applying a warm poultice to the shoulder of a seated man in his fifties with a grey-streaked ponytail and a weathered face",
+   "intro": "The pain-healers of the Outpatient Pavilion — Summit Healthcare's clinic for chronic and acute pain in Show Low, with injections, pumps and other advanced treatments.",
+   "locations": [
+    {
+     "hold": "Show Low",
+     "address": "4951 S White Mountain Rd, Show Low",
+     "phone": "(928) 537-6700\n(928) 537-4375",
+     "hours": "Mon–Fri 8 AM–5 PM ?",
+     "note": "Pain management at Summit's Outpatient Pavilion. Two phone numbers stand in public view, so both are printed, one under the other. The building part stands in conflict — the place listing says 3rd Floor, other listings say Bldg A — and the hours are in question, so they are printed with a mark; ring ahead."
+    }
+   ]
+  },
+  {
+   "slug": "big-prescott-medical-aesthetics-wellness",
+   "name": "Prescott Medical Aesthetics and Wellness",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 21, 2026",
+   "img": "big-prescott-medical-aesthetics-wellness.webp",
+   "website": "https://prescottbotox.com/",
+   "alt": "Engraving of a naturopath healer's bright room in a lakeside village, jars of herbs on a wooden table — a woman physician in her early fifties with an oval face, shoulder-length wavy blonde hair and a medium build, showing a vial to a woman patient in her thirties with a heart-shaped face, long straight brown hair and a slender build",
+   "intro": "Prescott's aesthetic healers — Dr. Kim Harris, a naturopathic physician, offers Botox, fillers, laser work and women's wellness care.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "3209 Lakeside Village, Prescott",
+     "phone": "(928) 277-7414",
+     "hours": "Mon 9 AM–5 PM; Tue 10 AM–6 PM; Wed–Thu 9 AM–5 PM; Fri 9 AM–3 PM",
+     "note": "Address, phone and hours are the practice's own site's. Another address also stands: the practice broke ground on a new Willow Creek Road building in 2025, planned to open in 2026, and an older listing places it at 172 E Merritt St Ste E."
+    }
+   ]
+  },
+  {
+   "slug": "big-innovative-healthcare-prescott",
+   "name": "Innovative Healthcare — Prescott Metabolic Clinic",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 21, 2026",
+   "img": "big-innovative-healthcare-prescott.webp",
+   "alt": "Engraving of a metabolic clinic room with an apothecary scale and herb bundles — a male physician in his sixties with a bald head, grey beard, weathered rectangular face and a heavyset build, reviewing a chart with a woman patient in her fifties with a long face, grey-streaked auburn hair in a ponytail and a sturdy build",
+   "intro": "Healers of stubborn metabolism — diabetes, prediabetes, inflammation, neuropathy and non-healing wounds, treated at the Crossings in Prescott.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "3625 Crossings Dr Ste C, Prescott",
+     "phone": "(480) 493-0900",
+     "hours": "Mon–Sun 9 AM–5 PM ?",
+     "note": "Address and Arizona phone are the company's own site's. Hours rest on the place listing alone, so they may not be right. No website is listed: the company's own site was found in search, but no page address for it stands confirmed in this run's records."
+    }
+   ]
+  },
+  {
    "slug": "big-southwest-behavioral",
    "name": "Southwest Behavioral & Health Services – Aero Outpatient",
    "category": "mental",
@@ -12518,6 +13169,180 @@
      "phone": "(928) 776-7400",
      "hours": "Mon-Thu 8:30 AM-5 PM; Fri 9 AM-5 PM (directory)",
      "note": "Per research checked this run: psychiatric evaluations, medication management, ketamine infusion and SPRAVATO treatment for depression, anxiety, PTSD and bipolar disorder; its own site says it is accepting new patients. Hours rest on a place listing - ring ahead. An older layer of its own site and two scraped directories give a former address, 143 E Merritt St, with the same phone; the newest site footer and the current listing both give this Willow Creek Road address."
+    }
+   ]
+  },
+  {
+   "slug": "big-fitz-ilias",
+   "name": "Fitz Ilias Health and Technology",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 18, 2026",
+   "img": "big-fitz-ilias.webp",
+   "website": "https://fitzilias.com/",
+   "alt": "Engraving of a remote mind-healer's counsel hall in a pine mountain town — a tall thin man in his forties with a narrow face, long dark-brown hair tied back and a short pointed beard, holding a glowing scrying crystal while listening to a seated traveler, stone walls and hanging herbs",
+   "intro": "The far-seeing mind-healers of Highway 260 — mental health care carried to rural communities and other places that need it, by counsel and by the far-speaking arts.",
+   "locations": [
+    {
+     "hold": "Payson",
+     "address": "600 E Highway 260 Ste 2, Payson",
+     "phone": "(480) 788-6070",
+     "hours": "Hours not confirmed — ring ahead",
+     "note": "Mental health care for rural communities. Its own site says it works through partner clinics and hospitals rather than serving members of the public directly, so ring ahead before setting out. Hours rest on a single place record (Mon–Fri 9 AM–5 PM) that no official source confirms."
+    }
+   ]
+  },
+  {
+   "slug": "big-caring-connections",
+   "name": "Caring Connections For Special Needs",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 18, 2026",
+   "img": "big-caring-connections.webp",
+   "website": "https://www.ccsneeds.com",
+   "alt": "Engraving of a warm family counsel hall for children — a sturdy woman in her thirties with a round kind face and a mass of curly red hair, kneeling beside a small child stacking carved wooden blocks, hearth and woven rugs behind",
+   "intro": "The family-run counsel hall for children with special needs — mentors and mind-healers for bairns from birth through age seventeen, in Payson and five other Arizona towns.",
+   "locations": [
+    {
+     "hold": "Payson",
+     "address": "708 E Highway 260 Ste 7C, Payson",
+     "phone": "(520) 639-9006",
+     "hours": "Hours not confirmed — ring ahead",
+     "note": "Behavioral health services for AHCCCS-eligible children: skill-building, respite, family support and after-school programs. Older listings give 600 E Highway 260 Ste 7-9 with the number (520) 686-9077 — the address above is the one the company's own listings now give. Directories give Mon–Fri 8 AM–5 PM, but no official source confirms the hours."
+    }
+   ]
+  },
+  {
+   "slug": "big-donna-steckal",
+   "name": "Donna Steckal, PhD",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 18, 2026",
+   "img": "big-donna-steckal.webp",
+   "alt": "Engraving of a wise elder mind-healer's quiet study — a slim woman in her seventies with a lined thoughtful face and long silver hair in a single braid, seated in a high-backed wooden chair listening to a young visitor, tome and quill on a side table",
+   "intro": "The elder mind-healer of Beeline Highway — a psychologist's quiet study above the road, kept in Payson for many years.",
+   "locations": [
+    {
+     "hold": "Payson",
+     "address": "616 S Beeline Hwy Ste 107, Payson",
+     "phone": "(928) 474-4452",
+     "hours": "Hours not confirmed — ring ahead",
+     "note": "Psychologist. No official website stands — directories only. Her federal registry record was last updated in 2008 and directories state they are not sure she is accepting new patients, so ring ahead before setting out."
+    }
+   ]
+  },
+  {
+   "slug": "big-yavapai-apache-recovery",
+   "name": "Yavapai-Apache Nation Alcohol & Substance Abuse Program",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 18, 2026",
+   "img": "big-yavapai-apache-recovery.webp",
+   "alt": "Engraving of a tribal recovery counsel circle in a desert river valley — a strong-built Native elder man in his sixties with long grey-streaked black hair and a weathered face, speaking gently to a circle of seated men and women around a small fire, cottonwood trees and red cliffs behind",
+   "intro": "The Nation's own recovery circle — a tribally run outpatient program of rehabilitation, counseling and substance-use support for tribal members across the Verde Valley.",
+   "locations": [
+    {
+     "hold": "Camp Verde",
+     "address": "3462 Smith Ave, Camp Verde",
+     "hours": "Hours not confirmed — ring ahead",
+     "note": "Outpatient substance-use treatment in the Nation's Community Services Building in Middle Verde (mailing address 2400 W Datsi St). No phone number stands settled: the Nation's official 2026 request for proposals gives (928) 649-7146, SAMHSA directories give (928) 649-7113, and older directories give (928) 567-3977 — so no number is printed here. Directories give intake Mon–Thu 8 AM–5 PM and Fri 8 AM–noon, not confirmed on an official source."
+    }
+   ]
+  },
+  {
+   "slug": "big-desert-foothills-counseling",
+   "name": "Desert Foothills Counseling",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 19, 2026",
+   "img": "big-desert-foothills-counseling.webp",
+   "alt": "Engraving of a mind-healer's quiet counsel room by a fireplace — a woman counselor in her thirties with long straight black hair, a broad forehead and an average build listening with hands folded, while a lanky young man in his early twenties with messy sandy hair, a thin angular face and a patchy young beard sits hunched speaking",
+   "intro": "The counselors of Villa Drive — individual, family and group counsel, grief and substance-use groups for the Verde Valley, a resource of the Hozhoni Foundation listings.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "1760 E Villa Dr Ste A, Cottonwood",
+     "phone": "(928) 646-0347",
+     "hours": "Mon–Fri 9 AM–6 PM ?",
+     "note": "Counseling and group therapy; Yavapai College and University of Arizona resource lists carry this Cottonwood clinic at these hours, which may not be right — ring ahead. Whether the Cottonwood hall stands open is in question: its own listings show Phoenix only and mark it possibly temporarily closed, and another business now claims this same Suite A. Its site, desertfoothillscounseling.com, did not load in this run's link check, so no website is printed."
+    }
+   ]
+  },
+  {
+   "slug": "big-red-rock-family-services",
+   "name": "Red Rock Family Services",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 20, 2026",
+   "img": "big-red-rock-family-services.webp",
+   "website": "http://www.redrockfamilyservices.com/",
+   "alt": "Engraving of a family counseling hall in a timber cottage — a slender woman counselor in her late fifties with long silver-grey hair in a loose braid and a narrow lined face, seated across from a heavyset father in his thirties with curly red hair and freckles, holding his young daughter's hand",
+   "intro": "The counselors of Willard Street — a licensed outpatient treatment center for addiction, trauma, depression and family counsel in Cottonwood.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "297 S Willard St, Cottonwood",
+     "phone": "(928) 649-0447",
+     "note": "Outpatient behavioral health, DUI and court-ordered services. This is the address its own site's body and footer give; its own header also gives 707 E Mingus Ave Ste 400, so another address also stands. No hours stand settled, so none are printed — ring ahead."
+    }
+   ]
+  },
+  {
+   "slug": "big-mended-and-whole-counseling",
+   "name": "Mended and Whole Counseling",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 21, 2026",
+   "img": "big-mended-and-whole-counseling.webp",
+   "website": "http://www.mendedandwholecounseling.com/",
+   "alt": "Engraving of a counseling room in a stone cottage among pine hills — a woman counselor in her late fifties with a long narrow face, silver-streaked dark hair in a braid and a slim build, listening to a young man in his twenties with a round freckled face, curly red hair and a stocky build",
+   "intro": "Faith-based counsel in Prescott — Dr. Kimberly Langford and Tyler Langford help teens, adults and seniors heal from trauma and addiction.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "724 N Montezuma St Ste A, Prescott",
+     "phone": "(928) 308-3569",
+     "hours": "Mon–Thu 9 AM–5 PM ?",
+     "note": "Hours rest on the place listing alone, so they may not be right. The phone stands in a county resource list; the practice's own site stands at the website link."
+    }
+   ]
+  },
+  {
+   "slug": "big-the-mending-place",
+   "name": "The Mending Place PLLC",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 21, 2026",
+   "img": "big-the-mending-place.webp",
+   "website": "http://www.themendingplace.com/",
+   "alt": "Engraving of a relationship therapy room in an old courthouse-square building — a woman therapist in her forties with a diamond-shaped face, dark curly hair pulled back and a petite build, speaking with a man in his thirties with a long face and short sandy hair and a woman in her thirties with a round face, black bob hair and an average build, holding hands",
+   "intro": "Menders of marriages in Prescott — Leslie Vriesman, LMFT, offers relationship and family therapy in person and by telehealth.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "123 E Goodwin St Ste 300, Prescott",
+     "phone": "(602) 560-2460\n(928) 569-4249",
+     "hours": "Mon–Thu 8 AM–7 PM",
+     "note": "Two phone numbers stand in public view, so both stand here: the place listing's and the therapist directory's."
+    }
+   ]
+  },
+  {
+   "slug": "big-solace-counseling-prescott",
+   "name": "Solace Counseling, LLC",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 21, 2026",
+   "img": "big-solace-counseling-prescott.webp",
+   "alt": "Engraving of a calm counseling room with a rug and a kettle by a small fire — a woman counselor in her forties with a soft square face, long wavy dark-brown hair and a medium build, seated across from a teenage girl with a narrow face, straight blonde hair in two plaits and a slight build, holding a cup with both hands",
+   "intro": "A quiet room for heavy hearts — counseling in Prescott with Nooshin Adib, from the Psychology Today practice listing.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "600 E Gurley St Ste A, Prescott",
+     "phone": "(928) 350-7097\n(928) 350-7503",
+     "hours": "Mon–Fri 8 AM–4 PM ?",
+     "note": "Two phone numbers stand in public view, so both stand here. Another address also stands: an earlier list places the practice at 4319 N Dryden St, Prescott Valley. Hours rest on the place listing alone, so they may not be right."
     }
    ]
   },
@@ -14171,6 +14996,64 @@
      "phone": "(928) 563-4380",
      "hours": "Fri 9 AM-4 PM only; closed Mon-Thu and weekends",
      "note": "Per its own Prescott page, checked live this run: complete eye care for children, adults, and seniors - eye exams, eye-disease treatment, cataract care, and surgical co-management - with an optical shop carrying designer frames, custom lenses, sunglasses, and contact lenses; doctors named on the page include Andrew Ochiltree, OD, and Jeffrey Bergeson, OD. Some directories list different weekday hours for this hall; the hours printed here are its own page's, stated there three times - ring ahead to confirm."
+    }
+   ]
+  },
+  {
+   "slug": "big-eye-clinic-sedona",
+   "name": "The Eye Clinic – Sedona",
+   "category": "vision",
+   "big": true,
+   "lastChecked": "December 19, 2026",
+   "img": "big-eye-clinic-sedona.webp",
+   "website": "https://arizonaeyeclinic.com/",
+   "alt": "Engraving of an eye-healer's chamber in a stone tower — a short stocky older man in his sixties with a bald head, white side hair and a square jaw holding a glowing lens to the eye of a seated slim woman in her fifties with dark hair streaked grey worn loose and an oval face",
+   "intro": "The Sedona hall of The Eye Clinic — eye care and eye surgery by Dr. Farshid Paydar, whose main hall stands in Cottonwood (listed in these Pages).",
+   "locations": [
+    {
+     "hold": "Sedona",
+     "address": "2155 W State Route 89A Ste 105/106, Sedona",
+     "phone": "(928) 203-9600",
+     "hours": "Mon–Fri 8:30 AM–5 PM",
+     "note": "Ophthalmology and eye surgery. This address stands in the practice's own paperwork, the state optometry board record and the federal registry; current WebMD, Vitals and Healthgrades profiles also give 2530 W State Route 89A Ste B3 — another address also stands."
+    }
+   ]
+  },
+  {
+   "slug": "big-pacific-clear-vision",
+   "name": "Pacific Clear Vision",
+   "category": "vision",
+   "big": true,
+   "lastChecked": "December 19, 2026",
+   "img": "big-pacific-clear-vision.webp",
+   "alt": "Engraving of a spectacle-maker's workshop — a young woman artisan in her late twenties with very short cropped dark hair, a heart-shaped face and a wiry build polishing a crystal lens, while an elderly customer in his eighties with a long white beard, deep wrinkles, a hooked nose and a stooped thin frame waits with a wooden cane",
+   "intro": "The eye-healers of the Cottonwood highway — optometry on State Route 89A.",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "294 W State Route 89A, Cottonwood",
+     "phone": "(928) 634-2905\n(928) 634-4200",
+     "note": "Optometry. Two phone numbers stand in public view, so both are printed, one under the other. No hours stand in any source, so none are printed. Not to be mixed with Pacific ClearVision Institute of Oregon (pcvi.com), which has no Cottonwood hall; this hall has no website of its own standing in public view."
+    }
+   ]
+  },
+  {
+   "slug": "big-summit-eye-surgeons-prescott",
+   "name": "Summit Eye Surgeons",
+   "category": "vision",
+   "big": true,
+   "lastChecked": "December 21, 2026",
+   "img": "big-summit-eye-surgeons-prescott.webp",
+   "website": "https://www.summiteyesurgeons.com/",
+   "alt": "Engraving of an eye surgeon's hall with a large window and pine hills beyond — a young woman surgeon in her thirties with a triangular face, short dark pixie hair and an athletic build, holding a brass eye mirror, examining an old man in his seventies with a round bald head, white side hair, spectacles and a thin build",
+   "intro": "Cataract surgeons of Arizona — a surgical practice with a single focus on cataract work and advanced lenses.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "131 W Navajo Dr, Prescott",
+     "phone": "(623) 249-7589",
+     "hours": "",
+     "note": "Hours not confirmed. Whether this Prescott hall stands open is in question: the place listing gives this address and phone, but the practice's own site lists only Scottsdale, Peoria, Chandler and Surprise halls — ring ahead before going."
     }
    ]
   },
@@ -17787,6 +18670,94 @@
      "hours": "Sun 9:00 AM - 5:00 PM; Mon–Sat 7:00 AM - 6:00 PM"
     }
    ]
+  },
+  {
+   "slug": "beverage-place",
+   "name": "Beverage Place",
+   "category": "libations",
+   "town": "Payson",
+   "code": "G00828",
+   "lastChecked": "December 21, 2026",
+   "img": "beverage-place.jpg",
+   "alt": "Engraving of a liquor store's shelves — rows of wine and spirit bottles, oak barrels and kegs stacked by a window looking out on red rocks, as our engraver imagines it",
+   "caption": "The Beverage Place shelves, as our engraver imagines them — bottles and kegs under the Rim.",
+   "teaser": "Payson's own liquor store on Highway 260, keeping — by the shop's own word — the largest choice of beer, fine wine, and spirits in Payson and Globe.",
+   "blurb": [
+    "The Beverage Place stands on East Highway 260 in Payson and calls itself a boutique liquor store; its own site claims the largest selection of beer, fine wine, and spirits in Payson and Globe, with a wide range of domestic, imported, and microbrew beers. A sister shop stands in Globe. The store was once known as the Beverage House. For the Hearth's brews it is the named stop for the strong makings — the rums, tequilas, and liqueurs that Brews of the Hearth calls for are bought at a liquor store, and this is Payson's own."
+   ],
+   "offerings": "Beer, fine wines, and spirits; kegs; special orders at no extra charge; a discount on wine bought by the case or half case; gift certificates",
+   "phone": "(928) 474-6300",
+   "hours": "Hours: Monday–Thursday 8:00 AM–9:00 PM, Friday & Saturday 8:00 AM–10:00 PM, Sunday 10:00 AM–8:00 PM (the shop's own site and its map listing agree)",
+   "address": "111 E State Highway 260, Payson, AZ 85541",
+   "website": "http://beverageplace.net/index.html",
+   "goodToKnow": "A wine tasting stands every Friday evening, 4:30–6:30 PM, for $10.",
+   "why": "Because what a reader buys for the Hearth's potions is bought at a liquor store — and a hold's pages should say where its liquor store stands."
+  },
+  {
+   "slug": "ponderosa-market",
+   "name": "Ponderosa Market",
+   "category": "libations",
+   "town": "Pine",
+   "code": "G00829",
+   "lastChecked": "December 21, 2026",
+   "img": "ponderosa-market.jpg",
+   "alt": "Engraving of a mountain market's bottle shelves beside its butcher counter, hams hanging above, pine forest and a mesa through the window, as our engraver imagines it",
+   "caption": "The Ponderosa Market shelves, as our engraver imagines them — bottles beside the butcher's counter, under the pines.",
+   "teaser": "Pine's own market on Hardscrabble Mesa Road, holding — by the county's own record — a Series 9 liquor store license, so its shelves carry beer, wine, and spirits beside the groceries.",
+   "blurb": [
+    "The Ponderosa Market is Pine's small, privately owned grocery, with an on-site butcher shop and bakery, and it holds a Series 9 liquor store license — the county's 2023 record of the license transfer stands in its name — so the strong makings of the Hearth's brews can be bought in Pine itself, without the drive down to Payson. Listings class the market under Grocery, Beer, Wine & Spirits, and its shelves carry beer, wine, and spirits beside the produce and meat. For Pine and Strawberry, which holds no store of its own, this is the named stop."
+   ],
+   "offerings": "Groceries, an on-site butcher shop and bakery, and beer, wine, and spirits under a Series 9 liquor store license",
+   "phone": "(928) 476-3590",
+   "hours": "Hours: the market's listings do not agree — one gives Monday–Thursday and Sunday 6:00 AM–8:00 PM, Friday & Saturday 6:00 AM–9:00 PM; another gives Sunday 7:00 AM–8:00 PM and Monday–Saturday 7:00 AM–9:00 PM. The disagreement stands written here rather than settled by a guess.",
+   "address": "6112 W Hardscrabble Mesa Rd, Pine, AZ 85544",
+   "website": "http://www.ponderosamarket.com",
+   "goodToKnow": "Strawberry, three miles north, holds no grocery or liquor store at all; travelers staying there stock up here or in Payson.",
+   "why": "Because Pine's one market holds the liquor store license for the whole Pine–Strawberry stretch — a reader following a brew to its makings should know the bottles stand here."
+  },
+  {
+   "slug": "vino-di-sedona",
+   "name": "Vino Di Sedona",
+   "category": "libations",
+   "town": "Sedona",
+   "code": "G00830",
+   "lastChecked": "December 21, 2026",
+   "img": "vino-di-sedona.jpg",
+   "alt": "Engraving of a fine wine shop's long bottle racks and tasting bar, glasses hanging above, Sedona's red rocks through tall windows, as our engraver imagines it",
+   "caption": "The Vino Di Sedona racks, as our engraver imagines them — nine hundred wines under the red rocks.",
+   "teaser": "Sedona's fine wine and craft beer bar and wine store on 89A, with — by its own word — a worldwide choice of over 900 wines, a vast shelf of Arizona wines among them.",
+   "blurb": [
+    "Vino Di Sedona stands on West State Route 89A in West Sedona and calls itself Sedona's premium fine wine and craft beer bar and wine store: over 900 wines from around the world stand in its retail section, with a vast selection of Arizona wines from its favorite local wineries, and a huge collection of craft beer beside them. Wine is sold to take home as well as by the glass, with live music every night and a kitchen of charcuterie, flatbreads, and tapas. It is Sedona's specialty shelf — the place in these pages for the bottle a plainer store does not keep."
+   ],
+   "offerings": "Over 900 wines to take home, including a vast selection of Arizona wines; craft beer; wine and beer by the glass; charcuterie, flatbreads, and tapas; live music nightly",
+   "phone": "(928) 554-4682",
+   "hours": "Hours: Sunday & Monday 3:00 PM–9:00 PM, Tuesday & Wednesday 11:00 AM–9:00 PM, Thursday–Saturday 11:00 AM–10:00 PM (the shop's own site; the kitchen closes at 9:00 PM except Friday & Saturday)",
+   "address": "2575 W State Route 89A, Sedona, AZ 86336",
+   "website": "https://www.vinodisedona.com/",
+   "goodToKnow": "Wine flights pour daily until 5:00 PM, by the shop's own site.",
+   "why": "Because a specialty shelf of nine hundred wines — Arizona's own vintages standing tall among them — is where a hard-to-find bottle in these holds is likeliest to stand."
+  },
+  {
+   "slug": "park-plaza-liquor-deli",
+   "name": "Park Plaza Liquor & Deli",
+   "category": "libations",
+   "town": "Prescott",
+   "code": "G00831",
+   "lastChecked": "December 21, 2026",
+   "img": "park-plaza-liquor-deli.jpg",
+   "alt": "Engraving of a great liquor store and deli — wall-to-wall beer coolers, shelves of rare spirits, a deli case and a wood-fired oven, granite peaks through the window, as our engraver imagines it",
+   "caption": "Park Plaza's coolers and deli counter, as our engraver imagines them — a liquor store with a kitchen inside it.",
+   "teaser": "Prescott's liquor store on Goodwin Street — by its own word stocking rare spirits, fine wines, and hard-to-find craft brews, with a restaurant, bar, and the biggest cigar humidor in Northern Arizona under the same roof.",
+   "blurb": [
+    "Park Plaza Liquor & Deli stands a few blocks from Whiskey Row on West Goodwin Street, and by its own word it is the only liquor store in Northern Arizona with a restaurant, a craft beer and wine bar, and a cigar shop and smoking lounge inside it. The store stocks the staples beside rare spirits, fine wines, craft beers, exclusive single barrels, and 22 doors of cold beer and wine; outside write-ups name its wall-to-wall coolers of hard-to-find brews. Its humidor runs 600 square feet, the biggest cigar choice in Northern Arizona by its own word, and the kitchen serves wood-fired pizza, sandwiches, and salads from 11 AM. The online store ships anywhere in Arizona for a $25 flat fee."
+   ],
+   "offerings": "Rare spirits, fine wines, and craft beers, including hard-to-find brews and exclusive single barrels; kegs and mixers; a 600-square-foot cigar humidor; a full restaurant and bar; online orders shipped within Arizona",
+   "phone": "(928) 541-9894",
+   "hours": "Hours: Sunday–Thursday 9:00 AM–8:00 PM, Friday & Saturday 9:00 AM–9:00 PM (the store's own site; the restaurant opens at 11:00 AM daily)",
+   "address": "402 W Goodwin St, Prescott, AZ 86303",
+   "website": "https://parkplazaliquor.com/",
+   "goodToKnow": "A second line stands beside the first: (928) 541-9867. Any bottle in the store may be bought and enjoyed with a meal in its restaurant.",
+   "why": "Because when a brew calls for a rare spirit or a hard-to-find bottle, this is the shelf in these holds likeliest to hold it — and a reader can dine beside the shelf while deciding."
   }
  ],
  "fiction": [
