@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-21",
- "count": 861,
+ "count": 872,
  "categories": [
   {
    "id": "pharmacy",
@@ -2359,6 +2359,37 @@
    },
    "goodToKnow": "go before your hike, not after — the staff’s advice on trails and gear is half the treasure, and blistered feet make poor students.",
    "why": "The Hearth sends its guests because no traveler should meet the red rocks in the wrong boots — and this shop has been preventing that sorrow, gloriously, since 1993."
+  },
+  {
+   "slug": "the-lookout",
+   "name": "The Lookout",
+   "category": "outfitters",
+   "town": "Prescott",
+   "date": "2026-12-22",
+   "lastChecked": "December 22, 2026",
+   "featured": "Tuesday, December 22, 2026",
+   "edition": "Vol. 2612, No. 22",
+   "img": "the-lookout.jpg",
+   "alt": "Engraving of a medieval birding shop, spyglasses and seed on the counter",
+   "caption": "At The Lookout, every bright bird at the window gets its name — and its seed.",
+   "teaser": "Prescott's birding shop for 20+ years — seed blended to thy yard, fine optics, and a Hallmark side.",
+   "blurb": [
+    "Prescott's birding shop — formerly Jay's Bird Barn, serving the Holds for more than 20 years — blends bird seed to your own yard and birds, sells fine field optics from Swarovski and Vortex, and keeps a Hallmark card-and-gift side for good measure. The signature try: let the staff name the bright bird at your feeder and blend the seed it loves."
+   ],
+   "offerings": "Bird seed blends, feeders, Swarovski and Vortex field optics, Hallmark cards and gifts, guided bird walks and workshops",
+   "signature": "Seed blended to your habitat and species, and staff who can name the bird at your feeder",
+   "address": "1230 Willow Creek Rd, Prescott, AZ 86301",
+   "phone": "(928) 443-5900",
+   "hours": "Monday–Saturday 8:30 AM–5:30 PM, closed Sundays",
+   "price": "Moderate",
+   "website": "https://www.thelookoutaz.com/",
+   "review": {
+    "text": "Best birding supplies and advice in the state.",
+    "source": "a review on The Lookout's own website",
+    "url": "https://www.thelookoutaz.com/"
+   },
+   "goodToKnow": "The driveway turns off Black Drive, the side street — well worth the small hunt.",
+   "why": "Winter birds crowd Rim Country feeders in the snow — The Lookout sends Hearth guests home with the right seed, the right glass, and a new bird named."
   },
   {
    "slug": "explore-the-attic",
@@ -6130,6 +6161,94 @@
    "why": "Because a tea blended by the hands that grew the herb is the closest thing these holds have to a potion-master's own shelf."
   },
   {
+   "slug": "beverage-place",
+   "name": "Beverage Place",
+   "category": "libations",
+   "town": "Payson",
+   "code": "G00828",
+   "lastChecked": "December 21, 2026",
+   "img": "beverage-place.jpg",
+   "alt": "Engraving of a liquor store's shelves — rows of wine and spirit bottles, oak barrels and kegs stacked by a window looking out on red rocks, as our engraver imagines it",
+   "caption": "The Beverage Place shelves, as our engraver imagines them — bottles and kegs under the Rim.",
+   "teaser": "Payson's own liquor store on Highway 260, keeping — by the shop's own word — the largest choice of beer, fine wine, and spirits in Payson and Globe.",
+   "blurb": [
+    "The Beverage Place stands on East Highway 260 in Payson and calls itself a boutique liquor store; its own site claims the largest selection of beer, fine wine, and spirits in Payson and Globe, with a wide range of domestic, imported, and microbrew beers. A sister shop stands in Globe. The store was once known as the Beverage House. For the Hearth's brews it is the named stop for the strong makings — the rums, tequilas, and liqueurs that Brews of the Hearth calls for are bought at a liquor store, and this is Payson's own."
+   ],
+   "offerings": "Beer, fine wines, and spirits; kegs; special orders at no extra charge; a discount on wine bought by the case or half case; gift certificates",
+   "phone": "(928) 474-6300",
+   "hours": "Hours: Monday–Thursday 8:00 AM–9:00 PM, Friday & Saturday 8:00 AM–10:00 PM, Sunday 10:00 AM–8:00 PM (the shop's own site and its map listing agree)",
+   "address": "111 E State Highway 260, Payson, AZ 85541",
+   "website": "http://beverageplace.net/index.html",
+   "goodToKnow": "A wine tasting stands every Friday evening, 4:30–6:30 PM, for $10.",
+   "why": "Because what a reader buys for the Hearth's potions is bought at a liquor store — and a hold's pages should say where its liquor store stands."
+  },
+  {
+   "slug": "ponderosa-market",
+   "name": "Ponderosa Market",
+   "category": "libations",
+   "town": "Pine",
+   "code": "G00829",
+   "lastChecked": "December 21, 2026",
+   "img": "ponderosa-market.jpg",
+   "alt": "Engraving of a mountain market's bottle shelves beside its butcher counter, hams hanging above, pine forest and a mesa through the window, as our engraver imagines it",
+   "caption": "The Ponderosa Market shelves, as our engraver imagines them — bottles beside the butcher's counter, under the pines.",
+   "teaser": "Pine's own market on Hardscrabble Mesa Road, holding — by the county's own record — a Series 9 liquor store license, so its shelves carry beer, wine, and spirits beside the groceries.",
+   "blurb": [
+    "The Ponderosa Market is Pine's small, privately owned grocery, with an on-site butcher shop and bakery, and it holds a Series 9 liquor store license — the county's 2023 record of the license transfer stands in its name — so the strong makings of the Hearth's brews can be bought in Pine itself, without the drive down to Payson. Listings class the market under Grocery, Beer, Wine & Spirits, and its shelves carry beer, wine, and spirits beside the produce and meat. For Pine and Strawberry, which holds no store of its own, this is the named stop."
+   ],
+   "offerings": "Groceries, an on-site butcher shop and bakery, and beer, wine, and spirits under a Series 9 liquor store license",
+   "phone": "(928) 476-3590",
+   "hours": "Hours: the market's listings do not agree — one gives Monday–Thursday and Sunday 6:00 AM–8:00 PM, Friday & Saturday 6:00 AM–9:00 PM; another gives Sunday 7:00 AM–8:00 PM and Monday–Saturday 7:00 AM–9:00 PM. The disagreement stands written here rather than settled by a guess.",
+   "address": "6112 W Hardscrabble Mesa Rd, Pine, AZ 85544",
+   "website": "http://www.ponderosamarket.com",
+   "goodToKnow": "Strawberry, three miles north, holds no grocery or liquor store at all; travelers staying there stock up here or in Payson.",
+   "why": "Because Pine's one market holds the liquor store license for the whole Pine–Strawberry stretch — a reader following a brew to its makings should know the bottles stand here."
+  },
+  {
+   "slug": "vino-di-sedona",
+   "name": "Vino Di Sedona",
+   "category": "libations",
+   "town": "Sedona",
+   "code": "G00830",
+   "lastChecked": "December 21, 2026",
+   "img": "vino-di-sedona.jpg",
+   "alt": "Engraving of a fine wine shop's long bottle racks and tasting bar, glasses hanging above, Sedona's red rocks through tall windows, as our engraver imagines it",
+   "caption": "The Vino Di Sedona racks, as our engraver imagines them — nine hundred wines under the red rocks.",
+   "teaser": "Sedona's fine wine and craft beer bar and wine store on 89A, with — by its own word — a worldwide choice of over 900 wines, a vast shelf of Arizona wines among them.",
+   "blurb": [
+    "Vino Di Sedona stands on West State Route 89A in West Sedona and calls itself Sedona's premium fine wine and craft beer bar and wine store: over 900 wines from around the world stand in its retail section, with a vast selection of Arizona wines from its favorite local wineries, and a huge collection of craft beer beside them. Wine is sold to take home as well as by the glass, with live music every night and a kitchen of charcuterie, flatbreads, and tapas. It is Sedona's specialty shelf — the place in these pages for the bottle a plainer store does not keep."
+   ],
+   "offerings": "Over 900 wines to take home, including a vast selection of Arizona wines; craft beer; wine and beer by the glass; charcuterie, flatbreads, and tapas; live music nightly",
+   "phone": "(928) 554-4682",
+   "hours": "Hours: Sunday & Monday 3:00 PM–9:00 PM, Tuesday & Wednesday 11:00 AM–9:00 PM, Thursday–Saturday 11:00 AM–10:00 PM (the shop's own site; the kitchen closes at 9:00 PM except Friday & Saturday)",
+   "address": "2575 W State Route 89A, Sedona, AZ 86336",
+   "website": "https://www.vinodisedona.com/",
+   "goodToKnow": "Wine flights pour daily until 5:00 PM, by the shop's own site.",
+   "why": "Because a specialty shelf of nine hundred wines — Arizona's own vintages standing tall among them — is where a hard-to-find bottle in these holds is likeliest to stand."
+  },
+  {
+   "slug": "park-plaza-liquor-deli",
+   "name": "Park Plaza Liquor & Deli",
+   "category": "libations",
+   "town": "Prescott",
+   "code": "G00831",
+   "lastChecked": "December 21, 2026",
+   "img": "park-plaza-liquor-deli.jpg",
+   "alt": "Engraving of a great liquor store and deli — wall-to-wall beer coolers, shelves of rare spirits, a deli case and a wood-fired oven, granite peaks through the window, as our engraver imagines it",
+   "caption": "Park Plaza's coolers and deli counter, as our engraver imagines them — a liquor store with a kitchen inside it.",
+   "teaser": "Prescott's liquor store on Goodwin Street — by its own word stocking rare spirits, fine wines, and hard-to-find craft brews, with a restaurant, bar, and the biggest cigar humidor in Northern Arizona under the same roof.",
+   "blurb": [
+    "Park Plaza Liquor & Deli stands a few blocks from Whiskey Row on West Goodwin Street, and by its own word it is the only liquor store in Northern Arizona with a restaurant, a craft beer and wine bar, and a cigar shop and smoking lounge inside it. The store stocks the staples beside rare spirits, fine wines, craft beers, exclusive single barrels, and 22 doors of cold beer and wine; outside write-ups name its wall-to-wall coolers of hard-to-find brews. Its humidor runs 600 square feet, the biggest cigar choice in Northern Arizona by its own word, and the kitchen serves wood-fired pizza, sandwiches, and salads from 11 AM. The online store ships anywhere in Arizona for a $25 flat fee."
+   ],
+   "offerings": "Rare spirits, fine wines, and craft beers, including hard-to-find brews and exclusive single barrels; kegs and mixers; a 600-square-foot cigar humidor; a full restaurant and bar; online orders shipped within Arizona",
+   "phone": "(928) 541-9894",
+   "hours": "Hours: Sunday–Thursday 9:00 AM–8:00 PM, Friday & Saturday 9:00 AM–9:00 PM (the store's own site; the restaurant opens at 11:00 AM daily)",
+   "address": "402 W Goodwin St, Prescott, AZ 86303",
+   "website": "https://parkplazaliquor.com/",
+   "goodToKnow": "A second line stands beside the first: (928) 541-9867. Any bottle in the store may be bought and enjoyed with a meal in its restaurant.",
+   "why": "Because when a brew calls for a rare spirit or a hard-to-find bottle, this is the shelf in these holds likeliest to hold it — and a reader can dine beside the shelf while deciding."
+  },
+  {
    "slug": "big-autozone",
    "name": "AutoZone",
    "category": "wheels",
@@ -8304,6 +8423,46 @@
    ]
   },
   {
+   "slug": "big-miracle-ear-prescott",
+   "name": "Miracle-Ear Hearing Aid Center – Prescott",
+   "category": "hearing",
+   "big": true,
+   "lastChecked": "December 22, 2026",
+   "img": "big-miracle-ear-prescott.webp",
+   "website": "https://www.miracle-ear.com/stores-near-me/hearing-aids-prescott-az/miracle-ear-hearing-aid-center-fair-st-s10437",
+   "alt": "Engraving of a hearing aid center with a large brass listening horn by the door and pine hills behind — a young male hearing specialist in his twenties with a diamond-shaped face, curly black hair and a lean build, fitting a tiny hearing device for an elderly woman in her seventies with a heart-shaped face, white curly hair and a small slight build",
+   "intro": "The ear-healers of Fair Street — free hearing tests, fittings and lifetime aftercare.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "1027 Fair St Ste C, Prescott",
+     "phone": "(928) 776-1065\n(928) 366-5564",
+     "hours": "Mon–Fri 8 AM–4:30 PM",
+     "note": "Two phone numbers stand in public view, so both stand here: the first is the number on the center's own store page, the second stands in place listings for the same address."
+    }
+   ]
+  },
+  {
+   "slug": "big-beltone-prescott",
+   "name": "Beltone Hearing Care Center – Prescott",
+   "category": "hearing",
+   "big": true,
+   "lastChecked": "December 22, 2026",
+   "img": "big-beltone-prescott.webp",
+   "website": "https://www.beltone.com/en-us/location/az/prescott/0050986000",
+   "alt": "Engraving of a hearing care hall at the edge of a frontier village market — a woman hearing specialist in her fifties with a long angular face, straight grey-blonde hair cut short and a tall athletic build, showing a small hearing device to a man in his forties with a round bearded face, brown hair in a topknot and a stocky build",
+   "intro": "Hearing care on State Route 69 — free hearing screenings, fittings and Belcare lifetime service.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "1781 E State Route 69 Ste 65, Prescott",
+     "phone": "(928) 227-2476\n(928) 910-8351",
+     "hours": "Mon–Thu 9 AM–5 PM; Fri 9 AM–12:30 PM ?",
+     "note": "Two phone numbers stand in public view, so both stand here. Hours are in question: the center's own site gives the hours above, while other listings give Mon–Thu 8 AM–6 PM with Friday closed — the hours found may not be right."
+    }
+   ]
+  },
+  {
    "slug": "big-preferred-homecare",
    "name": "Preferred Homecare",
    "category": "home",
@@ -9518,6 +9677,26 @@
      "phone": "(928) 482-2490",
      "hours": "",
      "note": "Hours not confirmed — hospice care is given at home, round the clock. The address and phone stand in public healthcare records, and federal hospice records list the practice in Prescott."
+    }
+   ]
+  },
+  {
+   "slug": "big-good-samaritan-hospice-prescott",
+   "name": "Good Samaritan Hospice – Prescott",
+   "category": "hospice",
+   "big": true,
+   "lastChecked": "December 22, 2026",
+   "img": "big-good-samaritan-hospice-prescott.webp",
+   "website": "https://www.good-sam.com/locations/prescott-hospice-and-marley-house",
+   "alt": "Engraving of a quiet hospice house with pine trees and a stone bench — a female carer in her thirties with a round face, copper-red hair in a loose braid and a sturdy build, holding the hand of an elderly man in his eighties with a long narrow face, white side hair and a frail build, seated in a wooden chair",
+   "intro": "Comfort care at life's last road — a non-profit, faith-based hospice serving Prescott from Ruth Street, with the Marley House inpatient hall beside it.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "1065 Ruth St Ste 108-109, Prescott",
+     "phone": "(928) 778-5655",
+     "hours": "",
+     "note": "Hours not confirmed — hospice care is given round the clock. Whether the hall stands open stands in question in public view: one place listing marks it permanently closed, another lists it active, and federal hospice records show activity through 2025 — ring ahead."
     }
    ]
   },
@@ -11903,6 +12082,46 @@
    ]
   },
   {
+   "slug": "big-the-heart-shop",
+   "name": "The Heart Shop",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 22, 2026",
+   "img": "big-the-heart-shop.webp",
+   "website": "https://theheartshopaz.com/",
+   "alt": "Engraving of a cardiology healer's hall with a carved heart emblem on a wooden shield — a male doctor in his sixties with a broad square face, silver hair swept back and a heavy build, listening to the chest of a woman patient in her fifties with an oval face, dark hair streaked grey in a bun and a plump build",
+   "intro": "Heart care in Prescott — the cardiology practice of Dr. Douglas W. Rothrock, with EKG, echocardiography and pacemaker clinics.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "728 N Montezuma St Ste A, Prescott",
+     "phone": "(928) 708-9355\n(928) 778-0808",
+     "hours": "Mon–Thu 8 AM–5 PM ?",
+     "note": "Two phone numbers stand in public view, so both stand here. The address is the one the practice's own site gives; another address also stands — 242 Whipple St Ste 1. Hours are in question: listings conflict between 8 AM–5 PM and 7:30 AM–4:30 PM sets, so the hours found may not be right."
+    }
+   ]
+  },
+  {
+   "slug": "big-prescott-complete-care",
+   "name": "Prescott Complete Care",
+   "category": "medical",
+   "big": true,
+   "lastChecked": "December 22, 2026",
+   "img": "big-prescott-complete-care.webp",
+   "website": "http://www.prescottcompletecare.com/",
+   "alt": "Engraving of a primary care healer's hall with herb bundles hanging by the window — a female physician in her forties with a soft oval face, black hair in a low ponytail and a medium build, taking the pulse of an elderly woman patient in her eighties with a round wrinkled face, grey hair in a braid crown and a plump build",
+   "intro": "Primary care in Prescott, founded 2019 — same-day appointments for urgent needs that are not emergencies, plus telemedicine and chronic disease care.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "1947 Commerce Center Cir Ste A, Prescott",
+     "phone": "(928) 458-5723\n(928) 237-1787",
+     "hours": "Mon 8 AM–5 PM; Tue 8 AM–7 PM; Thu–Fri 8 AM–5 PM ?",
+     "note": "Two phone numbers stand in public view, so both stand here. Hours rest largely on one place listing, so they may not be right; Wednesday hours do not stand in that listing."
+    }
+   ]
+  },
+  {
    "slug": "big-southwest-behavioral",
    "name": "Southwest Behavioral & Health Services – Aero Outpatient",
    "category": "mental",
@@ -13343,6 +13562,46 @@
      "phone": "(928) 350-7097\n(928) 350-7503",
      "hours": "Mon–Fri 8 AM–4 PM ?",
      "note": "Two phone numbers stand in public view, so both stand here. Another address also stands: an earlier list places the practice at 4319 N Dryden St, Prescott Valley. Hours rest on the place listing alone, so they may not be right."
+    }
+   ]
+  },
+  {
+   "slug": "big-decision-point-center",
+   "name": "Decision Point Center",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 22, 2026",
+   "img": "big-decision-point-center.webp",
+   "website": "https://www.decisionpointcenter.com/",
+   "alt": "Engraving of a recovery hall with a stone hearth and wooden benches in a circle — a male counselor in his forties with a weathered rectangular face, dark beard flecked grey, hair shaved close and a broad muscular build, speaking kindly to a seated man in his thirties with a thin pale face, long sandy hair tied back and a wiry build",
+   "intro": "Recovery on Whipple Street — a licensed, accredited addiction treatment hall in Prescott since 2004, with detox, residential and outpatient care.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "505 Whipple St, Prescott",
+     "phone": "(844) 292-5010\n(928) 798-4968",
+     "hours": "Open 24 hours",
+     "note": "Two phone numbers stand in public view, so both stand here: the first is the admissions number on the center's own site, the second stands in place listings. Care is for adults with substance use and co-occurring mental health conditions."
+    }
+   ]
+  },
+  {
+   "slug": "big-prescott-house",
+   "name": "Prescott House",
+   "category": "mental",
+   "big": true,
+   "lastChecked": "December 22, 2026",
+   "img": "big-prescott-house.webp",
+   "website": "https://www.prescotthouse.com/",
+   "alt": "Engraving of a men's extended-care recovery house with a wooden porch and desert pines — a house steward in his sixties with a gaunt lined face, white moustache, bald head and a lanky build, welcoming a younger man in his twenties with a square youthful face, short wavy auburn hair and a medium build, carrying a travel sack",
+   "intro": "Long-road recovery for men — a state-licensed extended-care hall in Prescott since 1988, for addiction with mental health care built in.",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "214 N Arizona Ave, Prescott",
+     "phone": "(866) 425-4673\n(866) 425-2470",
+     "hours": "Open 24 hours",
+     "note": "Two phone numbers stand in public view, so both stand here — both stand on the house's own site. Men live on site in a long-term residential program."
     }
    ]
   },
@@ -18670,28 +18929,6 @@
      "hours": "Sun 9:00 AM - 5:00 PM; Mon–Sat 7:00 AM - 6:00 PM"
     }
    ]
-  },
-  {
-   "slug": "beverage-place",
-   "name": "Beverage Place",
-   "category": "libations",
-   "town": "Payson",
-   "code": "G00828",
-   "lastChecked": "December 21, 2026",
-   "img": "beverage-place.jpg",
-   "alt": "Engraving of a liquor store's shelves — rows of wine and spirit bottles, oak barrels and kegs stacked by a window looking out on red rocks, as our engraver imagines it",
-   "caption": "The Beverage Place shelves, as our engraver imagines them — bottles and kegs under the Rim.",
-   "teaser": "Payson's own liquor store on Highway 260, keeping — by the shop's own word — the largest choice of beer, fine wine, and spirits in Payson and Globe.",
-   "blurb": [
-    "The Beverage Place stands on East Highway 260 in Payson and calls itself a boutique liquor store; its own site claims the largest selection of beer, fine wine, and spirits in Payson and Globe, with a wide range of domestic, imported, and microbrew beers. A sister shop stands in Globe. The store was once known as the Beverage House. For the Hearth's brews it is the named stop for the strong makings — the rums, tequilas, and liqueurs that Brews of the Hearth calls for are bought at a liquor store, and this is Payson's own."
-   ],
-   "offerings": "Beer, fine wines, and spirits; kegs; special orders at no extra charge; a discount on wine bought by the case or half case; gift certificates",
-   "phone": "(928) 474-6300",
-   "hours": "Hours: Monday–Thursday 8:00 AM–9:00 PM, Friday & Saturday 8:00 AM–10:00 PM, Sunday 10:00 AM–8:00 PM (the shop's own site and its map listing agree)",
-   "address": "111 E State Highway 260, Payson, AZ 85541",
-   "website": "http://beverageplace.net/index.html",
-   "goodToKnow": "A wine tasting stands every Friday evening, 4:30–6:30 PM, for $10.",
-   "why": "Because what a reader buys for the Hearth's potions is bought at a liquor store — and a hold's pages should say where its liquor store stands."
   }
  ],
  "fiction": [
