@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-21",
- "count": 872,
+ "count": 881,
  "categories": [
   {
    "id": "pharmacy",
@@ -2960,6 +2960,37 @@
    "why": "A treasure hunt where every dollar does double duty — the Hearth sends guests here for the hunt itself, and for the good the till does after they leave."
   },
   {
+   "slug": "peregrine-book-company",
+   "name": "Peregrine Book Company",
+   "category": "relics",
+   "town": "Prescott",
+   "date": "2026-12-24",
+   "lastChecked": "December 24, 2026",
+   "featured": "Thursday, December 24, 2026",
+   "edition": "Vol. 2612, No. 24",
+   "img": "peregrine-book-company.jpg",
+   "alt": "Engraving of a medieval timber-and-stone bookshop, a bookseller in a tunic presenting a large bound book to guests in cloaks among tall shelves of books",
+   "caption": "At Peregrine, the right book finds you — shelf magic, Prescott style.",
+   "teaser": "Prescott's independent bookstore in a reimagined 80-year-old downtown building — new and used books, rare and antique volumes, signed copies, and a comics corner all its own.",
+   "blurb": [
+    "Prescott's locally owned, independent bookstore, housed in a reimagined 80-year-old building downtown, stocks a big, browsable trove of new and used books, rare and antique volumes, signed copies, and a comics and graphic novel corner all its own. The signature try is a staff-picked local or rare title — the kind of book a little shelf magic surfaces just for you, as if an enchantment for finding the right tale had been cast over the stacks. Green gifts, games, and handmade cards round out the haul."
+   ],
+   "offerings": "New and used books, rare and antique volumes, signed copies, comics and graphic novels, green gifts, games, and handmade cards",
+   "signature": "A staff-picked local or rare title, surfaced from the stacks just for you",
+   "address": "219 N Cortez St, Prescott, AZ 86301",
+   "phone": "(928) 445-9000",
+   "hours": "Monday–Saturday 10:00 AM–6:00 PM, Sunday 10:00 AM–5:00 PM",
+   "price": "Moderate ($$)",
+   "website": "http://www.peregrinebookcompany.com/",
+   "review": {
+    "text": "Great bookstore with a good mix of local and national authors. Large comic selection and some very pretty book editions of classics. Friendly staff",
+    "source": "TripAdvisor",
+    "url": "https://www.tripadvisor.ca/Attraction_Review-g31323-d11949029-Reviews-Peregrine_Book_Company-Prescott_Arizona.html"
+   },
+   "goodToKnow": "Literary events, book clubs, and creative workshops run regularly — check the shop's site before you go, and give the comics corner its own unhurried browse.",
+   "why": "Every good hold needs a good bookshop — the Hearth sends guests to Peregrine for a real local read to carry home from Prescott, picked by people who love books."
+  },
+  {
    "slug": "big-traders-corner-camp-verde",
    "name": "Traders Corner",
    "category": "relics",
@@ -5634,6 +5665,37 @@
    },
    "visit": "101 N State Route 89A, Sedona (the Shops at Piñon Pointe, by the Y) · Open daily 8:00 AM–8:00 PM · (928) 204-2223 · Moderate prices · Good to know: breakfast runs to 10:30 AM on weekdays and 2:00 PM on weekends, and the patio seats fill fast on parade-bright Saturdays.",
    "why": "Bread worth the drive down the canyon — send guests for a soup bread bowl and a patio seat under the red rocks."
+  },
+  {
+   "slug": "sedonuts-donut-coffee-shop",
+   "name": "Sedonuts Donut & Coffee Shop",
+   "category": "sweetrolls",
+   "town": "Sedona",
+   "date": "2026-12-23",
+   "lastChecked": "December 24, 2026",
+   "featured": "Wednesday, December 23, 2026",
+   "edition": "Vol. 2612, No. 23",
+   "img": "sedonuts-donut-coffee-shop.jpg",
+   "alt": "Engraving of a medieval timber-and-stone donut shop, a baker in a tunic presenting a swirled cinnamon roll and donuts to guests in cloaks",
+   "caption": "At Sedonuts, the Vortex swirls like a sweet roll — and no one steals it on our watch.",
+   "teaser": "Sedona's husband-and-wife donut and coffee shop — handcrafted donuts fresh every morning, and locally roasted coffee to send hikers out happy.",
+   "blurb": [
+    "Sedona's locally owned, husband-and-wife donut and coffee shop turns out a big, joyful case of handcrafted donuts fresh every morning, plus locally roasted coffee to send hikers out happy. The signature try is the Vortex — a yeast donut rolled up as a cinnamon roll, the closest thing this side of Whiterun to a sweet roll, so guard it well and let no one steal it. The apple fritter and maple bacon donut run it a close second, and a little kitchen magic keeps them fresh, light, and never oily."
+   ],
+   "offerings": "Handcrafted donuts fresh every morning, the Vortex cinnamon-roll donut, apple fritter, maple bacon donut, and locally roasted coffee",
+   "signature": "The Vortex — a yeast donut rolled up as a cinnamon roll",
+   "address": "2370 W State Route 89A, Suite 6, Sedona, AZ 86336",
+   "phone": "(928) 282-2013",
+   "hours": "Daily 6:00 AM–12:00 PM, or until sold out",
+   "price": "Inexpensive ($)",
+   "website": "https://sedonutsandcoffee.com/",
+   "review": {
+    "text": "Best donuts in Sedona and some of the best I’ve had around the country. Fresh, not oily, and every one we ordered (we went 3 days in a row) was amazing.",
+    "source": "TripAdvisor",
+    "url": "https://www.tripadvisor.in/ShowUserReviews-g31352-d12804607-r1078746001-Sedonuts-Sedona_Arizona.html"
+   },
+   "goodToKnow": "Get there early — the shop regularly sells out before closing, especially on busy weekends.",
+   "why": "An early Sedona hike deserves an early Sedona donut — the Hearth sends guests to Sedonuts for the Vortex before the red rocks, while the case is still full."
   },
   {
    "slug": "big-scrvstorage",
@@ -13606,6 +13668,120 @@
    ]
   },
   {
+   "slug": "big-a-lynn-heitzman",
+   "name": "A Lynn Heitzman, PhD",
+   "category": "mental",
+   "big": true,
+   "img": "big-a-lynn-heitzman.webp",
+   "alt": "Engraving of a mind-healer's quiet study — a female psychologist in her late fifties with a square face, short wavy grey-blonde hair and a sturdy build, seated in an armchair with a notebook, listening to a middle-aged man in his forties with a broad round face, thinning brown hair and a heavy build",
+   "intro": "Licensed clinical psychologist in private practice on McCormick Street in Prescott, in a suite shared with other mind-healers, each with her own line.",
+   "lastChecked": "December 23, 2026",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "143 N McCormick St Ste 103, Prescott",
+     "phone": "(928) 778-9077",
+     "hours": "Mon–Fri 8 AM–5 PM ?",
+     "note": "Hours rest on one place listing, so they may not be right. Her own website address stands in a foundation's psychologist list but could not be confirmed live, so no website is listed here."
+    }
+   ]
+  },
+  {
+   "slug": "big-swain-barbara",
+   "name": "Barbara Swain, PhD, PC",
+   "category": "mental",
+   "big": true,
+   "img": "big-swain-barbara.webp",
+   "alt": "Engraving of a counselor's chamber with a stone hearth — a female psychologist in her seventies with a thin angular face, long straight white hair in a single braid and a slender build, pouring tea for a young man in his late teens with an oval face, sandy shoulder-length hair and a wiry build",
+   "intro": "Clinical psychologist practicing as Barbara Swain, PhD, PC, on McCormick Street in Prescott — a distinct practice sharing Suite 103 with other psychologists.",
+   "lastChecked": "December 23, 2026",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "143 N McCormick St Ste 103, Prescott",
+     "phone": "(928) 778-4745",
+     "note": "Hours not confirmed — no hours stand in any source searched, and no website stands for this practice."
+    }
+   ]
+  },
+  {
+   "slug": "big-mariposa-counseling",
+   "name": "Mariposa Counseling",
+   "category": "mental",
+   "big": true,
+   "img": "big-mariposa-counseling.webp",
+   "website": "https://mariposacounseling.biz/",
+   "alt": "Engraving of a warm counseling room with butterflies carved on a wooden door — a female therapist in her thirties with a round cheerful face, black hair in two braids and a medium build, talking with a mother in her forties with a long face, auburn hair in a ponytail and a tall build",
+   "intro": "Prescott counseling practice founded in 2019, led by a licensed independent substance abuse counselor, serving men and women of the Prescott area.",
+   "lastChecked": "December 23, 2026",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "141 S McCormick St Ste 213, Prescott",
+     "phone": "(928) 641-8131\n(928) 404-0432",
+     "hours": "Mon–Fri 8 AM–5 PM ?",
+     "note": "Two phone numbers stand in public view, so both stand here. Another address also stands — 1000 Ainsworth Dr Ste B-215, Prescott. Hours rest on one listing, so they may not be right."
+    }
+   ]
+  },
+  {
+   "slug": "big-cindy-rollins",
+   "name": "Dr. Cindy Rollins",
+   "category": "mental",
+   "big": true,
+   "img": "big-cindy-rollins.webp",
+   "alt": "Engraving of a psychologist's office in a mountain town — a female psychologist in her late forties with an oval face, chestnut hair cut in a bob and a petite build, seated across from an elderly man in his seventies with a weathered square face, bald head with white side hair and a stocky build",
+   "intro": "Licensed clinical psychologist in Prescott since 2011 — fitness-for-duty and pre-surgery evaluations, and mental health evaluations for ages 14 and up.",
+   "lastChecked": "December 23, 2026",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "1680 W Iron Springs Rd Ste 103, Prescott",
+     "phone": "(928) 482-6680",
+     "note": "Hours not confirmed — no hours stand in any source searched, and no website stands for this practice."
+    }
+   ]
+  },
+  {
+   "slug": "big-reflections-recovery-center",
+   "name": "Reflections Recovery Center",
+   "category": "mental",
+   "big": true,
+   "img": "big-reflections-recovery-center.webp",
+   "website": "https://www.reflectionsrehab.com/",
+   "alt": "Engraving of a recovery hall at dawn beside still water reflecting pine trees — a male counselor in his fifties with a broad kind face, dark hair greying at the temples and a muscular build, walking and talking with a woman in her thirties with a narrow face, blonde hair in a loose plait and a slim build",
+   "intro": "Joint Commission-accredited, Arizona-licensed residential addiction and mental health treatment in Prescott, focused on men recovering from addiction.",
+   "lastChecked": "December 23, 2026",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "957 Black Dr, Prescott",
+     "phone": "(866) 324-8628\n(928) 350-8275",
+     "hours": "Open 24 hours",
+     "note": "Two phone numbers stand in public view, so both stand here."
+    }
+   ]
+  },
+  {
+   "slug": "big-west-winds-counseling",
+   "name": "West Winds Counseling",
+   "category": "mental",
+   "big": true,
+   "img": "big-west-winds-counseling.webp",
+   "alt": "Engraving of a counseling room with curtains stirring in a west wind at an open window — a female counselor in her early forties with a diamond-shaped face, red hair in soft waves and an average build, seated with a teenage girl with a round face, dark straight hair to her shoulders and a small build",
+   "intro": "Outpatient mental health counseling in Prescott, including treatment services under Yavapai County Adult Probation contracts.",
+   "lastChecked": "December 23, 2026",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "1000 Willow Creek Rd Ste L, Prescott",
+     "phone": "(928) 708-0108",
+     "hours": "Mon–Wed 10 AM–5 PM ?",
+     "note": "Another address also stands — 1678 Oaklawn Dr, Prescott. Hours rest on one listing, which gives no hours for the rest of the week, so they may not be right. No website stands for this practice."
+    }
+   ]
+  },
+  {
    "slug": "big-haven-camp-verde",
    "name": "Haven of Camp Verde",
    "category": "nursing",
@@ -15313,6 +15489,26 @@
      "phone": "(623) 249-7589",
      "hours": "",
      "note": "Hours not confirmed. Whether this Prescott hall stands open is in question: the place listing gives this address and phone, but the practice's own site lists only Scottsdale, Peoria, Chandler and Surprise halls — ring ahead before going."
+    }
+   ]
+  },
+  {
+   "slug": "big-southwestern-eye-prescott",
+   "name": "Southwestern Eye Center – Prescott",
+   "category": "vision",
+   "big": true,
+   "img": "big-southwestern-eye-prescott.webp",
+   "website": "https://www.sweye.com/",
+   "alt": "Engraving of an eye-healer's hall in a pine-forest mountain town — a tall lean male optometrist in his sixties with a long narrow face, silver hair swept back and a short grey beard, fitting spectacles on a seated young woman in her twenties with a heart-shaped face, dark curly hair in a loose bun and a slight build",
+   "intro": "The Prescott surgery center of the Arizona eye-care chain — ophthalmology, optometry, and eye surgery among the pines of Willow Creek Road.",
+   "lastChecked": "December 23, 2026",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "1600 Willow Creek Rd, Prescott",
+     "phone": "(928) 776-7477",
+     "hours": "Mon–Fri 8 AM–5 PM",
+     "note": "The Prescott surgery center stands in federal and provider records at this address; the chain's own current location list was found showing its northern Arizona clinic at Cottonwood only, with no Prescott page — ring ahead to confirm the hall before a visit."
     }
    ]
   },
