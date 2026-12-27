@@ -811,7 +811,19 @@
     }
 
     function esc(s) {
-      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+    /* A fact row stands only when its value stands: an absent field
+       leaves no row behind, never an empty line and never the word
+       "undefined" (fix, 2026-12-27). */
+    function factRowIf(label, valueHtml, cls) {
+      if (!valueHtml) return "";
+      return factRow(label, valueHtml, cls);
+    }
+    /* The contact parts that stand, joined by the middle dot; an
+       absent part is left out whole, dot and all. */
+    function joinParts(parts) {
+      return parts.filter(function (p) { return !!p; }).join(" \u00B7 ");
     }
     function webUrl(u) {
       u = String(u == null ? "" : u);
@@ -902,7 +914,26 @@
       var t = e.target;
       if (!t || t.tagName !== "IMG" || !t.classList || !t.classList.contains("gp-img")) return;
       var full = t.getAttribute("data-full");
-      if (full && t.getAttribute("src") !== full) { t.removeAttribute("data-full"); t.src = full; }
+      if (full && t.getAttribute("src") !== full) {
+        t.removeAttribute("data-full");
+        /* The small copy failed and the full picture takes its place:
+           the picture is not clear until the full file itself has
+           loaded, so a one-time load handler adds gp-done then (and
+           on a second error, so the card never stays blurred). */
+        t.addEventListener("load", function gpFallbackDone() {
+          t.removeEventListener("load", gpFallbackDone);
+          t.classList.add("gp-done");
+        });
+        t.addEventListener("error", function gpFallbackFail(ev) {
+          /* The error this handler stands against is the full file's
+             own; the event that brought us here is still travelling
+             and is not it, so only a later error counts. */
+          if (ev === e) return;
+          t.removeEventListener("error", gpFallbackFail);
+          t.classList.add("gp-done");
+        });
+        t.src = full;
+      }
       else t.classList.add("gp-done");
     }, true);
     function bigCard(v, c) {
@@ -958,9 +989,9 @@
         h += '<h2 class="sec-label">' + esc(hold) + "</h2>";
         h += '<dl class="facts hold-facts">';
         byHold[hold].forEach(function (L) {
-          h += factRow("Address", addrLink(L.address));
-          h += factRow("Phone", telLink(L.phone));
-          h += factRow("Hours", esc(L.hours));
+          h += factRowIf("Address", L.address ? addrLink(L.address) : "");
+          h += factRowIf("Phone", L.phone ? telLink(L.phone) : "");
+          h += factRowIf("Hours", esc(L.hours));
           if (L.note) h += factRow("Good to know", telLink(L.note));
         });
         h += "</dl>";
@@ -1077,11 +1108,11 @@
       h += '<h3><a href="#/vendor/' + v.slug + '">' + esc(v.name) + '</a>' + gpCode(v) + '</h3>';
       h += '<p class="teaser">' + esc(v.teaser) + '</p>';
       if (v.sweetroll) h += '<p class="sw-line"><span class="sw-label">Sweetroll Watch \u2014 </span>' + esc(v.sweetroll) + '</p>';
-      h += '<p class="featured-line"><a href="' + editionURL(v) + '">' + esc(scrollCite(v)) + '</a></p>';
+      if (v.edition && v.featured) h += '<p class="featured-line"><a href="' + editionURL(v) + '">' + esc(scrollCite(v)) + '</a></p>';
       h += '<p class="checked-line"><span class="cl-label">Last Courier\u2019s Scroll on</span> ' + esc(v.lastChecked || LAST_CHECKED) + '</p>';
       if (v.lat != null && v.lng != null) h += gpMapLine(v.lat, v.lng, null);
       h += gpAccessLine(v.access);
-      h += '<div class="card-foot"><span class="featured-line">' + addrLink(v.address) + ' \u00B7 ' + esc(v.phone) + '</span>';
+      h += '<div class="card-foot"><span class="featured-line">' + joinParts([v.address ? addrLink(v.address) : "", v.phone ? telLink(v.phone) : ""]) + '</span>';
       h += '<a class="open-link" href="#/vendor/' + v.slug + '">Open its page \u2192</a></div>';
       h += gpTopBtn();
       h += '</div></article>';
@@ -1252,11 +1283,14 @@
         h += '<h1 class="fell">' + esc(v.name) + gpCode(v) + '</h1>';
         h += '<p class="no-web">This house keeps no webpage to visit — but the directory remembers the way. <a href="#cat-' + v.category + '">\u2190 Back to the summary</a></p>';
       }
-      h += '<p class="meta-line">' + esc(cat) + ' \u00B7 ' + esc(v.town) + ' \u00B7 <a href="' + editionURL(v) + '">' + esc(scrollCite(v)) + '</a></p>';
+      h += '<p class="meta-line">' + joinParts([esc(cat), esc(v.town), (v.edition && v.featured) ? '<a href="' + editionURL(v) + '">' + esc(scrollCite(v)) + '</a>' : ""]) + '</p>';
       h += '</header>';
 
       h += '<main>';
       h += '<figure class="engraving">' + gpFull(v.img, v.alt) + (v.caption ? '<figcaption>' + esc(v.caption) + '</figcaption>' : '') + '</figure>';
+      (v.gallery || []).forEach(function (g) {
+        if (g && g.img) h += '<figure class="engraving">' + gpFull(g.img, g.alt) + (g.caption ? '<figcaption>' + esc(g.caption) + '</figcaption>' : '') + '</figure>';
+      });
       h += '<div class="vendor-grid">';
       h += '<div>';
       h += '<blockquote class="review"><p class="rq">\u201C' + esc(v.review.text) + '\u201D</p>';
@@ -1267,7 +1301,7 @@
 
       h += '<div>';
       h += '<h2 class="sec-label">As the Scroll told it</h2>';
-      h += '<p class="sec-cite">' + esc(scrollCite(v)) + ' — <a href="' + editionURL(v) + '">read that edition in the archive</a></p>';
+      if (v.edition && v.featured) h += '<p class="sec-cite">' + esc(scrollCite(v)) + ' — <a href="' + editionURL(v) + '">read that edition in the archive</a></p>';
       h += '<div class="blurb">';
       v.blurb.forEach(function (p) { h += '<p>' + esc(p) + '</p>'; });
       h += '</div>';
@@ -1290,17 +1324,17 @@
         h += '<div class="confession"><span class="cf-label">The Scroll confesses \u2014 </span>' + esc(v.confession) + '</div>';
       }
       h += '<dl class="facts">';
-      h += factRow("Trade", esc(cat) + " \u2014 " + esc(v.town));
-      h += factRow("Address", addrLink(v.address));
-      h += factRow("Phone", '<a href="tel:+1' + v.phone.replace(/[^0-9]/g, "") + '">' + esc(v.phone) + '</a>');
-      h += factRow("Hours", esc(v.hours));
-      h += factRow("Prices", esc(v.price));
-      h += factRow("They offer", esc(v.offerings));
-      h += factRow("Signature", esc(v.signature));
-      h += factRow("Good to know", esc(v.goodToKnow));
+      h += factRow("Trade", esc(cat) + (v.town ? " \u2014 " + esc(v.town) : ""));
+      h += factRowIf("Address", v.address ? addrLink(v.address) : "");
+      h += factRowIf("Phone", v.phone ? '<a href="tel:+1' + v.phone.replace(/[^0-9]/g, "") + '">' + esc(v.phone) + '</a>' : "");
+      h += factRowIf("Hours", esc(v.hours));
+      h += factRowIf("Prices", esc(v.price));
+      h += factRowIf("They offer", esc(v.offerings));
+      h += factRowIf("Signature", esc(v.signature));
+      h += factRowIf("Good to know", esc(v.goodToKnow));
       if (webUrl(v.website)) h += factRow("Website", '<a href="' + webUrl(v.website) + '" target="_blank" rel="noopener">' + esc(v.website.replace(/^https?:\/\//, "").replace(/\/$/, "")) + '</a>');
       h += factRow("Last Courier\u2019s Scroll on", esc(v.lastChecked || LAST_CHECKED), "wide");
-      h += factRow("In the Scroll", '<a href="' + editionURL(v) + '">' + esc(scrollCite(v)) + '</a>');
+      if (v.edition && v.featured) h += factRow("In the Scroll", '<a href="' + editionURL(v) + '">' + esc(scrollCite(v)) + '</a>');
       h += '</dl>';
       h += '</div>';
       h += '</div></main>';
@@ -1309,19 +1343,19 @@
       h += '<h3 class="tr-title">' + esc(v.name) + ' \u2014 the short of it, for the road</h3>';
       h += '<div class="trailer-grid">';
       h += '<div><h4>Find them</h4><ul>';
-      h += '<li>' + esc(cat) + ' \u00B7 ' + esc(v.town) + '</li>';
-      h += '<li>' + addrLink(v.address) + '</li>';
-      h += '<li><a href="tel:+1' + v.phone.replace(/[^0-9]/g, "") + '">' + esc(v.phone) + '</a></li>';
-      h += '<li>' + esc(v.hours) + '</li>';
-      h += '<li>' + esc(v.price) + '</li>';
+      h += '<li>' + joinParts([esc(cat), esc(v.town)]) + '</li>';
+      if (v.address) h += '<li>' + addrLink(v.address) + '</li>';
+      if (v.phone) h += '<li><a href="tel:+1' + v.phone.replace(/[^0-9]/g, "") + '">' + esc(v.phone) + '</a></li>';
+      if (v.hours) h += '<li>' + esc(v.hours) + '</li>';
+      if (v.price) h += '<li>' + esc(v.price) + '</li>';
       h += '</ul></div>';
       h += '<div><h4>Word &amp; web</h4><ul>';
       if (webUrl(v.website)) h += '<li>Website: <a href="' + webUrl(v.website) + '" target="_blank" rel="noopener">' + esc(v.website.replace(/^https?:\/\//, "").replace(/\/$/, "")) + '</a></li>';
       h += '<li>Travelers\u2019 word: ' + esc(v.review.source) + (webUrl(v.review.url) ? ' \u00B7 <a href="' + webUrl(v.review.url) + '" target="_blank" rel="noopener">read the review</a>' : '') + '</li>';
-      h += '<li>Signature: ' + esc(v.signature) + '</li>';
+      if (v.signature) h += '<li>Signature: ' + esc(v.signature) + '</li>';
       h += '</ul></div>';
       h += '<div><h4>In the Scroll</h4><ul>';
-      h += '<li><a href="' + editionURL(v) + '">' + esc(scrollCite(v)) + '</a></li>';
+      if (v.edition && v.featured) h += '<li><a href="' + editionURL(v) + '">' + esc(scrollCite(v)) + '</a></li>';
       h += '<li><a href="' + ARCHIVE_URL + '">The Morning Scroll archive</a></li>';
       h += '</ul></div>';
       h += '</div>';
