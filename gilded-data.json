@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-21",
- "count": 881,
+ "count": 880,
  "categories": [
   {
    "id": "pharmacy",
@@ -2585,7 +2585,7 @@
    "category": "relics",
    "town": "Payson",
    "date": "2026-10-15",
-   "lastChecked": "December 6, 2026",
+   "lastChecked": "December 7, 2026",
    "featured": "Thursday, October 15, 2026",
    "edition": "Vol. 2610, No. 15",
    "img": "carpenters-wife-antiques.jpg",
@@ -2622,6 +2622,13 @@
     {
      "label": "Roadtrippers listing for Carpenter's Wife Antiques",
      "url": "https://maps.roadtrippers.com/us/payson-az/shopping/carpenters-wife-antiques-home-furnishing-decor"
+    }
+   ],
+   "gallery": [
+    {
+     "img": "carpenters-wife-antiques-yard.jpg",
+     "alt": "Engraving of the shop's backyard of rust and relics — wagon wheels, iron tools and old furniture under a lean-to",
+     "caption": "Thirteen rooms of treasure, stacked to the rafters like a trader’s hoard."
     }
    ]
   },
@@ -2901,32 +2908,6 @@
      "url": "https://reviews.birdeye.com/red-rose-thriftique-149223505409275"
     }
    ]
-  },
-  {
-   "slug": "carpenters-wife-antiques",
-   "name": "Carpenter’s Wife Antiques",
-   "category": "relics",
-   "town": "Payson",
-   "date": "2026-10-15",
-   "lastChecked": "December 7, 2026",
-   "featured": "Thursday, October 15, 2026",
-   "edition": "Vol. 2610, No. 15",
-   "img": "carpenters-wife-antiques-yard.jpg",
-   "alt": "Engraving of the shop's backyard of rust and relics — wagon wheels, iron tools and old furniture under a lean-to",
-   "caption": "Thirteen rooms of treasure, stacked to the rafters like a trader’s hoard.",
-   "teaser": "A proper general-goods trader’s shop for the Hold: thirteen rooms packed to the ceiling with antique furniture, home decor, collectibles, boutique clothing, antique books, candles, and Western and Native pieces, plus local jams and honey — and a backyard of rust-and-relics besides.",
-   "blurb": [
-    "A proper general-goods trader’s shop for the Hold: thirteen rooms packed to the ceiling with antique furniture, home decor, collectibles, boutique clothing, antique books, candles, and Western and Native pieces, plus local jams and honey — and a backyard of rust-and-relics besides. Somewhere in the stacks a small enchantment keeps one more treasure tucked behind the last one you just found, every single time. Start with the room-by-room treasure hunt itself; it is the signature dish here."
-   ],
-   "offerings": "A proper general-goods trader’s shop for the Hold: thirteen rooms packed to the ceiling with antique furniture, home decor, collectibles, boutique clothing, antique books, candles, and Western and Native pieces, plus local jams and honey — and a backyard of rust-and-relics besides.",
-   "website": "https://m.facebook.com/thecarpenterswife/",
-   "review": {
-    "text": "The most fantastic store in Payson.",
-    "source": "Phyllis N. on Yelp (via Roadtrippers)",
-    "url": "https://maps.roadtrippers.com/us/payson-az/shopping/carpenters-wife-antiques-home-furnishing-decor"
-   },
-   "goodToKnow": "it opens only Thursday through Saturday, so a long weekend stay is your window — call ahead on a special trip.",
-   "why": "A true Rim Country treasure hunt minutes from the Hearth — real antiques, Western pieces, and local honey in a shop that richly rewards slow browsing."
   },
   {
    "slug": "stepping-stones",
