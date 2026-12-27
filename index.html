@@ -1293,10 +1293,14 @@
       });
       h += '<div class="vendor-grid">';
       h += '<div>';
-      h += '<blockquote class="review"><p class="rq">\u201C' + esc(v.review.text) + '\u201D</p>';
-      h += '<p class="rs">— ' + esc(v.review.source);
-      if (webUrl(v.review.url)) h += ' \u00B7 <a href="' + webUrl(v.review.url) + '" target="_blank" rel="noopener">read it at the source</a>';
-      h += '</p></blockquote>';
+      var rev = (v.review && v.review.text) ? v.review : null;
+      var revSrc = rev ? (rev.source || rev.src || "") : "";
+      if (rev) {
+        h += '<blockquote class="review"><p class="rq">\u201C' + esc(rev.text) + '\u201D</p>';
+        h += '<p class="rs">— ' + esc(revSrc);
+        if (webUrl(rev.url)) h += ' \u00B7 <a href="' + webUrl(rev.url) + '" target="_blank" rel="noopener">read it at the source</a>';
+        h += '</p></blockquote>';
+      }
       h += '</div>';
 
       h += '<div>';
@@ -1351,7 +1355,7 @@
       h += '</ul></div>';
       h += '<div><h4>Word &amp; web</h4><ul>';
       if (webUrl(v.website)) h += '<li>Website: <a href="' + webUrl(v.website) + '" target="_blank" rel="noopener">' + esc(v.website.replace(/^https?:\/\//, "").replace(/\/$/, "")) + '</a></li>';
-      h += '<li>Travelers\u2019 word: ' + esc(v.review.source) + (webUrl(v.review.url) ? ' \u00B7 <a href="' + webUrl(v.review.url) + '" target="_blank" rel="noopener">read the review</a>' : '') + '</li>';
+      if (rev && revSrc) h += '<li>Travelers\u2019 word: ' + esc(revSrc) + (webUrl(rev.url) ? ' \u00B7 <a href="' + webUrl(rev.url) + '" target="_blank" rel="noopener">read the review</a>' : '') + '</li>';
       if (v.signature) h += '<li>Signature: ' + esc(v.signature) + '</li>';
       h += '</ul></div>';
       h += '<div><h4>In the Scroll</h4><ul>';
