@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-21",
- "count": 880,
+ "count": 885,
  "categories": [
   {
    "id": "pharmacy",
@@ -1303,6 +1303,37 @@
    "ifYouGo": "Bring cash, come before 1 PM most days, and save Friday for the fish fry."
   },
   {
+   "slug": "farm-provisions",
+   "name": "Farm Provisions",
+   "category": "feasts",
+   "town": "Prescott",
+   "date": "2026-12-28",
+   "lastChecked": "December 30, 2026",
+   "featured": "Monday, December 28, 2026",
+   "edition": "Vol. 2612, No. 28",
+   "img": "farm-provisions.jpg",
+   "alt": "Engraving of a medieval timber-and-stone farm-to-table hall, a cook in a tunic and cloak presenting crab cakes and a farm burger to guests in cloaks at a long wooden table, with fresh vegetables and loaves nearby",
+   "caption": "At Farm Provisions in Prescott, crab cakes and the FARM Burger lead a farm-to-table feast.",
+   "teaser": "Prescott's farm-to-table bistro on Montezuma Street sources from local farms in Prescott and surrounding areas, serving fresh, flavorful lunch and dinner with vegetarian, vegan and gluten-free choices.",
+   "blurb": [
+    "Prescott's farm-to-table bistro on Montezuma Street sources from local farms in Prescott and surrounding areas, serving fresh, flavorful lunch and dinner with vegetarian, vegan and gluten-free choices, as if a small kitchen spell had been cast so just-picked farm goods could shine at a medieval feast table. The signature try is the FARM Crab Cakes, with the FARM Burger and the Not Your Mom's Chicken Pot Pie close behind — Great Praise is Great, and this is a feast worth riding into town for!"
+   ],
+   "offerings": "Farm-to-table lunch and dinner from local farms — fresh, flavorful dishes with vegetarian, vegan and gluten-free choices",
+   "signature": "The FARM Crab Cakes, with the FARM Burger and the Not Your Mom's Chicken Pot Pie close behind",
+   "address": "148 N Montezuma St, Prescott, AZ 86301",
+   "phone": "(928) 776-3001",
+   "hours": "Wednesday–Sunday 11:00 AM–9:00 PM, Monday–Tuesday closed",
+   "price": "Moderate ($$)",
+   "website": "http://farmprovisionsaz.com/",
+   "review": {
+    "text": "Farm Provisions is a true gem in Prescott! The farm-to-table dishes are fresh, flavorful, and beautifully presented.",
+    "source": "TripAdvisor",
+    "url": "https://www.tripadvisor.co.za/Restaurant_Review-g31323-d13987709-Reviews-Farm_Provisions-Prescott_Arizona.html"
+   },
+   "goodToKnow": "Reservations are highly recommended — it is a small restaurant and often crowded, especially on peak days.",
+   "why": "The Hearth sends guests to Farm Provisions for a true farm-to-table feast near Prescott's main square, where local farms fill the plate and everyone finds something to love."
+  },
+  {
    "slug": "big-holidayinnexpress",
    "name": "Holiday Inn Express",
    "category": "inns",
@@ -1647,6 +1678,37 @@
      "note": "55+ resort; nightly, weekly, monthly, and annual rates. Big clubhouse, dog park, walking trails."
     }
    ]
+  },
+  {
+   "slug": "plant-fair-nursery",
+   "name": "Plant Fair Nursery",
+   "category": "larders",
+   "town": "Star Valley",
+   "date": "2026-12-26",
+   "lastChecked": "December 30, 2026",
+   "featured": "Saturday, December 26, 2026",
+   "edition": "Vol. 2612, No. 26",
+   "img": "plant-fair-nursery.jpg",
+   "alt": "Engraving of a medieval timber-and-stone nursery in snowy pines at Christmas, a shopkeeper in a tunic and cloak presenting a potted pine and a poinsettia to guests in cloaks, with wreaths on the timber frame",
+   "caption": "At Plant Fair Nursery, the right tree for the hall finds you — Star Valley style.",
+   "teaser": "Star Valley's family nursery, serving Rim Country for over 43 years since 1983 — fruit trees, evergreens, roses, seasonal bedding plants, soils, tools, pottery, and a gift shop besides.",
+   "blurb": [
+    "Star Valley's family nursery, serving Rim Country for over 43 years since 1983, is the high country's own plant hall — fruit trees, evergreens, roses, seasonal bedding plants, soils, tools, pottery, and a gift shop besides, all chosen for this diverse climate and its microclimates, as if a small growing spell had been cast so the right plant thrives at the right altitude. The signature try this week is a live or cut Christmas tree with a poinsettia or wreath for the hall, picked with expert advice the shop is famous for. It was voted Best in Rim Country again in 2026 for Best Nursery and Best Business in Star Valley — Great Praise is Great, and here it is earned leaf by leaf!"
+   ],
+   "offerings": "Fruit trees, evergreens, roses, seasonal bedding plants, soils, tools, pottery, and a gift shop, all chosen for the high country's diverse climate and its microclimates",
+   "signature": "A live or cut Christmas tree with a poinsettia or wreath for the hall, picked with expert advice",
+   "address": "3497 Arizona Highway 260, Star Valley, AZ 85541",
+   "phone": "(928) 474-6556",
+   "hours": "Monday–Saturday 8:30 AM–5:00 PM, Sunday 9:00 AM–4:00 PM",
+   "price": "Moderate ($$)",
+   "website": "http://www.plantfairnursery.com/",
+   "review": {
+    "text": "Reviewers praise the team as knowledgeable, helpful plant and soil experts for high-country gardens, and the nursery holds a 4.9-star rating — paraphrased from Google reviews, not a direct quote.",
+    "source": "Google",
+    "url": "http://www.plantfairnursery.com/"
+   },
+   "goodToKnow": "The shop is about 3.5 miles east of the Highway 87 and 260 junction on the south side of Highway 260, and Christmas trees, poinsettias, wreaths and Christmas cactus are in for the season.",
+   "why": "Every good hold needs gardeners who know its soil and frost — the Hearth sends guests to Plant Fair for plants that will actually live and thrive under the Rim."
   },
   {
    "slug": "big-walmart",
@@ -2972,6 +3034,37 @@
    "why": "Every good hold needs a good bookshop — the Hearth sends guests to Peregrine for a real local read to carry home from Prescott, picked by people who love books."
   },
   {
+   "slug": "the-rusty-pine-cone",
+   "name": "The Rusty Pine Cone",
+   "category": "relics",
+   "town": "Pine",
+   "date": "2026-12-25",
+   "lastChecked": "December 30, 2026",
+   "featured": "Friday, December 25, 2026",
+   "edition": "Vol. 2612, No. 25",
+   "img": "the-rusty-pine-cone.jpg",
+   "alt": "Engraving of a medieval timber-and-stone gift shop in snowy pines at Christmas, a shopkeeper in a tunic presenting a carved pine cone and rustic sign to guests in cloaks, with a wreath on the door and an elk nearby",
+   "caption": "At The Rusty Pine Cone, the right Christmas gift finds you — Pine style.",
+   "teaser": "Pine's locally owned gift shop — a treasure cave of cabin decor, rustic metal signs, handcrafted gifts, souvenirs, and seasonal treasures inspired by mountain living.",
+   "blurb": [
+    "Pine's locally owned gift shop is a treasure cave of cabin decor, rustic metal signs, handcrafted gifts, souvenirs, and seasonal treasures inspired by mountain living — just the place for last Christmas hunting, with a wreath on the door and something for everyone on the list. The signature try is a custom engraved gift or one of its rustic metal signs, made as if a small finding-and-carving spell had been cast over the shelves so the right present surfaces for the right person. Save time for the T-Shirt Bar's custom souvenir shirts, and for Elky's lemonade and ice cream alongside the shop."
+   ],
+   "offerings": "Cabin decor, rustic metal signs, handcrafted gifts, souvenirs, and seasonal treasures, plus the T-Shirt Bar's custom souvenir shirts and Elky's lemonade and ice cream",
+   "signature": "A custom engraved gift or one of its rustic metal signs",
+   "address": "3788 N Highway 87, Pine, AZ 85544",
+   "phone": "(612) 467-9959",
+   "hours": "Monday, Thursday, Friday and Sunday 10:00 AM–4:00 PM, Saturday 9:00 AM–5:00 PM, closed Tuesday–Wednesday",
+   "price": "Moderate ($$)",
+   "website": "https://www.therustypinecone.com/",
+   "review": {
+    "text": "The Rusty Pine Cone was one of our favorite stops in Pine! The store is full of unique gifts and fun finds, and everyone was so friendly and welcoming.",
+    "source": "TripAdvisor",
+    "url": "https://www.tripadvisor.ca/Attraction_Review-g31313-d15123983-Reviews-The_Rusty_Pine_Cone_Gift_Shop-Pine_Arizona.html"
+   },
+   "goodToKnow": "The shop is closed Tuesday and Wednesday, so plan a Christmas-season browse for a Thursday through Monday — and Pedego electric bike rentals run from the shop when the Rim calls.",
+   "why": "Every good hold needs a gift shop that can save Christmas — the Hearth sends guests to The Rusty Pine Cone for one-of-a-kind Pine presents, picked with small-town warmth."
+  },
+  {
    "slug": "big-traders-corner-camp-verde",
    "name": "Traders Corner",
    "category": "relics",
@@ -2995,7 +3088,7 @@
    "name": "Twice Nice Thriftique",
    "category": "relics",
    "big": true,
-   "lastChecked": "December 6, 2026",
+   "lastChecked": "December 30, 2026",
    "img": "big-twice-nice-thriftique-camp-verde.webp",
    "website": "https://verdevalleysanctuary.org",
    "alt": "Engraving of a cozy thrift hall with racks of clothing, shelves of housewares, books, and jewelry, a young woman with a long dark braid trying on a hat",
@@ -5679,6 +5772,37 @@
    "why": "An early Sedona hike deserves an early Sedona donut — the Hearth sends guests to Sedonuts for the Vortex before the red rocks, while the case is still full."
   },
   {
+   "slug": "karens-gluten-free-bakeshop",
+   "name": "Karen's Gluten Free Bakeshop",
+   "category": "sweetrolls",
+   "town": "Sedona",
+   "date": "2026-12-27",
+   "lastChecked": "December 30, 2026",
+   "featured": "Sunday, December 27, 2026",
+   "edition": "Vol. 2612, No. 27",
+   "img": "karens-gluten-free-bakeshop.jpg",
+   "alt": "Engraving of a medieval timber-and-stone bakery, a baker in a tunic and cloak presenting a tray of sourdough loaves, cupcakes and sweet rolls to guests in cloaks, with a stone oven behind",
+   "caption": "At Karen's in Sedona, the sourdough rises and the cupcakes shine — no wheat required.",
+   "teaser": "Sedona's dedicated gluten-free bakeshop — also dairy-free and processed-sugar-free, with many vegan, paleo and keto choices — bakes sourdough bread and bagels, carrot cupcakes, muffins, cookies, brownies and custom cakes that taste like the real thing.",
+   "blurb": [
+    "Sedona's dedicated gluten-free bakeshop — also dairy-free and processed-sugar-free, with many vegan, paleo and keto choices — bakes sourdough bread and bagels, carrot cupcakes, muffins, cookies, brownies and custom cakes that taste like the real thing, as if a small baking spell had been cast so treats without wheat could rise and sing all the same. The signature try is the gluten-free sourdough bread, with a Cactus Blossom Cupcake or a Sedona Sunset Brownie for the sweet roll of the house — Great Praise is Great, and here even guests who must skip wheat get the full feast!"
+   ],
+   "offerings": "Gluten-free, dairy-free and processed-sugar-free baking: sourdough bread and bagels, carrot cupcakes, muffins, cookies, brownies and custom cakes, with many vegan, paleo and keto choices",
+   "signature": "The gluten-free sourdough bread — with a Cactus Blossom Cupcake or a Sedona Sunset Brownie for the sweet roll of the house",
+   "address": "2081 W State Route 89A, Suite #6, Sedona, AZ 86336",
+   "phone": "(928) 631-9313",
+   "hours": "Monday 9:00 AM–4:00 PM, Tuesday–Saturday 9:00 AM–5:00 PM, Sunday 10:00 AM–4:00 PM",
+   "price": "Moderate ($$)",
+   "website": "https://sweettreatsnowheats.com/",
+   "review": {
+    "text": "Karen is a fantastic baker and has figured out how to make gluten free taste amazing with the highest quality ingredients.",
+    "source": "TripAdvisor",
+    "url": "https://www.tripadvisor.ie/ShowUserReviews-g31352-d23687827-r979276266-Karen_s_Bakeshop-Sedona_Arizona.html"
+   },
+   "goodToKnow": "Everything is gluten-free, dairy-free and processed-sugar-free, with many vegan options, and custom cakes and cupcakes can be ordered ahead.",
+   "why": "The Hearth sends guests to Karen's so everyone at the table — wheat or no wheat — can break fresh sourdough and share a sweet roll under the red rocks."
+  },
+  {
    "slug": "big-scrvstorage",
    "name": "SC RV & Mini Storage",
    "category": "town",
@@ -6129,6 +6253,37 @@
    },
    "visit": "43 W. White Mountain Blvd., Lakeside, AZ. Open Friday 10:00 AM–4:30 PM, Saturday 10:00 AM–3:30 PM, Monday 10:00 AM–4:00 PM, Tuesday–Wednesday 10:00 AM–4:30 PM, Thursday 10:00 AM–12:30 PM. Phone (928) 933-2609. Inexpensive. Good to know: hours run short on Thursdays, so plan a morning stop.",
    "why": "A bright, friendly smoothie stop on the Show Low road — just the thing to send guests toward after a morning among the White Mountain pines."
+  },
+  {
+   "slug": "freeform-coffee-roasters",
+   "name": "FreeForm Coffee Roasters",
+   "category": "wake",
+   "town": "Sedona",
+   "date": "2026-12-29",
+   "lastChecked": "December 30, 2026",
+   "featured": "Tuesday, December 29, 2026",
+   "edition": "Vol. 2612, No. 29",
+   "img": "freeform-coffee-roasters.jpg",
+   "alt": "Engraving of a medieval timber-and-stone coffee hall, a merchant in a tunic and cloak presenting a salted maple latte and pour-over coffee to guests in cloaks at a wooden counter, with sacks of coffee beans nearby",
+   "caption": "At FreeForm Coffee Roasters in Sedona, the salted maple latte and pour-over single origins lead the morning.",
+   "teaser": "Sedona's own small-batch specialty roaster, rooted in Sedona since 2020, brews its full lineup at its Gallery District cafe — rotating single origins on pour-over, flat whites, and lattes.",
+   "blurb": [
+    "Sedona's own small-batch specialty roaster, rooted in Sedona since 2020, brews its full lineup at its Gallery District cafe — rotating single origins on pour-over, flat whites, and lattes — as if a small kitchen spell had been cast so fresh-roasted beans could shine in every cup at a medieval feast table. The signature try is the salted maple latte, with a pour-over single origin and the cheese Danish close behind — Great Praise is Great, and this is coffee worth riding into town for!"
+   ],
+   "offerings": "Small-batch specialty roasting — rotating single origins on pour-over, flat whites, lattes, chai, and fresh pastries including a cheese Danish",
+   "signature": "The salted maple latte, with a pour-over single origin and the cheese Danish close behind",
+   "address": "411 State Route 179 #7, Sedona, AZ 86336",
+   "phone": "(928) 800-2885",
+   "hours": "Daily 7:00 AM–2:00 PM",
+   "price": "Moderate ($)",
+   "website": "http://freeformcoffee.com/",
+   "review": {
+    "text": "Line was out the door when we arrived, so we knew this was a good place. Amazing chai and the best cheese Danish ever.",
+    "source": "TripAdvisor",
+    "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g31352-d26823623-Reviews-FreeForm_Coffee_Roasters-Sedona_Arizona.html"
+   },
+   "goodToKnow": "Get there early — the line can be out the door and parking can be tight.",
+   "why": "The Hearth sends guests to FreeForm Coffee Roasters for a true small-batch Sedona roast before a day among the red rocks and galleries, where every cup is made with care."
   },
   {
    "slug": "bigfoot-blends-treasures",
