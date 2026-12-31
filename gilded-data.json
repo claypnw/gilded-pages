@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-21",
- "count": 885,
+ "count": 893,
  "categories": [
   {
    "id": "pharmacy",
@@ -613,6 +613,26 @@
      "phone": "(928) 537-7002\n(928) 537-3770",
      "hours": "Mon–Fri 8 AM–5 PM ?",
      "note": "Pharmacy counter inside the behavioral-health campus. Two phone numbers stand in public view, so both are printed, one under the other. Hours are in question: the directories give Mon–Fri 8 AM–5 PM against the employer's own job posting hours — the directory hours are printed with a mark, so ring ahead."
+    }
+   ]
+  },
+  {
+   "slug": "big-genoa-healthcare-prescott-valley",
+   "name": "Genoa Healthcare – Prescott Valley",
+   "category": "pharmacy",
+   "big": true,
+   "img": "big-genoa-healthcare-prescott-valley.webp",
+   "website": "https://www.genoahealthcare.com/",
+   "alt": "Engraving of an apothecary shop inside a mind-healers' hall in a desert valley town — a man apothecary in his thirties with a narrow oval face, light olive skin, short curly red hair and a lean build, handing a wrapped parcel of medicines across a wooden counter to an elderly woman",
+   "intro": "The mind-healers' apothecary on Windsong Drive — a Genoa pharmacy inside the Prescott Valley clinic halls, part of Optum.",
+   "lastChecked": "December 31, 2026",
+   "locations": [
+    {
+     "hold": "Prescott Valley",
+     "address": "3347 N Windsong Dr, Prescott Valley",
+     "phone": "(928) 499-6908\n(928) 849-6908",
+     "hours": "Mon–Fri 8 AM–5 PM ?",
+     "note": "Two phone numbers stand in public view, so both are printed, one under the other. Hours rest on one listing only, so they may not be right. A full-service pharmacy for people living with mental health and other complex needs, inside a community clinic — ring ahead about who may fill here."
     }
    ]
   },
@@ -5803,6 +5823,37 @@
    "why": "The Hearth sends guests to Karen's so everyone at the table — wheat or no wheat — can break fresh sourdough and share a sweet roll under the red rocks."
   },
   {
+   "address": "1233 Fawn Brook Drive # B, Show Low, AZ 85901",
+   "alt": "Engraving of a medieval timber-and-stone bakery, a merchant in a tunic and cloak presenting a stack of round bagels and an everything bagel with lox to guests in cloaks at a wooden counter, with pine trees and stone buildings behind",
+   "blurb": [
+    "Show Low's small bagel shop and cafe, run by Mangeons, turns simple, fresh ingredients into big portions of bagels, breakfast and lunch sandwiches, soups, and catering — as if a kind kitchen spell had been cast so a plain round loaf could rise, toast, and carry lox like a feast-day roll in a mead hall. The signature try is the Everything Bagel and Lox, with the famous chicken salad praised just as loudly — Great Praise is Great, and this is a breakfast worth riding into town for!"
+   ],
+   "caption": "At The Bagel Box in Show Low, the Everything Bagel and Lox leads the morning feast.",
+   "category": "sweetrolls",
+   "date": "2026-12-31",
+   "edition": "Vol. 2612, No. 31",
+   "featured": "Thursday, December 31, 2026",
+   "goodToKnow": "About 95% of the menu can be made gluten-free, and the shop is usually packed on Saturdays, so a weekday visit is quicker.",
+   "hours": "Monday–Saturday 7:00 AM–3:00 PM, closed Sunday",
+   "img": "the-bagel-box.jpg",
+   "lastChecked": "December 31, 2026",
+   "name": "The Bagel Box",
+   "offerings": "Bagels, breakfast and lunch sandwiches, soups, and catering",
+   "phone": "(928) 892-5578",
+   "price": "Inexpensive ($)",
+   "review": {
+    "source": "Google",
+    "text": "I have enjoyed the club sandwich and the bagels at the bagel box. This is a wonderful local place. Keep eating local Show Low!",
+    "url": "https://www.restaurantji.com/az/show-low/the-bagel-box-/"
+   },
+   "signature": "The Everything Bagel and Lox, with the famous chicken salad praised just as loudly",
+   "slug": "the-bagel-box",
+   "teaser": "Show Low's small bagel shop and cafe, run by Mangeons, turns simple, fresh ingredients into big portions of bagels, breakfast and lunch sandwiches, soups, and catering.",
+   "town": "Show Low",
+   "website": "http://mangeonsletseat.com/",
+   "why": "The Hearth sends guests to The Bagel Box for a true Show Low breakfast and lunch where big, fresh bagels and a gluten-free-friendly menu feed just about every traveler at the table."
+  },
+  {
    "slug": "big-scrvstorage",
    "name": "SC RV & Mini Storage",
    "category": "town",
@@ -8241,6 +8292,25 @@
    ]
   },
   {
+   "slug": "big-clearly-orthodontics",
+   "name": "Clearly Orthodontics",
+   "category": "dental",
+   "big": true,
+   "img": "big-clearly-orthodontics.webp",
+   "alt": "Engraving of a tooth-healer's hall in a high desert town — a young woman orthodontist in her late twenties with a diamond-shaped face, fair skin, bright copper hair in a bun and a slim build, fitting a fine silver wire brace on a seated teenage boy with a round face, freckles, sandy hair and a lanky build",
+   "intro": "An orthodontics name that stands in place listings on the Beeline Highway in Payson — listed here with the facts that stand, and the questions on it spelled out plainly in its note.",
+   "lastChecked": "December 31, 2026",
+   "locations": [
+    {
+     "hold": "Payson",
+     "address": "712 N Beeline Hwy Ste 2, Payson",
+     "phone": "(385) 327-9591",
+     "hours": "Mon–Thu 8 AM–5 PM; Fri 8 AM–1 PM ?",
+     "note": "This place rests on a single place listing only, and whether it stands in Payson is in question: the same name, phone and hours stand templated at a Yuma address, no official website or provider record stands for a Payson hall, and 712 N Beeline Hwy is the documented address of Anderson Dental Group — ring ahead and confirm before a visit. The hours printed rest on that same single listing, so they may not be right."
+    }
+   ]
+  },
+  {
    "slug": "big-davita-cottonwood",
    "name": "DaVita Cottonwood Dialysis",
    "category": "dialysis",
@@ -10036,6 +10106,26 @@
      "phone": "(928) 445-4860",
      "hours": "Open 24 hours - emergency care round the clock",
      "note": "Per the official VA page, checked live this run: the main hospital of the Northern Arizona VA Health Care System - hospital and emergency care round the clock (the emergency hall stands in Building 160); its clinics keep their own hours, among them mental health Mon-Fri 7:30 AM-4:30 PM and the pharmacy Mon-Fri 8 AM-6 PM."
+    }
+   ]
+  },
+  {
+   "slug": "big-asura-healthcare",
+   "name": "Asura HealthCare – Prescott Valley",
+   "category": "hospitals",
+   "big": true,
+   "img": "big-asura-healthcare.webp",
+   "website": "https://asurahealthcare.com/",
+   "alt": "Engraving of a newly built small hospital hall on a desert plain at dawn — stone walls still partly scaffolded with wooden beams, a man surgeon in his forties with a triangular face, tan skin, black hair shaved close and a muscular build, standing at the gate with a rolled plan, desert mesas behind",
+   "intro": "A micro hospital and emergency hall planned for State Route 69 in Prescott Valley, approved by the town in June 2025 — about 15,000 square feet with an emergency department, inpatient beds, and a CT scanner.",
+   "lastChecked": "December 31, 2026",
+   "locations": [
+    {
+     "hold": "Prescott Valley",
+     "address": "12125 E State Route 69, Prescott Valley",
+     "phone": "(800) 725-0365",
+     "hours": "Hours not confirmed",
+     "note": "This hospital had not opened at the end of December 2026: the company's own site still heads it Coming Soon, in future-tense words throughout — it is listed here so travelers know the hall is coming, not yet standing open. The phone printed stands for the company at its Mayer listing; no Prescott Valley facility phone stands yet. Another address also stands for the company: 14600 S Waterberry St, Mayer."
     }
    ]
   },
@@ -12320,6 +12410,44 @@
    ]
   },
   {
+   "slug": "big-presco-health-clinic",
+   "name": "Presco Health Clinic",
+   "category": "medical",
+   "big": true,
+   "img": "big-presco-health-clinic.webp",
+   "alt": "Engraving of a small healer's clinic hall in a pine-forest mountain town — a woman healer in her forties with a round face, dark brown skin, black hair in a single braid and a sturdy build, opening the wooden door to a traveler, herb bundles hanging by the door",
+   "intro": "A small low-cost clinic on Division Street in Prescott, seeing patients age ten and up for primary and preventive care, with same-day appointments in its listings.",
+   "lastChecked": "December 31, 2026",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "1003 Division St, Prescott",
+     "phone": "(928) 717-0724",
+     "hours": "Hours not confirmed",
+     "note": "Whether this clinic stands open is in question: one place listing marks it permanently closed, while the Prescott Schools medical resources list, revised February 2025, still carries it as a working clinic taking same-day appointments — ring ahead before a visit. It also stands in some listings as Prescott Health Clinic. No website is listed here: the clinic domains named in listings could not be confirmed as its own live site."
+    }
+   ]
+  },
+  {
+   "slug": "big-rooted-health",
+   "name": "Rooted Health and Garden Collective",
+   "category": "medical",
+   "big": true,
+   "img": "big-rooted-health.webp",
+   "alt": "Engraving of a healer's garden collective in a mountain town — a woman healer in her fifties with a heart-shaped face, medium brown skin, grey-streaked dark hair worn loose and a medium soft build, tending healing herbs in a walled garden beside a small stone clinic, a glass greenhouse behind her",
+   "intro": "A garden collective on Montezuma Street in Prescott — its gallery opened December 1, 2026, and its healthcare side, Rooted Health, is a direct primary care and lifestyle medicine practice of Erin Burgess, FNP/DNP.",
+   "lastChecked": "December 31, 2026",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "602 S Montezuma St, Prescott",
+     "phone": "(928) 392-8611",
+     "hours": "Tue–Sat 9 AM–5 PM",
+     "note": "The hours printed are the Collective's own hours; no separate healthcare hours have been published. The healthcare side had not opened at the end of December 2026 — every announcement places its opening in January 2027, with the building still being readied for the healthcare offices — so ring ahead before seeking care here. No website stands; its announcements point only to its social pages."
+    }
+   ]
+  },
+  {
    "slug": "big-southwest-behavioral",
    "name": "Southwest Behavioral & Health Services – Aero Outpatient",
    "category": "mental",
@@ -13918,6 +14046,25 @@
    ]
   },
   {
+   "slug": "big-daniel-wasserman",
+   "name": "Daniel Barack Wasserman, PhD",
+   "category": "mental",
+   "big": true,
+   "img": "big-daniel-wasserman.webp",
+   "alt": "Engraving of a mind-healer's quiet study in a mountain town — an elderly man psychologist in his seventies with a long angular face, pale skin, white hair combed flat and a tall thin build, seated in a high-backed chair with a notebook, listening to a young man in his twenties with a square jaw, blond hair in a topknot and a broad build",
+   "intro": "A licensed clinical psychologist in private practice on Cortez Street in Prescott, standing in the federal provider record at this address.",
+   "lastChecked": "December 31, 2026",
+   "locations": [
+    {
+     "hold": "Prescott",
+     "address": "339 S Cortez St, Prescott",
+     "phone": "(928) 778-6259",
+     "hours": "Hours not confirmed",
+     "note": "Psychologist in private practice (Daniel B Wasserman PhD PC in the provider record). No website stands, and no hours stand in any source — ring ahead."
+    }
+   ]
+  },
+  {
    "slug": "big-haven-camp-verde",
    "name": "Haven of Camp Verde",
    "category": "nursing",
@@ -14756,6 +14903,25 @@
      "phone": "(928) 719-0019",
      "hours": "Hours not confirmed",
      "note": "Per research checked this run: a distinct solo practice, not part of the other therapy halls at this address - its clinic sessions are held at the Backway's hall here, but it keeps its own name, healer, site and phone. One-on-one orthopedic and pelvic-floor physical therapy, pregnancy and postpartum care, dry needling and strength coaching, in clinic, in thy home, or by video. Its own site publishes no hours and works by appointment request; a place listing gives Mon-Fri 9 AM-4:30 PM - ring ahead."
+    }
+   ]
+  },
+  {
+   "slug": "big-ascension-therapy-spa",
+   "name": "Ascension Therapy Spa",
+   "category": "physical",
+   "big": true,
+   "img": "big-ascension-therapy-spa.webp",
+   "alt": "Engraving of a quiet therapy hall among red rock cliffs — a woman therapist in her sixties with an oblong face, deep brown skin, silver hair in a low ponytail and a slender build, kneading the shoulder of a seated middle-aged woman in her fifties with a soft round face, auburn hair in a scarf and a heavy build, red mesas behind",
+   "intro": "A therapy name that stands in a single place listing on State Route 89A in Sedona, listed as a physical therapist with alternative and holistic health services — listed here with the facts that stand, and the questions on it spelled out plainly in its note.",
+   "lastChecked": "December 31, 2026",
+   "locations": [
+    {
+     "hold": "Sedona",
+     "address": "2030 W State Route 89A, Sedona",
+     "phone": "(928) 308-4762",
+     "hours": "Hours not confirmed",
+     "note": "This place rests on a single place listing only — its name, address and phone stand nowhere else, and whether it stands open is in question: that same address is extensively documented as the Mary D. Fisher Theatre and Sedona International Film Festival office — ring ahead and confirm before a visit. No website stands, and no hours stand in any source."
     }
    ]
   },
