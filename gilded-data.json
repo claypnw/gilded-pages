@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-21",
- "count": 893,
+ "count": 900,
  "categories": [
   {
    "id": "pharmacy",
@@ -3600,7 +3600,7 @@
    "name": "Rim Country Charm",
    "category": "relics",
    "big": true,
-   "lastChecked": "December 6, 2026",
+   "lastChecked": "January 1, 2027",
    "img": "big-rim-country-charm-pine.webp",
    "website": "https://rimcountrycharm.com",
    "alt": "Sepia engraving-style illustration of Rim Country Charm in Pine",
@@ -9491,6 +9491,26 @@
    ]
   },
   {
+   "slug": "big-sedona-healthcare-direct",
+   "name": "Sedona Healthcare Direct",
+   "category": "home",
+   "big": true,
+   "img": "big-sedona-healthcare-direct.webp",
+   "website": "http://www.sedonahealthcaredirect.com/",
+   "alt": "Engraving of a healer's hall in a red-rock desert town — a man healer in his thirties with a square face, light olive skin, short curly black hair and a lean wiry build, speaking with a traveler through a glowing scrying crystal on a wooden table, herb bundles and potion bottles on the shelves, red mesas through an open timber door",
+   "intro": "A Sedona care service offering $50 telehealth visits and onsite visits by booking, through its own site — listed here with the facts that stand, and its missing street address spelled out in its note.",
+   "lastChecked": "January 1, 2027",
+   "locations": [
+    {
+     "hold": "Sedona",
+     "address": "Service-area business — no street address; serves Sedona",
+     "phone": "(928) 963-4817",
+     "hours": "Hours not confirmed",
+     "note": "No street address stands in any source: its own site offers telehealth visits and onsite visits by booking only, with no walk-in hall named and no hours standing — book ahead through its site or by phone."
+    }
+   ]
+  },
+  {
    "slug": "big-compassus",
    "name": "Compassus – Payson",
    "category": "hospice",
@@ -9965,6 +9985,25 @@
      "phone": "(928) 778-5655",
      "hours": "",
      "note": "Hours not confirmed — hospice care is given round the clock. Whether the hall stands open stands in question in public view: one place listing marks it permanently closed, another lists it active, and federal hospice records show activity through 2025 — ring ahead."
+    }
+   ]
+  },
+  {
+   "slug": "big-echoes-of-bell-rock",
+   "name": "Echoes of Bell Rock",
+   "category": "hospice",
+   "big": true,
+   "img": "big-echoes-of-bell-rock.webp",
+   "alt": "Engraving of a quiet hospice hall beneath a great bell-shaped red rock cliff — a woman caregiver in her fifties with a long narrow face, warm brown skin, grey-streaked dark hair worn loose to her shoulders and a stout build, sitting beside a resting elder man in his eighties with a gaunt face, pale skin, thin white hair and a frail build, lanterns and woven blankets nearby",
+   "intro": "A hospice name standing in a single place listing at Bell Rock Plaza in Sedona — listed here with the facts that stand, and its open-or-closed question spelled out plainly in its note.",
+   "lastChecked": "January 1, 2027",
+   "locations": [
+    {
+     "hold": "Sedona",
+     "address": "31 Bell Rock Blvd, Bell Rock Plaza Ste D, Sedona",
+     "phone": "(928) 284-4044",
+     "hours": "Hours not confirmed",
+     "note": "Whether this hospice stands open is in question: its single place listing marks it possibly temporarily closed, and no website, hours, or second source stand — it is not proven closed, so it is listed here; ring ahead before relying on it. Another address form also stands for it: 31 Bell Rock Plaza Ste D."
     }
    ]
   },
@@ -12448,6 +12487,26 @@
    ]
   },
   {
+   "slug": "big-healthy-future-lifes",
+   "name": "Healthy Future Lifes",
+   "category": "medical",
+   "big": true,
+   "img": "big-healthy-future-lifes.webp",
+   "website": "https://www.healthyfuturelifes.com/",
+   "alt": "Engraving of a bright healer's clinic hall on a sunny desert street at morning — a man healer in his sixties with a round jovial face, fair freckled skin, a bald head with a fringe of red hair and a broad heavy build, examining a seated woman patient in her forties with a square face, tan skin, dark hair in a tight bun and an athletic build, sunflowers outside the open door",
+   "intro": "A clinic on Morning Sun Drive in Sedona offering primary care, preventive medicine, and mental health counseling on its own site, which says it is accepting new patients.",
+   "lastChecked": "January 1, 2027",
+   "locations": [
+    {
+     "hold": "Sedona",
+     "address": "52 Morning Sun Dr, Sedona",
+     "phone": "(928) 203-9360",
+     "hours": "Mon–Fri 8 AM–6 PM; Sat 9 AM–2 PM ?",
+     "note": "These facts rest on the clinic's own site alone — no directory, registry, or review listing for this name and address was found, so the hours are marked as they stand and may not be right. That same address is also recorded for an unrelated trucking business."
+    }
+   ]
+  },
+  {
    "slug": "big-southwest-behavioral",
    "name": "Southwest Behavioral & Health Services – Aero Outpatient",
    "category": "mental",
@@ -14065,6 +14124,66 @@
    ]
   },
   {
+   "slug": "big-brio-wellness-helpline",
+   "name": "Brio Wellness Helpline",
+   "category": "mental",
+   "big": true,
+   "img": "big-brio-wellness-helpline.webp",
+   "website": "https://www.briorecovery.org/Sedona-Arizona/",
+   "alt": "Engraving of a small mind-healer's counsel room in a red-rock town — a woman counselor in her twenties with a heart-shaped face, deep brown skin, long black hair in two braids and a petite build, seated at a wooden desk with a speaking-horn, a worried traveler across from her, candles and dried lavender on the shelves",
+   "intro": "A mind-healers' helpline name on Jordan Road in Sedona, standing on its own recovery site's Sedona page — listed here with the facts that stand, and what is not settled spelled out in its note.",
+   "lastChecked": "January 1, 2027",
+   "locations": [
+    {
+     "hold": "Sedona",
+     "address": "450 Jordan Rd Ste 138, Sedona",
+     "phone": "(928) 202-3090\n(928) 852-0677",
+     "hours": "Hours not confirmed",
+     "note": "Two phone numbers stand in public view, so both are printed, one under the other. Whether a walk-in clinic stands at this address is not settled — its own page shows no services, hours, or staff, and it may be a telephone referral helpline only; ring ahead. No hours stand in any source."
+    }
+   ]
+  },
+  {
+   "slug": "big-smoking-cessation-retreat",
+   "name": "Smoking Cessation Wellness Quit Retreat",
+   "category": "mental",
+   "big": true,
+   "img": "big-smoking-cessation-retreat.webp",
+   "website": "https://www.smokingcessationretreat.com/",
+   "alt": "Engraving of a travelers' rest lodge in a red-rock canyon at dawn — a woman guide in her forties with an angular face, copper-brown skin, straight black hair cut at the jaw and a tall muscular build, helping a man guest in his fifties with a narrow face, pale skin, wavy grey-brown hair and a medium build breathe clean air on a terrace, a brazier of crushed herbs smoking gently nearby",
+   "intro": "A tobacco-cessation retreat program that holds week-long sessions at host resorts — its Sedona sessions stand at the Los Abrigados resort on Portal Lane.",
+   "lastChecked": "January 1, 2027",
+   "locations": [
+    {
+     "hold": "Sedona",
+     "address": "160 Portal Ln, Sedona",
+     "phone": "(727) 230-2028\n(877) 209-5166",
+     "hours": "Hours not confirmed",
+     "note": "Two phone numbers stand in public view, so both are printed, one under the other. This address is the Los Abrigados host resort, not a clinic storefront, and whether a Sedona session is currently scheduled is in question: its own site's current session list names Florida and Michigan dates, with no Sedona dates standing — ring ahead. Sessions run by scheduled dates, not walk-in hours."
+    }
+   ]
+  },
+  {
+   "slug": "big-meadow-creek-detox-support",
+   "name": "Meadow Creek Detox Support",
+   "category": "mental",
+   "big": true,
+   "img": "big-meadow-creek-detox-support.webp",
+   "website": "https://www.meadowcreekrecovery.com/",
+   "alt": "Engraving of a quiet recovery hall beside a slow creek in a green valley — a woman healer in her thirties with a diamond-shaped face, medium brown skin, dark auburn hair in a loose knot and a medium curvy build, pouring a cleansing draught from a clay jug for a young man traveler in his twenties with a round face, olive skin, shaggy dark blond hair and a lanky build at a long wooden table, willow branches behind",
+   "intro": "A detox support name standing in a single place listing on Willard Street in Cottonwood, under a recovery brand whose own site describes drug and alcohol detox care — listed here with the facts that stand, and its Cottonwood presence questioned plainly in its note.",
+   "lastChecked": "January 1, 2027",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "450 S Willard St, Cottonwood",
+     "phone": "(928) 220-6385",
+     "hours": "Hours not confirmed",
+     "note": "Whether this service stands in Cottonwood is in question: the Cottonwood address and phone rest on a single place listing only, its own site names no location anywhere, and the brand's verifiable address stands in Temecula, California — ring ahead before relying on it. No hours stand in any source."
+    }
+   ]
+  },
+  {
    "slug": "big-haven-camp-verde",
    "name": "Haven of Camp Verde",
    "category": "nursing",
@@ -14922,6 +15041,25 @@
      "phone": "(928) 308-4762",
      "hours": "Hours not confirmed",
      "note": "This place rests on a single place listing only — its name, address and phone stand nowhere else, and whether it stands open is in question: that same address is extensively documented as the Mary D. Fisher Theatre and Sedona International Film Festival office — ring ahead and confirm before a visit. No website stands, and no hours stand in any source."
+    }
+   ]
+  },
+  {
+   "slug": "big-verde-valley-physical-therapy",
+   "name": "Verde Valley Physical Therapy",
+   "category": "physical",
+   "big": true,
+   "img": "big-verde-valley-physical-therapy.webp",
+   "alt": "Engraving of a physical therapy hall in a desert valley town — a man therapist in his forties with a long face, dark brown skin, short grey-flecked hair and a stocky powerful build, guiding a woman patient in her thirties with an oval face, light skin, long blonde hair in a single plait and a slim build through stretching exercises with wooden poles and a rope frame, cottonwood trees outside",
+   "intro": "A physical therapy name standing in a single aggregator listing on 6th Street in Cottonwood — listed here with the facts that stand, and its unsettled place spelled out in its note.",
+   "lastChecked": "January 1, 2027",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "544 S 6th St, Cottonwood",
+     "phone": "(928) 634-9518",
+     "hours": "Mon–Thu 7 AM–7 PM ?",
+     "note": "Name, place, phone, and hours rest on a single aggregator listing only, so the hours are marked as they stand and may not be right. Another address also stands for this name — 411 S 14th St Ste 102, Cottonwood, where the same phone is tied to a therapist's practice — and 544 S 6th St is also widely listed for the NACOG Area Agency on Aging. No website stands; ring ahead to confirm which hall."
     }
    ]
   },
