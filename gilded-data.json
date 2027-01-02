@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-21",
- "count": 900,
+ "count": 907,
  "categories": [
   {
    "id": "pharmacy",
@@ -3953,7 +3953,7 @@
    "name": "Ogg's Hogan",
    "category": "relics",
    "big": true,
-   "lastChecked": "December 6, 2026",
+   "lastChecked": "January 2, 2027",
    "img": "big-oggs-hogan-prescott.webp",
    "website": "https://www.oggshogan.com/",
    "alt": "Engraving of a Native American trading post with woven rugs, pottery, and baskets on display",
@@ -9511,6 +9511,65 @@
    ]
   },
   {
+   "slug": "big-angels-touch",
+   "name": "Angel's Touch Inc",
+   "category": "home",
+   "big": true,
+   "img": "big-angels-touch.webp",
+   "alt": "Engraving of a home-health healer visiting a cottage on a highway in a desert valley — a woman healer in her thirties with a heart-shaped face, medium brown skin, curly auburn hair pinned up and a petite build, carrying a leather satchel of bandages and herb bundles toward an elderly man's door",
+   "intro": "A Medicare-certified home-health agency of Cottonwood, confirmed in a 2021 court record — listed here with the facts that stand, and its unsettled pieces spelled out in its note.",
+   "lastChecked": "January 2, 2027",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "516 E Highway 89A #106, Cottonwood",
+     "phone": "(928) 649-8888",
+     "hours": "Hours not confirmed",
+     "note": "Another address form also stands — US-89 ALT, Cottonwood, with no street number. The phone rests on one directory listing that does not confirm its own information, so ring ahead. A 2021 federal court record confirms a Medicare-certified home-health agency of this name serving Cottonwood and the country round it; whether it still operates today is not settled in public view — it is not proven closed. No hours and no website stand. Not to be confused with Angels Care Home Health, a different Cottonwood agency."
+    }
+   ]
+  },
+  {
+   "slug": "big-harmony-home-care",
+   "name": "Harmony Home Care",
+   "category": "home",
+   "big": true,
+   "img": "big-harmony-home-care.webp",
+   "website": "http://www.chooseharmony.com/",
+   "alt": "Engraving of a home-care healer in a green river valley — a man healer in his sixties with a narrow face, weathered fair skin, thinning grey hair and a wiry lean build, helping an elderly woman walk a garden path with a wooden cane, grape vines and a low stone fence behind",
+   "intro": "A non-medical home-care service for the Verde Valley, run by Mary T. Pearson — listed here with the facts that stand, and its unsettled town and address spelled out in its note.",
+   "lastChecked": "January 2, 2027",
+   "locations": [
+    {
+     "hold": "Verde Valley",
+     "address": "Service-area business — no street address; serves the Verde Valley",
+     "phone": "(928) 282-1901",
+     "hours": "Hours not confirmed",
+     "note": "No street address stands in any source: listings name Cornville and Sedona as its base while it serves the Verde Valley, so its home town is not settled. Its own guide and college listings give the phone printed here. Care is offered round the clock, but no office hours stand. Distinct from Harmony Wholistic Integrative Clinic."
+    }
+   ]
+  },
+  {
+   "slug": "big-accentcare-show-low",
+   "name": "AccentCare – Show Low",
+   "category": "home",
+   "big": true,
+   "img": "big-accentcare-show-low.webp",
+   "website": "https://pcs.accentcare.com/arizona-01",
+   "alt": "Engraving of a home-health healer's hall in a high mountain town — a young woman healer in her twenties with a triangular face, deep brown skin, black hair in two braids and an athletic build, rolling bandages at a long wooden table, juniper trees and white mountain peaks through an open door",
+   "intro": "AccentCare's Show Low home-care hall on White Mountain Road — personal home care, with hospice among its services — distinct from its Payson and Prescott Valley halls in this book.",
+   "lastChecked": "January 2, 2027",
+   "locations": [
+    {
+     "hold": "Show Low",
+     "address": "60 S White Mountain Rd Ste B, Show Low",
+     "phone": "(928) 532-5400\n(800) 834-3059",
+     "hours": "Mon–Fri 8 AM–5 PM",
+     "note": "Two phone numbers stand, so both are printed: the Show Low line first, then the company's national line. Address, phone, and hours agree across its own listing and state home-care records, and current caregiver job postings for Show Low stand at the end of December 2026."
+    }
+   ]
+  },
+  {
    "slug": "big-compassus",
    "name": "Compassus – Payson",
    "category": "hospice",
@@ -10760,6 +10819,26 @@
      "phone": "(928) 224-5969",
      "hours": "Mon–Fri 8 AM–3 PM",
      "note": "Medical equipment supplier. Hours per its official site as recorded in this rollout's research; the site itself could not be confirmed live in this run's link check, so no website link stands in this entry."
+    }
+   ]
+  },
+  {
+   "slug": "big-apria-healthcare-show-low",
+   "name": "Apria Healthcare",
+   "category": "equipment",
+   "big": true,
+   "img": "big-apria-healthcare-show-low.webp",
+   "website": "https://www.apria.com/",
+   "alt": "Engraving of a medical equipment hall in a mountain town — a woman keeper in her forties with a round face, light olive skin, straight dark blonde hair cut at the shoulders and a medium sturdy build, fitting a carved wooden breathing apparatus on a counter, shelves of clay flasks and iron bed frames behind, pine mountains through the window",
+   "intro": "The Show Low hall of the national breathing-and-equipment supplier — oxygen, respiratory gear, and home medical equipment — listed here with the facts that stand, and its dated standing spelled out in its note.",
+   "lastChecked": "January 2, 2027",
+   "locations": [
+    {
+     "hold": "Show Low",
+     "address": "4551 S White Mountain Rd, Show Low",
+     "phone": "(928) 537-7330\n866-221-1075",
+     "hours": "Hours not confirmed",
+     "note": "Two phone numbers stand, so both are printed: the Show Low line first, then the national line. An older address also stands — 4481 S White Mountain Rd — in records from 2008–2010. Whether the Show Low branch still stands today is in question: the newest Show Low listing found is from 2019, and no current branch listing or hours stand, though the company itself trades nationally and is not proven closed here."
     }
    ]
   },
@@ -12507,6 +12586,26 @@
    ]
   },
   {
+   "slug": "big-akos-med-clinic",
+   "name": "Akos Med Clinic",
+   "category": "medical",
+   "big": true,
+   "img": "big-akos-med-clinic.webp",
+   "website": "http://akosmd.com/",
+   "alt": "Engraving of a small medical clinic inside a provisions hall in a mountain town — a man healer in his fifties with a long face, ruddy fair skin, wavy red hair greying at the temples and a heavy broad build, examining a traveler's arm by lantern light, wooden shelves of jars and sacks behind",
+   "intro": "A walk-in medical clinic inside the Safeway provisions hall on Deuce of Clubs in Show Low — listed here with the facts that stand, and its open-or-closed state spelled out in its note.",
+   "lastChecked": "January 2, 2027",
+   "locations": [
+    {
+     "hold": "Show Low",
+     "address": "900 W Deuce of Clubs, Show Low",
+     "phone": "(928) 222-0402",
+     "hours": "Sun 10 AM–6 PM ?",
+     "note": "Whether this clinic is open is in question: its own site's listing marks it possibly temporarily closed, while another listing still carries it as an active walk-in clinic — it is not proven closed. Only the Sunday hours above stand, from a single listing, so they are marked not sure; the rest of the week's hours are not confirmed. The clinic stands inside the Safeway at this address; the store's own phone is a different number."
+    }
+   ]
+  },
+  {
    "slug": "big-southwest-behavioral",
    "name": "Southwest Behavioral & Health Services – Aero Outpatient",
    "category": "mental",
@@ -14180,6 +14279,44 @@
      "phone": "(928) 220-6385",
      "hours": "Hours not confirmed",
      "note": "Whether this service stands in Cottonwood is in question: the Cottonwood address and phone rest on a single place listing only, its own site names no location anywhere, and the brand's verifiable address stands in Temecula, California — ring ahead before relying on it. No hours stand in any source."
+    }
+   ]
+  },
+  {
+   "slug": "big-seaside-serenity",
+   "name": "Seaside Serenity",
+   "category": "mental",
+   "big": true,
+   "img": "big-seaside-serenity.webp",
+   "alt": "Engraving of a quiet mental-health healing hall in a desert valley town — a woman healer in her late fifties with a long oval face, pale skin, silver-streaked black hair in a single braid and a tall slender build, offering a cup of herbal tea to a seated traveler, cottonwood trees and low adobe walls behind",
+   "intro": "A mind-healers' hall on Villa Drive in Cottonwood, standing on a single place listing — listed here with the facts that stand, and its thin standing spelled out in its note.",
+   "lastChecked": "January 2, 2027",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "1750 E Villa Dr, Cottonwood",
+     "phone": "(928) 222-4752",
+     "hours": "Hours not confirmed",
+     "note": "Facts rest on a single place listing only, which marks the hall active; that address is a multi-tenant address shared with other businesses. No hours and no website stand in any source. A New Jersey counseling practice of a similar name is a different business."
+    }
+   ]
+  },
+  {
+   "slug": "big-bearing-detox-solution",
+   "name": "Bearing Detox Solution",
+   "category": "mental",
+   "big": true,
+   "img": "big-bearing-detox-solution.webp",
+   "alt": "Engraving of a detox recovery hall on a main street in a desert town — a man healer in his forties with a square jaw, tan skin, short cropped dark brown hair and a broad stocky build, carrying a clay pitcher of water toward a resting traveler on a wooden bench, stone hall and timber posts behind",
+   "intro": "A detox and mind-healing name on Main Street in Cottonwood, standing on a single place listing — listed here with the facts that stand, and what is not settled spelled out in its note.",
+   "lastChecked": "January 2, 2027",
+   "locations": [
+    {
+     "hold": "Cottonwood",
+     "address": "830 S Main St, Cottonwood",
+     "phone": "(928) 328-1440",
+     "hours": "Hours not confirmed",
+     "note": "Facts rest on a single place listing only, which marks it active but gives only S Main St with no street number — the 830 number stands in the directory's own records and is not confirmed elsewhere. No hours and no website stand in any source."
     }
    ]
   },
